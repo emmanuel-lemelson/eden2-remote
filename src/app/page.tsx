@@ -93,20 +93,20 @@ const galleryPreview = [
     alt: "Breathtaking high-altitude sunset aerial view of the entire luxury estate, showing the main residence, swimming pool, and spring-fed pond.",
   },
   {
-    src: "/gallery/enhanced/28@1200w.webp",
+    src: "/gallery/enhanced/4@1200w.webp",
     srcSet:
-      "/gallery/enhanced/28@800w.webp 800w, /gallery/enhanced/28@1200w.webp 1200w",
+      "/gallery/enhanced/4@800w.webp 800w, /gallery/enhanced/4@1200w.webp 1200w",
     avifSrcSet:
-      "/gallery/enhanced/28@800w.avif 800w, /gallery/enhanced/28@1200w.avif 1200w",
-    alt: "Formal Great Dining Room set for a dinner party with crystal wine glasses and warm chandelier lighting at Eden Estate.",
+      "/gallery/enhanced/4@800w.avif 800w, /gallery/enhanced/4@1200w.avif 1200w",
+    alt: "High-angle interior view looking down from the loft walkway onto the Great Room's leather Chesterfield sofas, grand piano, and stone fireplace at Eden Estate.",
   },
   {
-    src: "/gallery/Eden-Site%20Photos/111@1200w.webp",
+    src: "/gallery/Eden-Site%20Photos/113@1200w.webp",
     srcSet:
-      "/gallery/Eden-Site%20Photos/111@800w.webp 800w, /gallery/Eden-Site%20Photos/111@1200w.webp 1200w",
+      "/gallery/Eden-Site%20Photos/113@800w.webp 800w, /gallery/Eden-Site%20Photos/113@1200w.webp 1200w",
     avifSrcSet:
-      "/gallery/Eden-Site%20Photos/111@800w.avif 800w, /gallery/Eden-Site%20Photos/111@1200w.avif 1200w",
-    alt: "Private clay tennis court and shaded stone patio dining area at Eden Estate in Stowe, Vermont.",
+      "/gallery/Eden-Site%20Photos/113@800w.avif 800w, /gallery/Eden-Site%20Photos/113@1200w.avif 1200w",
+    alt: "Resort-style backyard stone patio featuring a heated swimming pool, circular hot tub, and mountain views at Eden Estate.",
   },
 ];
 
