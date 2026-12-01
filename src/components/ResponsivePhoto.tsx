@@ -28,11 +28,12 @@ export function ResponsivePhoto({
   if (maxWidth !== 800 && HIGH_RES_PHOTOS.has(decodeURI(basePath))) {
     widths.push(1600, 2000);
   }
+  const assetVersion = "20261201";
   const buildSrcSet = (ext: "avif" | "webp") =>
-    widths.map((w) => `${basePath}@${w}w.${ext} ${w}w`).join(", ");
+    widths.map((w) => `${basePath}@${w}w.${ext}?v=${assetVersion} ${w}w`).join(", ");
   const avifSrcSet = buildSrcSet("avif");
   const webpSrcSet = buildSrcSet("webp");
-  const fallbackSrc = `${basePath}@${maxWidth}w.webp`;
+  const fallbackSrc = `${basePath}@${maxWidth}w.webp?v=${assetVersion}`;
 
   return (
     <picture>
