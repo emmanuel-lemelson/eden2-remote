@@ -109,7 +109,7 @@ const weddingFactRows = [
   },
   {
     spec: "Buyout & stay formats",
-    details: "Friday–Sunday full wedding weekends, 7-night estate weeks, 2-night intimate stays (≤20 guests), Mon–Thurs off-peak ceremonies, and rehearsal dinners (up to 25).",
+    details: "Friday–Sunday full wedding weekends, 7-night estate weeks, 2-night intimate stays (≤20 guests), Mon–Thurs ceremony-only dates, and rehearsal dinners (up to 25).",
   },
   {
     spec: "Catering & F&B minimums",
@@ -148,7 +148,7 @@ const weddingFaqs: FaqItem[] = [
   {
     question: "What stay lengths are offered, and how do tours work?",
     answer:
-      "We offer Friday–Sunday weekends, 7-night weeks, 2-night intimate stays (≤20), Mon–Thurs off-peak ceremonies, and rehearsal dinners (up to 25). Private tours cover the full grounds and select interior areas.",
+      "We offer Friday–Sunday weekends, 7-night weeks, 2-night intimate stays (≤20), Mon–Thurs ceremony-only dates, and rehearsal dinners (up to 25). Private tours cover the full grounds and select interior areas.",
   },
 ];
 

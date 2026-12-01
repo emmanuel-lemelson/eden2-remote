@@ -87,26 +87,26 @@ const galleryPreview = [
   {
     src: "/gallery/enhanced/2@1200w.webp",
     srcSet:
-      "/gallery/enhanced/2@400w.webp 400w, /gallery/enhanced/2@800w.webp 800w, /gallery/enhanced/2@1200w.webp 1200w",
+      "/gallery/enhanced/2@800w.webp 800w, /gallery/enhanced/2@1200w.webp 1200w",
     avifSrcSet:
-      "/gallery/enhanced/2@400w.avif 400w, /gallery/enhanced/2@800w.avif 800w, /gallery/enhanced/2@1200w.avif 1200w",
+      "/gallery/enhanced/2@800w.avif 800w, /gallery/enhanced/2@1200w.avif 1200w",
     alt: "Breathtaking high-altitude sunset aerial view of the entire luxury estate, showing the main residence, swimming pool, and spring-fed pond.",
   },
   {
-    src: "/gallery/Eden-Site%20Photos/103@1200w.webp",
+    src: "/gallery/enhanced/28@1200w.webp",
     srcSet:
-      "/gallery/Eden-Site%20Photos/103@400w.webp 400w, /gallery/Eden-Site%20Photos/103@800w.webp 800w, /gallery/Eden-Site%20Photos/103@1200w.webp 1200w",
+      "/gallery/enhanced/28@800w.webp 800w, /gallery/enhanced/28@1200w.webp 1200w",
     avifSrcSet:
-      "/gallery/Eden-Site%20Photos/103@400w.avif 400w, /gallery/Eden-Site%20Photos/103@800w.avif 800w, /gallery/Eden-Site%20Photos/103@1200w.avif 1200w",
-    alt: "Luxury master bathroom en-suite showing a soaking tub set in a dark marble deck under a dramatic arched window framing a mountain sunset.",
+      "/gallery/enhanced/28@800w.avif 800w, /gallery/enhanced/28@1200w.avif 1200w",
+    alt: "Formal Great Dining Room set for a dinner party with crystal wine glasses and warm chandelier lighting at Eden Estate.",
   },
   {
-    src: "/gallery/Eden-Site%20Photos/71@1200w.webp",
+    src: "/gallery/Eden-Site%20Photos/111@1200w.webp",
     srcSet:
-      "/gallery/Eden-Site%20Photos/71@400w.webp 400w, /gallery/Eden-Site%20Photos/71@800w.webp 800w, /gallery/Eden-Site%20Photos/71@1200w.webp 1200w",
+      "/gallery/Eden-Site%20Photos/111@800w.webp 800w, /gallery/Eden-Site%20Photos/111@1200w.webp 1200w",
     avifSrcSet:
-      "/gallery/Eden-Site%20Photos/71@400w.avif 400w, /gallery/Eden-Site%20Photos/71@800w.avif 800w, /gallery/Eden-Site%20Photos/71@1200w.avif 1200w",
-    alt: "Spacious recreation and fitness room featuring a foosball table, air hockey, and exercise equipment.",
+      "/gallery/Eden-Site%20Photos/111@800w.avif 800w, /gallery/Eden-Site%20Photos/111@1200w.avif 1200w",
+    alt: "Private clay tennis court and shaded stone patio dining area at Eden Estate in Stowe, Vermont.",
   },
 ];
 
@@ -386,12 +386,12 @@ export default function Home() {
                       <source
                         type="image/avif"
                         srcSet={item.avifSrcSet}
-                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                       />
                       <source
                         type="image/webp"
                         srcSet={item.srcSet}
-                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                       />
                       <img
                         src={item.src}
