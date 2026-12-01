@@ -76,7 +76,7 @@ const coupleStories = [
     quote:
       "The estate is immaculate and luxurious, with every amenity (and more) that one would expect in such a fine setting... Eden is an ideal spot for weddings, family reunions, or just an amazing place to stay and soak up the beauty of Vermont in pampered luxury!",
     credit: "John A. · September 2024",
-    photo: "/images/wedding-bride-pond.jpg",
+    photo: "/images/wedding-bride-pond.jpg?v=2",
     alt: "Bride walking down stone steps in an ivory long-sleeve gown overlooking the reflective pond at Eden: The Lemelson Estate",
     isStaticImage: true,
   },
