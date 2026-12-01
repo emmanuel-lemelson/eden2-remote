@@ -74,7 +74,7 @@ const skiFaqs: FaqItem[] = [
   {
     question: "Can our ski group split up bedrooms cleanly for couples, singles, and kids?",
     answer:
-      "Yes. With 8 bedrooms, 8 full bathrooms, and 11,400 square feet across three levels, up to 20 guests have plenty of room, including two primary suites, guest rooms with queen, twin, and bunk setups, and a quiet second-floor apartment suite with its own kitchen and living room.",
+      "Yes. With 8 bedrooms, 8 bathrooms, and 11,400 square feet across three levels, up to 20 guests have plenty of room, including two primary suites, three first-floor guest rooms (with queen, twin, and bunk setups), a second-floor nursery, and a quiet second-floor apartment suite with its own kitchen and living room.",
   },
   {
     question: "Can we stock groceries, arrange lift passes, or bring our dog on a ski trip?",
@@ -212,16 +212,7 @@ export default function StoweSkiHousePage() {
 
       <FaqSection
         title="Winter & ski stay questions"
-        details={[
-          "5-minute drive to Stowe Mountain Resort",
-          "5-minute walk to Wiessner Woods Nordic trails",
-          "Pet-friendly stays for up to 20 guests",
-        ]}
         items={skiFaqs}
-        photo={{
-          basePath: "/gallery/enhanced/78",
-          alt: "Winter evening facade of Eden: The Lemelson Estate glowing in snow",
-        }}
       />
 
       {/* Dark Split CTA */}

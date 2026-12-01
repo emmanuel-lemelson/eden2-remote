@@ -29,24 +29,25 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="bg-white">
-      <section className="pt-8 pb-6">
+    <div className="bg-white text-[#1f1b17]">
+      <Breadcrumbs
+        items={[
+          { name: "Home", href: "/" },
+          { name: "Reserve Direct", href: "/contact/" },
+        ]}
+      />
+
+      {/* Editorial Header */}
+      <section className="pt-6 pb-4 md:pt-9 md:pb-5">
         <div className="lux-container max-w-4xl">
-          <Breadcrumbs
-            items={[
-              { name: "Home", href: "/" },
-              { name: "Reserve Direct", href: "/contact/" },
-            ]}
-            className="mb-4"
-          />
-          <h1 className="text-4xl font-semibold text-stone-900 md:text-5xl tracking-tight">
+          <h1 className="text-[clamp(2rem,4.5vw,3rem)] font-semibold leading-[1.06] tracking-[-0.025em] text-[#1f1b17]">
             Plan Your Stay
           </h1>
-          <p className="mt-3 text-sm text-stone-600 max-w-xl leading-relaxed text-pretty">
+          <p className="mt-2.5 max-w-xl text-[15px] leading-[1.6] text-[#44403c] text-pretty">
             Book directly with our estate team to skip third-party platform fees. Submit your desired dates and guest details below to check availability at Eden, or reach us directly via email at{" "}
-            <a 
-              href="mailto:admin@lemelsoncapital.com" 
-              className="font-bold text-stone-900 hover:text-stone-700 transition underline underline-offset-4"
+            <a
+              href="mailto:admin@lemelsoncapital.com"
+              className="font-medium text-[#1f1b17] underline decoration-[#d2c4a3] underline-offset-4 transition hover:text-[#6f5a2e]"
             >
               admin@lemelsoncapital.com
             </a>
@@ -55,18 +56,16 @@ export default function ContactPage() {
       </section>
 
       {/* Main Inquiry Form */}
-      <section className="pb-10">
+      <section className="pb-10 md:pb-12">
         <div className="lux-container max-w-4xl">
           <InquiryForm endpoint="https://formspree.io/f/mlgvzjrj" />
         </div>
       </section>
 
       {/* Alternative Platforms */}
-      <section className="pb-16 pt-2">
+      <section className="bg-[#f8f3ea] py-14 md:py-16">
         <div className="lux-container max-w-4xl">
-          <div className="rounded-2xl border border-stone-200 bg-stone-50/50 p-6 sm:p-8">
-            <WhereToFindUs title="Alternative Booking Platforms" />
-          </div>
+          <WhereToFindUs title="Alternative Booking Platforms" />
         </div>
       </section>
     </div>

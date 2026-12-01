@@ -106,13 +106,7 @@ export default function StoweFallFoliagePage() {
                 href="/contact/"
                 className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
-                Check October dates
-              </Link>
-              <Link
-                href="/stays/"
-                className="whitespace-nowrap text-[14px] font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
-              >
-                Explore all amenities →
+                Check dates
               </Link>
             </div>
           </div>
@@ -127,7 +121,7 @@ export default function StoweFallFoliagePage() {
               width={1024}
               height={1024}
               priority={true}
-              className="h-full w-full object-cover object-[50%_62%]"
+              className="h-full w-full object-cover object-[50%_62%] md:object-[50%_78%]"
             />
           </div>
         </div>
@@ -207,16 +201,7 @@ export default function StoweFallFoliagePage() {
 
       <FaqSection
         title="Fall foliage questions"
-        details={[
-          "Peak Vermont foliage late September through October",
-          "Five-minute walk to Wiessner Woods trails",
-          "Sleeps 20 with pets welcome",
-        ]}
         items={foliageFaqs}
-        photo={{
-          basePath: "/gallery/Eden-Site%20Photos/108",
-          alt: "Spring-fed pond reflecting trees and mountains on the Eden grounds",
-        }}
       />
 
       {/* Dark Split CTA */}

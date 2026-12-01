@@ -25,9 +25,14 @@ const experienceLinks = [
     title: "Executive Retreats",
     href: "/retreats/",
   },
+  {
+    title: "Vermont Estate",
+    href: "/guides/vermont-luxury-estate-rental/",
+  },
 ];
 
 const experienceGuides = [
+  { name: "Wedding Planning", href: "/guides/stowe-estate-wedding-guide/" },
   { name: "Ski Season", href: "/guides/ski-season/" },
   { name: "Fall Foliage", href: "/guides/stowe-fall-foliage/" },
   { name: "Family Reunions", href: "/guides/stowe-family-reunions/" },
@@ -211,7 +216,7 @@ export function Header() {
                   : "hover:text-[#8f7845]"
               }`}
             >
-              Experiences
+              Explore
               <svg
                 viewBox="0 0 16 16"
                 fill="none"
@@ -411,7 +416,7 @@ export function Header() {
                     isExperiencesActive ? "text-[#8f7845]" : "text-stone-900"
                   }`}
                 >
-                  Experiences
+                  Explore
                 </span>
                 <svg
                   viewBox="0 0 16 16"

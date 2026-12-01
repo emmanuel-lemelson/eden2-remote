@@ -98,6 +98,37 @@ const coupleStories = [
   },
 ];
 
+const weddingFactRows = [
+  {
+    spec: "Event capacities",
+    details: "Tented Upper Meadow receptions up to 300 guests (seasonal); intimate indoor Great Room & patio ceremonies up to 20 guests year-round.",
+  },
+  {
+    spec: "On-site overnight lodging",
+    details: "11,400 sq ft residence with 8 bedrooms and 8 full bathrooms sleeping up to 20 overnight guests—ideal for the couple, family, and wedding party.",
+  },
+  {
+    spec: "Buyout & stay formats",
+    details: "Friday–Sunday full wedding weekends, 7-night estate weeks, 2-night intimate stays (≤20 guests), Mon–Thurs off-peak ceremonies, and rehearsal dinners (up to 25).",
+  },
+  {
+    spec: "Catering & F&B minimums",
+    details: "Custom menus crafted directly with our in-house private chef (passed hors d'oeuvres, plated, family-style, or buffet) with zero food & beverage minimums.",
+  },
+  {
+    spec: "Included estate amenities",
+    details: "Exclusive 28-acre grounds, heated outdoor pool (May–September), two outdoor hot tubs, indoor spa, dry cedar sauna, steam shower, clay tennis court, gym, and dedicated estate concierge.",
+  },
+  {
+    spec: "Pricing & private brochure",
+    details: "Tailored by season, stay length, and guest count with zero third-party platform fees. Request our 2026 private brochure for current packages, floor plans, and tent layouts.",
+  },
+  {
+    spec: "Location & guest reviews",
+    details: "Edson Hill Road area of Stowe, Vermont (~45 min from BTV airport). Rated 5.0 stars across 62 verified reviews on The Knot, Zola, Airbnb, and Vrbo.",
+  },
+];
+
 const weddingFaqs: FaqItem[] = [
   {
     question: "How does the 20-guest indoor rule work for larger weddings?",
@@ -170,6 +201,9 @@ export default function WeddingsPage() {
 
             <p className="mx-auto mt-3 max-w-[54ch] text-balance text-[15px] leading-[1.5] text-[#44403c] md:mt-4 md:text-[20px]">
               New England&apos;s most prestigious private estate in Stowe, Vermont.
+            </p>
+            <p className="mx-auto mt-2.5 text-[13px] font-medium tracking-[0.04em] text-[#6f5a2e] md:text-[14px]">
+              28 Acres · Sleeps 20 · Tented Receptions up to 300
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
@@ -309,6 +343,47 @@ export default function WeddingsPage() {
               </RevealBlock>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* 4.5. Verified Wedding Venue Facts & Buyout Formats */}
+      <section className="bg-white py-12 md:py-24">
+        <div className="lux-container space-y-6">
+          <RevealBlock className="space-y-2.5">
+            <h2 className="text-2xl font-semibold leading-[1.1] text-[#1f1b17] md:text-4xl">
+              Wedding venue facts &amp; buyout formats
+            </h2>
+            <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+              Key capacities, on-site lodging specs, and 2026 booking options for private estate weddings in Stowe, Vermont.{" "}
+              <Link
+                href="/guides/stowe-estate-wedding-guide/"
+                className="font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e]"
+              >
+                Read the full 2026 Stowe Estate Wedding Planning Guide →
+              </Link>
+            </p>
+          </RevealBlock>
+
+          <RevealBlock delayMs={40}>
+            <div className="overflow-x-auto rounded-2xl border border-[#e7dfd1]">
+              <table className="w-full min-w-[560px] border-collapse text-left text-sm md:text-[15px]">
+                <thead>
+                  <tr className="border-b border-[#e7dfd1] bg-[#f8f3ea] text-[#1f1b17]">
+                    <th className="w-[30%] px-5 py-3.5 font-semibold">Detail</th>
+                    <th className="px-5 py-3.5 font-semibold">Eden: The Lemelson Estate</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#eee7da] bg-white text-[#44403c]">
+                  {weddingFactRows.map((row) => (
+                    <tr key={row.spec} className="align-top">
+                      <td className="px-5 py-3.5 font-semibold text-[#1f1b17]">{row.spec}</td>
+                      <td className="px-5 py-3.5 leading-relaxed">{row.details}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </RevealBlock>
         </div>
       </section>
 

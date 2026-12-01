@@ -29,7 +29,7 @@ const experienceCards = [
     title: "Luxury Stays",
     description: "Private Stowe mountain getaways.",
     href: "/stays/",
-    cta: "Explore",
+    cta: "Explore Luxury Stays",
     photo: "/gallery/enhanced/87",
     alt: "Twilight view of Eden: The Lemelson Estate pool, stone terrace, and glowing residence",
     imgClass: "h-full w-full object-cover object-center transition duration-700 ease-out group-hover:scale-[1.03]",
@@ -38,7 +38,7 @@ const experienceCards = [
     title: "Weddings",
     description: "Tented receptions up to 300.",
     href: "/weddings/",
-    cta: "Explore",
+    cta: "Explore Estate Weddings",
     photo: "/gallery/Eden-Site%20Photos/83",
     alt: "Bride and groom embracing outside Eden: The Lemelson Estate in Stowe",
     maxWidth: 800 as const,
@@ -48,7 +48,7 @@ const experienceCards = [
     title: "Executive Retreats",
     description: "Discreet leadership offsites.",
     href: "/retreats/",
-    cta: "Explore",
+    cta: "Explore Corporate Retreats",
     photo: "/gallery/Eden-Site%20Photos/99",
     alt: "Sunlit Great Room with leather Chesterfield sofas, dining area, and arched mountain windows at Eden Estate",
     imgClass: "h-full w-full object-cover object-center transition duration-700 ease-out group-hover:scale-[1.03]",
@@ -196,8 +196,12 @@ export default function Home() {
               className="h-48 w-auto -mt-10 -mb-6 md:h-72 md:-mt-12 md:-mb-8"
               priority
             />
-            <h1 className="text-4xl font-semibold leading-tight text-balance md:text-5xl">The Lemelson Estate Welcomes You</h1>
-            <p className="text-xs uppercase tracking-[0.35em] text-stone-700 sm:text-sm md:text-base">Bespoke Luxury in Stowe, Vermont</p>
+            <h1 className="text-4xl font-semibold leading-tight text-balance md:text-5xl">
+              Luxury Private Estate &amp; Vacation Rental in Stowe, Vermont
+            </h1>
+            <p className="text-xs uppercase tracking-[0.35em] text-stone-700 sm:text-sm md:text-base">
+              Eden: The Lemelson Estate · 28 Private Acres
+            </p>
           </div>
 
           <div className="w-full">
@@ -344,6 +348,8 @@ export default function Home() {
           <div className="flex flex-wrap items-center justify-start gap-2.5 pt-1">
             <span className="mr-1 text-sm font-medium text-stone-700">Guides:</span>
             {[
+              { label: "Vermont Luxury Estate", href: "/guides/vermont-luxury-estate-rental/" },
+              { label: "Estate Wedding Guide", href: "/guides/stowe-estate-wedding-guide/" },
               { label: "Ski Season", href: "/guides/ski-season/" },
               { label: "Fall Foliage", href: "/guides/stowe-fall-foliage/" },
               { label: "Family Reunions", href: "/guides/stowe-family-reunions/" },

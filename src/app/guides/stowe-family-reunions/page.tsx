@@ -226,16 +226,7 @@ export default function StoweFamilyReunionsPage() {
 
       <FaqSection
         title="Family reunion questions"
-        details={[
-          "8 bedrooms & 8 baths across three levels",
-          "Children's playroom, family gear & quiet 2nd-floor suite",
-          "Pets welcome for up to 20 overnight guests",
-        ]}
         items={reunionFaqs}
-        photo={{
-          basePath: "/gallery/Eden-Site%20Photos/42",
-          alt: "Spacious double-queen family guest bedroom inside Eden Estate in Stowe",
-        }}
       />
 
       {/* Dark Split CTA */}

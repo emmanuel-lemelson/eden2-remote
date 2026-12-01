@@ -3,10 +3,12 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 const ROUTE_LAST_MODIFIED: Record<string, string> = {
-  "/": "2026-11-28",
-  "/stays/": "2026-11-28",
-  "/weddings/": "2026-11-28",
+  "/": "2026-12-01",
+  "/stays/": "2026-12-01",
+  "/weddings/": "2026-12-01",
   "/retreats/": "2026-11-28",
+  "/guides/vermont-luxury-estate-rental/": "2026-12-01",
+  "/guides/stowe-estate-wedding-guide/": "2026-12-01",
   "/guides/ski-season/": "2026-05-01",
   "/guides/stowe-fall-foliage/": "2026-05-01",
   "/guides/stowe-family-reunions/": "2026-05-01",
@@ -22,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = Object.keys(ROUTE_LAST_MODIFIED);
   const highPriorityRoutes = new Set(["/stays/", "/weddings/", "/retreats/"]);
   const guideRoutes = new Set([
+    "/guides/vermont-luxury-estate-rental/",
+    "/guides/stowe-estate-wedding-guide/",
     "/guides/ski-season/",
     "/guides/stowe-fall-foliage/",
     "/guides/stowe-family-reunions/",

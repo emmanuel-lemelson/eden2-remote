@@ -41,6 +41,7 @@ export function getVacationRentalSchema() {
       longitude: -72.71261,
     },
     petsAllowed: true,
+    priceRange: "$$$$",
     numberOfRooms: 8,
     occupancy: {
       "@type": "QuantitativeValue",
@@ -136,11 +137,11 @@ export function getVacationRentalSchema() {
       },
     ],
     amenityFeature: [
-      { "@type": "LocationFeatureSpecification", name: "Heated outdoor swimming pool", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Two large outdoor hot tubs", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Indoor spa", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Private cedar sauna", value: true },
-      { "@type": "LocationFeatureSpecification", name: "Steam shower", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Heated outdoor swimming pool (seasonal, May–September)", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Two large outdoor hot tubs (year-round)", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Indoor spa (year-round)", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Private cedar sauna (year-round)", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Steam shower (year-round)", value: true },
       { "@type": "LocationFeatureSpecification", name: "Clay tennis court", value: true },
       { "@type": "LocationFeatureSpecification", name: "Private fitness center and gym", value: true },
       { "@type": "LocationFeatureSpecification", name: "Game room and pool table", value: true },
@@ -180,7 +181,15 @@ export function getEventVenueSchema() {
     ],
     description:
       "Stowe's luxury private mansion and manor estate wedding and executive retreat venue on 28 private acres in Vermont, featuring an 11,400 sq ft residence with on-site lodging for 20 overnight guests and tented meadow receptions up to 300 guests.",
+    priceRange: "$$$$",
     maximumAttendeeCapacity: 300,
+    amenityFeature: [
+      { "@type": "LocationFeatureSpecification", name: "Tented Upper Meadow receptions up to 300 guests", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Year-round indoor Great Room ceremonies up to 20 guests", value: true },
+      { "@type": "LocationFeatureSpecification", name: "On-site overnight lodging for 20 guests across 8 bedrooms", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Custom in-house private chef menus with zero food & beverage minimums", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Full weekend estate buyouts (Friday–Sunday) and custom stays", value: true },
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Stowe",

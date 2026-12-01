@@ -80,7 +80,7 @@ const retreatFaqs: FaqItem[] = [
   {
     question: "If we bring 12 to 18 people, what does the bedroom and bathroom setup look like?",
     answer:
-      "The 11,400-square-foot residence has 8 bedrooms and 8 full bathrooms sleeping up to 20 overnight guests, so groups of more than 8 pair some bedrooms (including double-queen and twin layouts) while keeping en-suite convenience. The second floor also includes a self-contained apartment suite with its own kitchen, living room, primary bedroom, and twin bedroom.",
+      "The 11,400-square-foot residence has 8 bedrooms and 8 bathrooms sleeping up to 20 overnight guests, so groups of more than 8 pair some bedrooms (including double-queen and twin layouts) with convenient bathroom access across every wing. The second floor also includes a self-contained apartment suite with its own kitchen, living room, primary bedroom, and twin bedroom.",
   },
   {
     question: "Where can our team hold working sessions, and how reliable is the Wi-Fi for video calls?",
@@ -283,16 +283,7 @@ export default function RetreatsPage() {
       <FaqSection
         className="!bg-[#f8f3ea]"
         title="Executive retreat questions"
-        details={[
-          "Edson Hill Road area, Stowe, Vermont",
-          "45 minutes from Burlington International Airport (BTV)",
-          "Private corporate and leadership stays across all seasons",
-        ]}
         items={retreatFaqs}
-        photo={{
-          basePath: "/gallery/enhanced/96",
-          alt: "Private on-site fitness room at Eden: The Lemelson Estate",
-        }}
       />
 
       {/* Dark Split CTA */}

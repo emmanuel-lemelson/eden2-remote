@@ -117,6 +117,41 @@ const distances = [
   { place: "Smugglers' Notch State Park", time: "6 min drive" },
 ];
 
+const stayFactRows = [
+  {
+    spec: "Capacity & bedrooms",
+    details: "8 bedrooms, 8 full bathrooms across 11,400 sq ft; sleeps up to 20 guests overnight with no minimum guest count.",
+  },
+  {
+    spec: "Sleeping layout",
+    details: "1st floor: second primary suite + 3 guest bedrooms. 2nd floor: main primary suite with mountain balcony, nursery, plus a self-contained apartment suite (kitchen, living room, primary bedroom & twin bedroom).",
+  },
+  {
+    spec: "Pool, hot tubs & spa",
+    details: "Heated outdoor pool open seasonally (May–September). Two outdoor hot tubs, indoor spa, dry cedar sauna, and steam shower available year-round.",
+  },
+  {
+    spec: "Direct booking & fees",
+    details: "Book direct on lemelsonestate.com with zero Airbnb, Vrbo, or Expedia guest service fees (typically saving 14%–18%+). Seasonal rates vary by dates and length of stay—inquire for a direct quote.",
+  },
+  {
+    spec: "Pets",
+    details: "Pet-friendly stays across 28 private acres, with dog-friendly trails in Wiessner Woods a 5-minute walk away.",
+  },
+  {
+    spec: "Connectivity & work",
+    details: "High-speed fiber-optic Wi-Fi throughout, dedicated second-floor executive office, Sonos audio, and 86-inch smart TV.",
+  },
+  {
+    spec: "Location & airport",
+    details: "Edson Hill Road area of Stowe, Vermont—5 min drive to Stowe Mountain Resort and Stowe Village; ~45 min from Burlington International Airport (BTV).",
+  },
+  {
+    spec: "Verified guest rating",
+    details: "5.0 stars across 62 verified reviews on Airbnb, Vrbo, Expedia, The Knot, and Zola.",
+  },
+];
+
 const staysFaqs: FaqItem[] = [
   {
     question: "Why book directly on lemelsonestate.com instead of through Airbnb or Vrbo?",
@@ -332,6 +367,9 @@ export default function StaysPage() {
                   Located in the quiet Edson Hill Road area with quick access to Mount Mansfield lifts, October foliage drives, and Stowe trails.
                 </p>
                 <div className="flex flex-col items-start gap-y-2.5 pt-2 text-[15px] font-semibold text-[#1f1b17] sm:flex-row sm:flex-wrap sm:gap-x-6">
+                  <Link href="/guides/vermont-luxury-estate-rental/" className="underline underline-offset-4 transition hover:text-[#6f5a2e]">
+                    Vermont luxury estate guide →
+                  </Link>
                   <Link href="/guides/ski-season/" className="underline underline-offset-4 transition hover:text-[#6f5a2e]">
                     Ski &amp; winter stays →
                   </Link>
@@ -357,22 +395,42 @@ export default function StaysPage() {
               </dl>
             </div>
           </RevealBlock>
+          <RevealBlock delayMs={50} className="space-y-6">
+            <div className="space-y-2.5">
+              <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+                Estate specifications &amp; booking policies
+              </h2>
+              <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+                Verified property details, seasonal amenity availability, and direct-booking terms for planning a Stowe stay at Eden.
+              </p>
+            </div>
+
+            <div className="overflow-x-auto rounded-2xl border border-[#e7dfd1]">
+              <table className="w-full min-w-[560px] border-collapse text-left text-sm md:text-[15px]">
+                <thead>
+                  <tr className="border-b border-[#e7dfd1] bg-[#f8f3ea] text-[#1f1b17]">
+                    <th className="w-[30%] px-5 py-3.5 font-semibold">Category</th>
+                    <th className="px-5 py-3.5 font-semibold">Verified Details</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#eee7da] bg-white text-[#44403c]">
+                  {stayFactRows.map((row) => (
+                    <tr key={row.spec} className="align-top">
+                      <td className="px-5 py-3.5 font-semibold text-[#1f1b17]">{row.spec}</td>
+                      <td className="px-5 py-3.5 leading-relaxed">{row.details}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </RevealBlock>
         </div>
       </section>
 
       <FaqSection
-        className="!pt-4 md:!pt-6"
-        title="Stowe stay questions"
-        details={[
-          "Edson Hill Road area, Stowe, Vermont",
-          "Pet-friendly private estate stays",
-          "No third-party Airbnb or Vrbo service fees",
-        ]}
+        className="!bg-[#f8f3ea]"
+        title="Common questions"
         items={staysFaqs}
-        photo={{
-          basePath: "/gallery/enhanced/31",
-          alt: "Three-seasons sunroom with stone fireplace and wicker seating at Eden",
-        }}
       />
 
       {/* Dark Split CTA */}

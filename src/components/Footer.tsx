@@ -23,8 +23,10 @@ const footerColumns = [
   },
   {
     heading: "Guides",
-    label: "Seasonal and wedding guides",
+    label: "Seasonal and estate guides",
     links: [
+      { name: "Vermont Luxury Estate", href: "/guides/vermont-luxury-estate-rental/" },
+      { name: "Estate Wedding Guide", href: "/guides/stowe-estate-wedding-guide/" },
       { name: "Ski Season", href: "/guides/ski-season/" },
       { name: "Fall Foliage", href: "/guides/stowe-fall-foliage/" },
       { name: "Family Reunions", href: "/guides/stowe-family-reunions/" },
