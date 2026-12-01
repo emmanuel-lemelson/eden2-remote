@@ -374,24 +374,50 @@ export default function Home() {
             description="Your Private Vermont Resort"
           />
 
-          <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 sm:gap-5">
-            {galleryPreview.map((item) => {
-              return (
+          <div className="grid gap-4 md:grid-cols-12 md:items-stretch sm:gap-5">
+            {galleryPreview[0] ? (
+              <div className="group relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-white/70 bg-white/60 shadow-[0_24px_48px_-32px_rgba(58,45,20,0.55)] md:col-span-7 md:aspect-auto">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcSet={galleryPreview[0].avifSrcSet}
+                    sizes="(min-width: 768px) 58vw, 100vw"
+                  />
+                  <source
+                    type="image/webp"
+                    srcSet={galleryPreview[0].srcSet}
+                    sizes="(min-width: 768px) 58vw, 100vw"
+                  />
+                  <img
+                    src={galleryPreview[0].src}
+                    alt={galleryPreview[0].alt}
+                    loading="eager"
+                    fetchPriority="low"
+                    decoding="async"
+                    className="pointer-events-none h-full w-full object-cover md:absolute md:inset-0"
+                  />
+                </picture>
+                <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/25 via-transparent to-black/15 opacity-40" />
+              </div>
+            ) : null}
+
+            <div className="grid gap-4 sm:grid-cols-2 md:col-span-5 md:grid-cols-1 sm:gap-5">
+              {galleryPreview.slice(1).map((item) => (
                 <div
                   key={item.src}
                   className="group relative overflow-hidden rounded-3xl border border-white/70 bg-white/60 shadow-[0_24px_48px_-32px_rgba(58,45,20,0.55)]"
                 >
-                  <div className="relative aspect-[4/5] w-full overflow-hidden">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden">
                     <picture>
                       <source
                         type="image/avif"
                         srcSet={item.avifSrcSet}
-                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                        sizes="(min-width: 768px) 40vw, (min-width: 640px) 50vw, 100vw"
                       />
                       <source
                         type="image/webp"
                         srcSet={item.srcSet}
-                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                        sizes="(min-width: 768px) 40vw, (min-width: 640px) 50vw, 100vw"
                       />
                       <img
                         src={item.src}
@@ -405,8 +431,8 @@ export default function Home() {
                     <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/25 via-transparent to-black/15 opacity-40" />
                   </div>
                 </div>
-              );
-            })}
+              ))}
+            </div>
           </div>
 
           <div className="flex justify-center">

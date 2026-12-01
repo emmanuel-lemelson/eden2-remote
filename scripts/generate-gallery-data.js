@@ -66,7 +66,6 @@ const gallerySectionConfig = [
       9,   // Wood-carved stag sculpture on starburst inlaid table
       31,  // Sunroom wicker seating showing stone fireplace and lit fire
       30,  // Sunroom featuring custom wicker furniture, stone-tiled floor
-      107, // Executive study/office on upper level with circular window
       57,  // Spacious home office/library with wooden desk, stained-glass lamp
       16,  // Warm, cozy study/media room and library bookshelves
       11   // Christmas tree glowing with warm lights next to snowy forest window
@@ -146,6 +145,8 @@ const gallerySectionConfig = [
       83,  // Bride and groom embracing in snow courtyard of estate
       82,  // Winter bride in white wedding gown and white fur wrap
       14,  // Indoor portrait of bride and groom on grand wooden staircase
+      115, // Solo bride in lace wedding gown with cathedral veil on grand staircase
+      116, // Back view of bride in ivory open-back gown descending grand curved staircase
       21,  // Indoor portrait of bride standing next to console table
       84,  // Rustic wooden chapel in snowy pine forest with sun rays
       63,  // Magical winter night snow-laden pine forest under starry night sky

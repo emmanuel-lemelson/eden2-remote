@@ -195,7 +195,6 @@
       9,
       31,
       30,
-      107,
       57,
       16,
       11
@@ -308,15 +307,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1264,
         "height": 848
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/107@1200w.webp",
-        "alt": "High-end home office or executive study on the upper level. Features a large dark wood desk with a brown leather chair, dual computer monitors, a printer, built-in bookshelves, an ornate stained-glass ceiling dome fixture, a patterned rug over hardwood floors, and a large circular window showing bright daylight. [Season: Summer] [Lighting: Bright, natural daylight] [Content: Executive office, double monitors, wood desk, circular window, library study]",
-        "srcset": "/gallery/Eden-Site%20Photos/107@400w.webp 400w, /gallery/Eden-Site%20Photos/107@800w.webp 800w, /gallery/Eden-Site%20Photos/107@1200w.webp 1200w, /gallery/Eden-Site%20Photos/107@1600w.webp 1600w, /gallery/Eden-Site%20Photos/107@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/107@400w.avif 400w, /gallery/Eden-Site%20Photos/107@800w.avif 800w, /gallery/Eden-Site%20Photos/107@1200w.avif 1200w, /gallery/Eden-Site%20Photos/107@1600w.avif 1600w, /gallery/Eden-Site%20Photos/107@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1707
       },
       {
         "src": "/gallery/enhanced/57@1200w.webp",
@@ -715,6 +705,8 @@
       83,
       82,
       14,
+      115,
+      116,
       21,
       84,
       63,
@@ -848,13 +840,13 @@
         "height": 1200
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/82@1200w.webp",
-        "alt": "Bride in a white wedding gown and white fur wrap standing in a snowy landscape. The background is softly blurred snow. [Season: Winter] [Lighting: Soft, diffused winter daylight] [Content: Winter bride, wedding dress, fur wrap, outdoor winter portrait]",
-        "srcset": "/gallery/Eden-Site%20Photos/82@400w.webp 400w, /gallery/Eden-Site%20Photos/82@800w.webp 800w, /gallery/Eden-Site%20Photos/82@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/82@400w.avif 400w, /gallery/Eden-Site%20Photos/82@800w.avif 800w, /gallery/Eden-Site%20Photos/82@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/82@800w.webp",
+        "alt": "Winter bride in a beaded white wedding gown, white fur wrap, and flowing veil standing in the snow outside Eden: The Lemelson Estate with warm glowing windows in the background. [Season: Winter] [Lighting: Warm golden winter sunlight] [Content: Winter bride, wedding dress, fur wrap, snowy estate exterior]",
+        "srcset": "/gallery/Eden-Site%20Photos/82@400w.webp 400w, /gallery/Eden-Site%20Photos/82@800w.webp 800w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/82@400w.avif 400w, /gallery/Eden-Site%20Photos/82@800w.avif 800w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 768,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/14@1200w.webp",
@@ -866,13 +858,31 @@
         "height": 1200
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/21@1200w.webp",
-        "alt": "Indoor shot of a bride in a white wedding dress and a white fur shoulder wrap, standing next to a wooden console table. The background features light beige walls with elegant trim. [Season: Indoor] [Lighting: Soft, warm indoor lighting] [Content: Bride portrait, formal dress, hallway interior]",
-        "srcset": "/gallery/Eden-Site%20Photos/21@400w.webp 400w, /gallery/Eden-Site%20Photos/21@800w.webp 800w, /gallery/Eden-Site%20Photos/21@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/21@400w.avif 400w, /gallery/Eden-Site%20Photos/21@800w.avif 800w, /gallery/Eden-Site%20Photos/21@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/115@800w.webp",
+        "alt": "Solo bridal portrait on Eden's curved floral-runner staircase showing a bride in a long-sleeve lace mermaid wedding gown with a cathedral veil holding a white floral bouquet beside tall winter windows. [Season: Winter] [Lighting: Bright natural window daylight] [Content: Bride portrait, lace wedding gown, cathedral veil, curved staircase, floral stair runner]",
+        "srcset": "/gallery/Eden-Site%20Photos/115@400w.webp 400w, /gallery/Eden-Site%20Photos/115@800w.webp 800w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/115@400w.avif 400w, /gallery/Eden-Site%20Photos/115@800w.avif 800w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 684,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/116@800w.webp",
+        "alt": "High-angle bridal portrait showing the back of a bride in an ivory long-sleeve open-back wedding gown with pearl buttons down the train descending Eden's curved floral-runner staircase beside sunlit windows. [Season: Summer/Autumn] [Lighting: Soft natural daylight] [Content: Bride portrait, open-back wedding gown, curved staircase, floral stair runner, estate interior]",
+        "srcset": "/gallery/Eden-Site%20Photos/116@400w.webp 400w, /gallery/Eden-Site%20Photos/116@800w.webp 800w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/116@400w.avif 400w, /gallery/Eden-Site%20Photos/116@800w.avif 800w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 682,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/21@800w.webp",
+        "alt": "Indoor bridal portrait at Eden: The Lemelson Estate showing a bride in a beaded white wedding gown, white fur wrap, pearl necklace, and veil standing beside a carved wooden console table and ornate oval mirror by a sunlit window. [Season: Indoor] [Lighting: Soft, warm indoor daylight] [Content: Bride portrait, formal dress, console table, ornate mirror, hallway interior]",
+        "srcset": "/gallery/Eden-Site%20Photos/21@400w.webp 400w, /gallery/Eden-Site%20Photos/21@800w.webp 800w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/21@400w.avif 400w, /gallery/Eden-Site%20Photos/21@800w.avif 800w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 768,
+        "height": 1024
       },
       {
         "src": "/gallery/enhanced/84@1200w.webp",
