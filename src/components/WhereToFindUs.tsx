@@ -24,7 +24,7 @@ const platforms: Platform[] = [
     hoverBgColor: "hover:bg-[#FF4C6E]",
     logoWidth: 60,
     logoHeight: 20,
-    logoClassName: "h-5 w-auto sm:h-6",
+    logoClassName: "h-5 w-auto max-w-full object-contain sm:h-6",
   },
   {
     name: "Vrbo",
@@ -35,7 +35,7 @@ const platforms: Platform[] = [
     hoverBgColor: "hover:bg-stone-100",
     logoWidth: 60,
     logoHeight: 20,
-    logoClassName: "h-6 w-auto sm:h-7",
+    logoClassName: "h-5 w-auto max-w-full object-contain sm:h-6",
   },
   {
     name: "Expedia",
@@ -46,7 +46,7 @@ const platforms: Platform[] = [
     hoverBgColor: "hover:bg-[#1D2A52]",
     logoWidth: 112,
     logoHeight: 25,
-    logoClassName: "h-auto w-auto",
+    logoClassName: "h-[18px] w-auto max-w-full object-contain sm:h-[22px]",
   },
   {
     name: "The Knot",
@@ -56,7 +56,7 @@ const platforms: Platform[] = [
     bgColor: "bg-[#FF44CB]",
     logoWidth: 124,
     logoHeight: 29,
-    logoClassName: "h-4 w-auto sm:h-5",
+    logoClassName: "h-4 w-auto max-w-full object-contain sm:h-5",
   },
   {
     name: "Zola",
@@ -68,7 +68,7 @@ const platforms: Platform[] = [
     hoverBorderColor: "hover:border-white/80",
     logoWidth: 88,
     logoHeight: 24,
-    logoClassName: "h-5 w-auto sm:h-7",
+    logoClassName: "h-5 w-auto max-w-full object-contain sm:h-6",
   },
   {
     name: "WeddingWire",
@@ -80,7 +80,7 @@ const platforms: Platform[] = [
     hoverBgColor: "hover:bg-[#F3FBFB]",
     logoWidth: 112,
     logoHeight: 28,
-    logoClassName: "h-[32px] w-auto sm:h-[40px] max-w-full object-contain",
+    logoClassName: "h-5 w-auto max-w-full object-contain sm:h-6",
   },
 ];
 
@@ -110,7 +110,7 @@ export function WhereToFindUs({
               href={platform.href}
               target="_blank"
               rel="noopener noreferrer"
-              className={`inline-flex w-full max-w-[120px] h-10 sm:h-12 items-center justify-center rounded-full shadow-lg shadow-black/10 transition-colors transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#8f7845] sm:max-w-none ${platform.name === "WeddingWire" ? "px-1.5 sm:px-3" : "px-3 sm:px-6"} ${platform.bgColor} ${platform.hoverBgColor || ""} ${platform.borderColor ? `border ${platform.borderColor}` : ""} ${platform.hoverBorderColor || ""}`}
+              className={`inline-flex w-full max-w-[120px] h-10 sm:h-12 items-center justify-center overflow-hidden rounded-full shadow-lg shadow-black/10 transition-colors transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#8f7845] sm:max-w-none px-3 sm:px-5 lg:px-4 ${platform.bgColor} ${platform.hoverBgColor || ""} ${platform.borderColor ? `border ${platform.borderColor}` : ""} ${platform.hoverBorderColor || ""}`}
               aria-label={`View Eden on ${platform.name}`}
             >
               <img
