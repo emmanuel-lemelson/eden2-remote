@@ -83,7 +83,7 @@ export function FloorPlanTabs() {
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div className="space-y-2">
           <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
             Architectural floor plans
@@ -93,7 +93,7 @@ export function FloorPlanTabs() {
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Estate floor levels">
+        <div className="flex shrink-0 flex-wrap gap-2" role="tablist" aria-label="Estate floor levels">
           {FLOORS.map((floor) => {
             const isSelected = floor.id === active.id;
             return (
@@ -103,7 +103,7 @@ export function FloorPlanTabs() {
                 role="tab"
                 aria-selected={isSelected}
                 onClick={() => setActiveId(floor.id)}
-                className={`cursor-pointer rounded-full px-4 py-2 text-sm font-medium transition duration-200 ${
+                className={`cursor-pointer whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition duration-200 ${
                   isSelected
                     ? "bg-[#111111] text-white"
                     : "bg-[#f8f3ea] text-[#1f1b17] hover:bg-[#efe6d6]"

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 function getPlatformUrl(platform: string): string {
   const norm = platform.toLowerCase().trim();
@@ -217,13 +217,22 @@ export function TestimonialCarousel({
   testimonials,
 }: TestimonialCarouselProps) {
   const [page, setPage] = useState(0);
+  const [isTablet, setIsTablet] = useState(false);
   const items = useMemo(() => testimonials.filter(Boolean), [testimonials]);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 768px) and (max-width: 1023px)");
+    const update = () => setIsTablet(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
 
   if (items.length === 0) {
     return null;
   }
 
-  const pageSize = 3;
+  const pageSize = isTablet ? 2 : 3;
   const totalPages = Math.max(1, Math.ceil(items.length / pageSize));
   const safePage = page % totalPages;
   const start = safePage * pageSize;

@@ -234,7 +234,7 @@ export default function DiningPage() {
           </RevealBlock>
 
           <RevealBlock delayMs={60}>
-            <div className="grid gap-x-6 gap-y-5 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-8 lg:grid-cols-3">
+            <div className="grid gap-x-6 gap-y-5 md:grid-cols-3 md:gap-x-6 md:gap-y-6 lg:gap-x-8 lg:gap-y-8">
               {culinaryPillars.map((item) => (
                 <div key={item.title}>
                   <h3 className="text-lg font-medium text-[#1f1b17] md:text-xl">{item.title}</h3>

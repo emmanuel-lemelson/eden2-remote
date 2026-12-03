@@ -317,12 +317,12 @@ export default function Home() {
             title="Luxury stays, weddings, executive retreats"
           />
 
-          <div className="grid gap-4 md:grid-cols-3 md:gap-5">
+          <div className="grid gap-4 md:grid-cols-3 lg:gap-5">
             {experienceCards.map((card) => (
               <Link
                 key={card.href}
                 href={card.href}
-                className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_16px_40px_-28px_rgba(58,45,20,0.18)] transition duration-300 hover:shadow-[0_24px_48px_-28px_rgba(58,45,20,0.28)]"
+                className="@container group flex flex-col overflow-hidden rounded-3xl bg-white shadow-[0_16px_40px_-28px_rgba(58,45,20,0.18)] transition duration-300 hover:shadow-[0_24px_48px_-28px_rgba(58,45,20,0.28)]"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <ResponsivePhoto
@@ -333,9 +333,9 @@ export default function Home() {
                     className={card.imgClass}
                   />
                 </div>
-                <div className="flex flex-1 flex-col justify-between p-6">
+                <div className="flex flex-1 flex-col justify-between p-4 @[260px]:p-6">
                   <div>
-                    <h3 className="text-xl font-medium tracking-tight text-stone-900 md:text-2xl">
+                    <h3 className="text-[19px] font-medium leading-snug tracking-tight text-stone-900 @[260px]:text-2xl">
                       {card.title}
                     </h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-stone-700">
@@ -343,7 +343,7 @@ export default function Home() {
                     </p>
                   </div>
                   <div className="pt-5">
-                    <span className="inline-flex items-center rounded-full bg-[#111111] px-5 py-2 text-xs font-semibold text-white transition duration-200 group-hover:bg-stone-800">
+                    <span className="inline-flex w-full items-center justify-center whitespace-nowrap rounded-full bg-[#111111] px-3 py-2 text-[11px] font-semibold text-white transition duration-200 group-hover:bg-stone-800 @[260px]:w-auto @[260px]:px-5 @[260px]:text-xs">
                       {card.cta}
                     </span>
                   </div>

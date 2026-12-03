@@ -84,8 +84,8 @@ export function Footer() {
   return (
     <footer className="border-t border-[#d2c4a3]/50 bg-[#fdfbf7]/90">
       <div className="lux-container py-8 md:py-10">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-12 md:gap-8">
-          <div className="md:col-span-5">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-8">
+          <div className="md:flex md:items-center md:justify-between lg:col-span-5 lg:block">
             <Link
               href="/"
               aria-label="Eden Estate Home"
@@ -100,9 +100,9 @@ export function Footer() {
                 className="h-16 w-auto object-contain md:h-20"
               />
             </Link>
-            <div className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-stone-700 md:flex-col md:items-start md:gap-y-0.5">
+            <div className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-stone-700 md:mt-0 lg:mt-4 lg:flex-col lg:items-start lg:gap-y-0.5">
               <span className="text-stone-700">Stowe, Vermont</span>
-              <span aria-hidden="true" className="text-stone-400 md:hidden">
+              <span aria-hidden="true" className="text-stone-400 lg:hidden">
                 ·
               </span>
               <a
@@ -114,7 +114,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-8 md:col-span-7">
+          <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-8 lg:col-span-7">
             {footerColumns.map((col) => (
               <nav key={col.heading} aria-label={col.label}>
                 <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#8f7845]">
