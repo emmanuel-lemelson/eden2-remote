@@ -11,14 +11,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 const PAGE_URL = `${PRODUCTION_URL}/guides/stowe-estate-wedding-guide/`;
 
 export const metadata: Metadata = {
-  title: "Stowe, VT Private Estate Wedding Planning Guide (Formats & Logistics) | Eden",
+  title: "Stowe Private Estate Wedding Planning Guide | Eden",
   description:
-    "Plan a private estate wedding in Stowe, Vermont: compare 28-acre estate buyouts vs. resorts, explore weekend buyout formats, Upper Meadow tented receptions up to 300 guests, intimate Great Room ceremonies (≤20), and zero F&B minimums at Eden.",
+    "Plan a Stowe estate wedding: weekend buyouts, Upper Meadow tented receptions up to 300, Great Room ceremonies, zero F&B minimums.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Stowe, VT Private Estate Wedding Planning Guide (Formats & Logistics) | Eden",
+    title: "Stowe Private Estate Wedding Planning Guide | Eden",
     description:
       "Complete 2026 guide to private estate weddings in Stowe, VT: estate vs. resort comparison, weekend buyout formats, tented meadow logistics up to 300 guests, on-site lodging for 20, and zero food & beverage minimums.",
     url: PAGE_URL,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Stowe, VT Private Estate Wedding Planning Guide (Formats & Logistics) | Eden",
+    title: "Stowe Private Estate Wedding Planning Guide | Eden",
     description:
       "Compare private estate vs. resort weddings in Stowe, VT. Explore buyout formats, Upper Meadow tent logistics up to 300 guests & zero F&B minimums at Eden.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

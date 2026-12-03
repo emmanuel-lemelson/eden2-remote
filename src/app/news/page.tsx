@@ -6,16 +6,16 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "News | Eden: The Lemelson Estate",
+  title: "News & Press | Eden: The Lemelson Estate",
   description:
-    "Latest updates and press from Eden: The Lemelson Estate in Stowe, Vermont.",
+    "Latest updates and press from Eden: The Lemelson Estate, a private estate in Stowe, Vermont, including corporate retreat news.",
   alternates: {
     canonical: "https://lemelsonestate.com/news/",
   },
   openGraph: {
-    title: "News | Eden: The Lemelson Estate",
+    title: "News & Press | Eden: The Lemelson Estate",
     description:
-      "Latest updates and press from Eden: The Lemelson Estate in Stowe, Vermont.",
+      "Latest updates and press from Eden: The Lemelson Estate, a private estate in Stowe, Vermont, including corporate retreat news.",
     url: "https://lemelsonestate.com/news/",
     images: [
       {
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "News | Eden: The Lemelson Estate",
+    title: "News & Press | Eden: The Lemelson Estate",
     description:
-      "Latest updates and press from Eden: The Lemelson Estate in Stowe, Vermont.",
+      "Latest updates and press from Eden: The Lemelson Estate, a private estate in Stowe, Vermont, including corporate retreat news.",
     images: ["https://lemelsonestate.com/opengraph-image.png"],
   },
 };

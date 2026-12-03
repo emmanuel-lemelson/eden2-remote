@@ -9,6 +9,5 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
     },
     sitemap: "https://lemelsonestate.com/sitemap.xml",
-    host: "https://lemelsonestate.com",
   };
 }

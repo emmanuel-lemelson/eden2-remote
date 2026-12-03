@@ -9,14 +9,14 @@ import { PRODUCTION_URL } from "@/lib/seo-schema";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Private Chef Dining & Stowe Fine Dining | Eden: The Lemelson Estate",
+  title: "Private Chef Dining & Stowe Restaurants | Eden",
   description:
-    "Enjoy private chef dinners, wine pairings, pre-arrival grocery stocking, and Stowe's best restaurants minutes from Eden: The Lemelson Estate in Stowe, Vermont.",
+    "Private chef dinners, wine pairings and pre-arrival grocery stocking at Eden, with Stowe's best restaurants minutes away.",
   alternates: {
     canonical: `${PRODUCTION_URL}/dining/`,
   },
   openGraph: {
-    title: "Private Chef Dining & Stowe Fine Dining | Eden: The Lemelson Estate",
+    title: "Private Chef Dining & Stowe Restaurants | Eden",
     description:
       "Multi-course dinners with our private in-house chef, gourmet kitchen, sunlit breakfast nook, and Stowe & Waterbury fine dining minutes from Eden.",
     url: `${PRODUCTION_URL}/dining/`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Private Chef Dining & Stowe Fine Dining | Eden: The Lemelson Estate",
+    title: "Private Chef Dining & Stowe Restaurants | Eden",
     description:
       "Private chef dinners, pre-arrival grocery stocking, and Stowe & Waterbury fine dining minutes from Eden.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

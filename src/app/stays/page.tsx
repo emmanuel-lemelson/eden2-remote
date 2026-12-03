@@ -12,16 +12,16 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Luxury Vacation Rental in Stowe, VT | 8-Bedroom Mountain Estate — Eden",
+  title: "Luxury Vacation Rental in Stowe, VT | Eden",
   description:
-    "Book direct at Eden: an 11,400 sq ft, 8-bedroom pet-friendly luxury vacation rental in Stowe, Vermont. Sleeps 20, 5 min from Stowe Mountain Resort, with heated pool, 3 hot tubs, sauna, gym & concierge.",
+    "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate in Stowe, 5 minutes from Stowe Mountain Resort. Sleeps 20.",
   alternates: {
     canonical: `${PRODUCTION_URL}/stays/`,
   },
   openGraph: {
-    title: "Luxury Vacation Rental in Stowe, VT | 8-Bedroom Mountain Estate — Eden",
+    title: "Luxury Vacation Rental in Stowe, VT | Eden",
     description:
-      "Book direct at Eden: an 11,400 sq ft, 8-bedroom pet-friendly luxury vacation rental in Stowe, Vermont. Sleeps 20, 5 min from Stowe Mountain Resort, with heated pool, 3 hot tubs, sauna, gym & concierge.",
+      "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate in Stowe, 5 minutes from Stowe Mountain Resort. Sleeps 20.",
     url: `${PRODUCTION_URL}/stays/`,
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Luxury Vacation Rental in Stowe, VT | 8-Bedroom Mountain Estate — Eden",
+    title: "Luxury Vacation Rental in Stowe, VT | Eden",
     description:
       "8-bedroom, 11,400 sq ft pet-friendly luxury estate in Stowe, Vermont. Sleeps 20 guests, 5 min from Stowe Mountain Resort. Book direct with zero platform fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

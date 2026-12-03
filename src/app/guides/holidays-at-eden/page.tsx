@@ -9,14 +9,14 @@ import { PRODUCTION_URL } from "@/lib/seo-schema";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Holidays at Eden | Stowe Christmas, Thanksgiving & NYE Estate Rental",
+  title: "Stowe Holiday Estate Rental: Christmas & NYE | Eden",
   description:
-    "Celebrate Thanksgiving, Christmas, and New Year's Eve in Stowe, VT at Eden: The Lemelson Estate. 8 bedrooms sleeping 20 across 28 snowy acres with private chef holiday feasts, bespoke Christmas trees, roaring hearths & steaming winter spas.",
+    "Thanksgiving, Christmas and New Year's Eve at Eden: 8 bedrooms sleeping 20 on 28 acres, private chef feasts, hearths and winter spas.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/holidays-at-eden/`,
   },
   openGraph: {
-    title: "Holidays at Eden | Stowe Christmas, Thanksgiving & NYE Estate Rental",
+    title: "Stowe Holiday Estate Rental: Christmas & NYE | Eden",
     description:
       "Gather up to 20 guests across 8 bedrooms and 28 private acres in Stowe for Thanksgiving, Christmas, and New Year's Eve—with private chef holiday feasts, bespoke Christmas trees, and steaming winter spas.",
     url: `${PRODUCTION_URL}/guides/holidays-at-eden/`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Holidays at Eden | Stowe Christmas, Thanksgiving & NYE Estate Rental",
+    title: "Stowe Holiday Estate Rental: Christmas & NYE | Eden",
     description:
       "Celebrate Thanksgiving, Christmas & New Year's Eve in Stowe, VT across 8 bedrooms and 28 snowy acres with private chef feasts and steaming winter spas.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

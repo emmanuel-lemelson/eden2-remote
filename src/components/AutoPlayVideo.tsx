@@ -1,11 +1,14 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import Image from 'next/image';
 
 type AutoPlayVideoProps = {
   src: string;
   poster?: string;
+  /** Responsive poster sources; the poster is the LCP element, so keep it light. */
+  posterAvifSrcSet?: string;
+  posterSrcSet?: string;
+  posterSizes?: string;
   className?: string;
 };
 
@@ -15,7 +18,14 @@ type AutoPlayVideoProps = {
  * when scrolled away. Keeps data usage minimal for non-viewing users.
  * Falls back to poster image if video fails to load or play.
  */
-export function AutoPlayVideo({ src, poster, className }: AutoPlayVideoProps) {
+export function AutoPlayVideo({
+  src,
+  poster,
+  posterAvifSrcSet,
+  posterSrcSet,
+  posterSizes = '100vw',
+  className,
+}: AutoPlayVideoProps) {
   const ref = useRef<HTMLVideoElement | null>(null);
   const [shouldLoad, setShouldLoad] = useState(false);
   const [videoFailed, setVideoFailed] = useState(false);
@@ -25,19 +35,36 @@ export function AutoPlayVideo({ src, poster, className }: AutoPlayVideoProps) {
     const node = ref.current;
     if (!node) return;
 
-    // Only observe once; if visible, we load & play.
+    // Only observe once; if visible, we load & play. Start observing after the
+    // page `load` event so the multi-MB video never competes with the poster
+    // (the LCP element) and other critical requests for bandwidth.
     const observer = new IntersectionObserver(
       (entries) => {
         const entry = entries[0];
         if (entry.isIntersecting) {
           setShouldLoad(true);
+          observer.disconnect();
         }
       },
       { rootMargin: '200px 0px' }
     );
 
-    observer.observe(node);
-    return () => observer.disconnect();
+    let timerId: ReturnType<typeof setTimeout> | null = null;
+    const startObserving = () => {
+      timerId = setTimeout(() => observer.observe(node), 250);
+    };
+
+    if (document.readyState === 'complete') {
+      startObserving();
+    } else {
+      window.addEventListener('load', startObserving, { once: true });
+    }
+
+    return () => {
+      window.removeEventListener('load', startObserving);
+      if (timerId !== null) clearTimeout(timerId);
+      observer.disconnect();
+    };
   }, []);
 
   useEffect(() => {
@@ -145,14 +172,21 @@ export function AutoPlayVideo({ src, poster, className }: AutoPlayVideoProps) {
     <div className={`relative h-full w-full ${className ?? ''}`}>
       {/* Fallback poster image (visible immediately) */}
       {poster ? (
-        <Image
-          src={poster}
-          alt="Eden Estate"
-          fill
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${showPoster ? 'opacity-100' : 'opacity-0'}`}
-          sizes="100vw"
-          priority
-        />
+        <picture>
+          {posterAvifSrcSet ? (
+            <source type="image/avif" srcSet={posterAvifSrcSet} sizes={posterSizes} />
+          ) : null}
+          {posterSrcSet ? (
+            <source type="image/webp" srcSet={posterSrcSet} sizes={posterSizes} />
+          ) : null}
+          <img
+            src={poster}
+            alt="Eden Estate"
+            fetchPriority="high"
+            decoding="async"
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${showPoster ? 'opacity-100' : 'opacity-0'}`}
+          />
+        </picture>
       ) : null}
 
       {/* Video layer fades in once playing */}
@@ -165,7 +199,8 @@ export function AutoPlayVideo({ src, poster, className }: AutoPlayVideoProps) {
         autoPlay
         // Do not fetch any data until visible.
         preload="metadata"
-        poster={poster}
+        // No `poster` attribute: the <picture> layer above already shows it,
+        // and a second poster request would fetch the full-size image.
         // Attach the source only when allowed to load (handled in effect).
       >
         {/* Intentionally avoid nested <source> for Safari; src set programmatically */}

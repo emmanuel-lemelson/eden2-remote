@@ -10,16 +10,16 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Best Stowe Family Vacation Rental & Reunion Estate (Sleeps 20) — Eden",
+  title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
   description:
-    "Book the best luxury family vacation rental in Stowe, VT—8 bedrooms sleeping 20 across 28 private acres with an 86-inch home cinema, mahogany billiards hall, game room, kids' playroom, heated pool, 3 hot tubs, clay tennis & zero platform fees.",
+    "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, kids' playroom, heated pool and clay tennis.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
   },
   openGraph: {
-    title: "Best Stowe Family Vacation Rental & Reunion Estate (Sleeps 20) — Eden",
+    title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
     description:
-      "Book the best luxury family vacation rental in Stowe, VT—8 bedrooms sleeping 20 across 28 private acres with an 86-inch home cinema, mahogany billiards hall, game room, kids' playroom, heated pool, 3 hot tubs, clay tennis & zero platform fees.",
+      "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, kids' playroom, heated pool and clay tennis.",
     url: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
     type: "website",
     images: [
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Best Stowe Family Vacation Rental & Reunion Estate (Sleeps 20) — Eden",
+    title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
     description:
-      "Book the best luxury family vacation rental in Stowe, VT—8 bedrooms sleeping 20 across 28 private acres with an 86-inch home cinema, mahogany billiards hall, game room, kids' playroom, heated pool, 3 hot tubs, clay tennis & zero platform fees.",
+      "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, kids' playroom, heated pool and clay tennis.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };

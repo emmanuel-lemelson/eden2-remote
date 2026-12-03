@@ -10,14 +10,14 @@ import { PRODUCTION_URL, getEventVenueSchema } from "@/lib/seo-schema";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Stowe, VT Luxury Mansion & Private Estate Wedding Venue | Eden",
+  title: "Stowe Estate Wedding Venue, Tented to 300 | Eden",
   description:
-    "Eden: The Lemelson Estate is a luxury mansion & private estate wedding venue in Stowe, Vermont on 28 private acres. Book a Friday–Sunday wedding weekend sleeping 20 overnight across 8 bedrooms with tented meadow receptions up to 300 guests and custom in-house chef menus with zero food & beverage minimums.",
+    "Private 28-acre Stowe estate wedding venue: Friday-Sunday weekends, tented meadow receptions up to 300, zero F&B minimums.",
   alternates: {
     canonical: `${PRODUCTION_URL}/weddings/`,
   },
   openGraph: {
-    title: "Stowe, VT Luxury Mansion & Private Estate Wedding Venue | Eden",
+    title: "Stowe Estate Wedding Venue, Tented to 300 | Eden",
     description:
       "Luxury mansion & private estate wedding venue in Stowe, Vermont on 28 private acres. Host Friday–Sunday wedding weekends sleeping 20 overnight across 8 bedrooms with tented meadow receptions up to 300 guests and custom in-house chef menus with zero food & beverage minimums.",
     url: `${PRODUCTION_URL}/weddings/`,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Stowe, VT Luxury Mansion & Private Estate Wedding Venue | Eden",
+    title: "Stowe Estate Wedding Venue, Tented to 300 | Eden",
     description:
       "Luxury mansion & private estate wedding venue in Stowe, VT on 28 private acres. Friday–Sunday wedding weekends sleeping 20 overnight across 8 bedrooms, tented meadow receptions up to 300 guests & custom in-house chef menus with zero food & beverage minimums.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
@@ -219,14 +219,26 @@ export default function WeddingsPage() {
 
         <div className="lux-container mt-5 md:mt-8">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl md:rounded-3xl">
-            <img
-              src="/images/wedding-couple-editorial.jpg"
-              alt="Bride and groom embracing at golden hour on the grounds of Eden: The Lemelson Estate with a glowing white sailcloth wedding tent and Vermont's Green Mountains behind them"
-              width={1376}
-              height={768}
-              fetchPriority="high"
-              className="h-full w-full object-cover object-center"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/images/wedding-couple-editorial@400w.avif 400w, /images/wedding-couple-editorial@800w.avif 800w, /images/wedding-couple-editorial@1200w.avif 1200w"
+                sizes="(min-width: 1152px) 1152px, 100vw"
+              />
+              <source
+                type="image/webp"
+                srcSet="/images/wedding-couple-editorial@400w.webp 400w, /images/wedding-couple-editorial@800w.webp 800w, /images/wedding-couple-editorial@1200w.webp 1200w"
+                sizes="(min-width: 1152px) 1152px, 100vw"
+              />
+              <img
+                src="/images/wedding-couple-editorial.jpg"
+                alt="Bride and groom embracing at golden hour on the grounds of Eden: The Lemelson Estate with a glowing white sailcloth wedding tent and Vermont's Green Mountains behind them"
+                width={1376}
+                height={768}
+                fetchPriority="high"
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
           </div>
         </div>
       </section>

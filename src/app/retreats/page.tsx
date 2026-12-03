@@ -11,16 +11,16 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Corporate & Executive Retreat Venue in Stowe, Vermont — Eden",
+  title: "Corporate Retreat Venue in Stowe, Vermont | Eden",
   description:
-    "Host a private corporate retreat or executive offsite in Stowe, VT on 28 secluded acres. Sleeps 20 guests, fiber-optic internet, breakout rooms, private chef dining & custom mountain itineraries.",
+    "Private executive retreats on 28 acres in Stowe: sleeps 20, fiber-optic internet, breakout rooms, private chef dining.",
   alternates: {
     canonical: `${PRODUCTION_URL}/retreats/`,
   },
   openGraph: {
-    title: "Corporate & Executive Retreat Venue in Stowe, Vermont — Eden",
+    title: "Corporate Retreat Venue in Stowe, Vermont | Eden",
     description:
-      "Host a private corporate retreat or executive offsite in Stowe, VT on 28 secluded acres. Sleeps 20 guests, fiber-optic internet, breakout rooms, private chef dining & custom mountain itineraries.",
+      "Private executive retreats on 28 acres in Stowe: sleeps 20, fiber-optic internet, breakout rooms, private chef dining.",
     url: `${PRODUCTION_URL}/retreats/`,
     type: "website",
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Corporate & Executive Retreat Venue in Stowe, Vermont — Eden",
+    title: "Corporate Retreat Venue in Stowe, Vermont | Eden",
     description:
       "Full 28-acre private estate stays for executive offsites, board meetings & client retreats in Stowe, VT. Fiber internet, custom dining, sleeps 20.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

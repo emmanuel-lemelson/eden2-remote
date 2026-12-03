@@ -23,14 +23,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 const CANONICAL_HOME = `${PRODUCTION_URL}/`;
 
 export const metadata: Metadata = {
-  title: "Eden: The Lemelson Estate | Luxury Vacation Rental & Wedding Venue in Stowe, VT",
+  title: "Eden: The Lemelson Estate | Stowe VT Rental & Wedding Venue",
   description:
-    "Book direct at Eden: The Lemelson Estate—an 11,400 sq ft, 8-bedroom pet-friendly luxury vacation rental, private estate wedding venue, and corporate retreat on 28 acres in Stowe, Vermont. Sleeps 20 overnight; hosts tented weddings up to 300.",
+    "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate on 28 acres in Stowe, Vermont. Sleeps 20; tented weddings up to 300.",
   metadataBase: new URL(PRODUCTION_URL),
   openGraph: {
-    title: "Eden: The Lemelson Estate | Luxury Vacation Rental & Wedding Venue in Stowe, VT",
+    title: "Eden: The Lemelson Estate | Stowe VT Rental & Wedding Venue",
     description:
-      "Book direct at Eden: The Lemelson Estate—an 11,400 sq ft, 8-bedroom pet-friendly luxury vacation rental, private estate wedding venue, and corporate retreat on 28 acres in Stowe, Vermont. Sleeps 20 overnight; hosts tented weddings up to 300.",
+      "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate on 28 acres in Stowe, Vermont. Sleeps 20; tented weddings up to 300.",
     url: CANONICAL_HOME,
     siteName: "Eden: The Lemelson Estate",
     locale: "en_US",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Eden: The Lemelson Estate | Luxury Vacation Rental & Wedding Venue in Stowe, VT",
+    title: "Eden: The Lemelson Estate | Stowe VT Rental & Wedding Venue",
     description:
-      "Book direct at Eden: The Lemelson Estate—an 11,400 sq ft, 8-bedroom pet-friendly luxury vacation rental, private estate wedding venue, and corporate retreat on 28 acres in Stowe, Vermont. Sleeps 20 overnight; hosts tented weddings up to 300.",
+      "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate on 28 acres in Stowe, Vermont. Sleeps 20; tented weddings up to 300.",
     // Point to the PNG OG image for maximum compatibility (X/LinkedIn)
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },

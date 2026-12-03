@@ -10,14 +10,14 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Best Place to Stay in Stowe, VT for Fall Foliage & October Trips — Eden",
+  title: "Where to Stay in Stowe for Fall Foliage | Eden",
   description:
-    "Experience peak Vermont autumn foliage from 28 private acres in Stowe. Eden sleeps 20 across 8 bedrooms, minutes from Smugglers' Notch, Bingham Falls, Wiessner Woods & Stowe Mountain Resort.",
+    "Peak Vermont foliage from 28 private acres. Eden sleeps 20 across 8 bedrooms, minutes from Smugglers' Notch and Bingham Falls.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/stowe-fall-foliage/`,
   },
   openGraph: {
-    title: "Best Place to Stay in Stowe, VT for Fall Foliage & October Trips — Eden",
+    title: "Where to Stay in Stowe for Fall Foliage | Eden",
     description:
       "Private 28-acre luxury estate surrounded by peak Stowe autumn foliage. Sleeps 20, 5 min walk to Wiessner Woods, 6 min to Smugglers' Notch.",
     url: `${PRODUCTION_URL}/guides/stowe-fall-foliage/`,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Best Place to Stay in Stowe, VT for Fall Foliage & October Trips — Eden",
+    title: "Where to Stay in Stowe for Fall Foliage | Eden",
     description:
       "Private 28-acre 8-bedroom estate in Stowe, Vermont for October leaf-peeping, hiking, and private chef harvest dinners.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

@@ -215,7 +215,10 @@ export default function Home() {
                   <AutoPlayVideo
                     className="h-full w-full object-cover"
                     src={heroVideoUrl}
-                    poster="/gallery/Eden-Site Photos/1.webp"
+                    poster="/images/home-hero-poster@1280w.webp"
+                    posterAvifSrcSet="/images/home-hero-poster@480w.avif 480w, /images/home-hero-poster@800w.avif 800w, /images/home-hero-poster@1280w.avif 1280w"
+                    posterSrcSet="/images/home-hero-poster@480w.webp 480w, /images/home-hero-poster@800w.webp 800w, /images/home-hero-poster@1280w.webp 1280w"
+                    posterSizes="(min-width: 1152px) 1152px, 100vw"
                   />
                 ) : (
                   <div
