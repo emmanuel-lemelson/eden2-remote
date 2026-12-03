@@ -42,19 +42,19 @@ export const metadata: Metadata = {
 
 const culinaryPillars = [
   {
-    title: "Private in-house chef",
+    title: "Bespoke in-house chef",
     detail:
-      "Choose a multi-course tasting menu, a family-style Vermont dinner, or a holiday feast prepared in the estate kitchen to suit your guests and dietary preferences.",
+      "From intimate multi-course tasting menus and sommelier wine pairings to abundant Vermont farm-to-table family feasts and holiday dinners, every course is tailored to your palate.",
   },
   {
-    title: "Dedicated table service",
+    title: "White-glove table service",
     detail:
-      "A private server, custom table styling, and wine pairings in the formal dining room, the three-seasons sunroom, or on the stone terrace.",
+      "Dedicated waitstaff, custom tablescapes, and sommelier wine pairings served in the formal dining room, three-seasons sunroom, or stone terrace.",
   },
   {
-    title: "Pre-arrival grocery stocking",
+    title: "Concierge pre-stocking",
     detail:
-      "Send your grocery list and wine preferences to our concierge before your stay, and arrive to a fully stocked kitchen and bar.",
+      "Prefer to arrive to a thoughtfully provisioned kitchen and curated wine cellar? Share your grocery and vintage requests with our concierge before arrival.",
   },
 ];
 
@@ -142,7 +142,7 @@ export default function DiningPage() {
             </ScalingHeroTitle>
 
             <p className="mt-2.5 max-w-[54ch] text-[15px] leading-[1.55] text-[#44403c] md:mx-auto md:mt-4 md:text-balance md:text-lg">
-              Private chef dinners, morning coffee in the breakfast nook, and Stowe&apos;s best restaurants minutes away.
+              Bespoke dining with our private in-house chef—candlelit vintages, seasonal Vermont harvests, morning espresso in the breakfast turret, and Stowe&apos;s finest dining rooms minutes away.
             </p>
             <p className="mt-2 text-xs font-medium tracking-[0.04em] text-[#6f5a2e] sm:text-sm md:mx-auto">
               Private Chef · Pre-Arrival Groceries · 5 Min to Stowe
@@ -185,10 +185,10 @@ export default function DiningPage() {
         <div className="lux-container space-y-8 md:space-y-14">
           <RevealBlock className="space-y-3">
             <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
-              Kitchen, breakfast nook &amp; lounge bar
+              From morning espresso to fireside aperitifs
             </h2>
             <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-              Cook together around the granite island, start the morning in the sunlit breakfast nook, or host a multi-course dinner prepared by our private in-house chef.
+              Whether cooking together around the granite island or hosting a white-glove dinner with our private in-house chef, Eden&apos;s dining spaces flow seamlessly from sunrise breakfast in the walnut-domed turret to late-evening digestifs at the hand-carved lounge bar.
             </p>
           </RevealBlock>
 
@@ -252,20 +252,18 @@ export default function DiningPage() {
           <RevealBlock className="grid gap-4 lg:grid-cols-12 lg:items-stretch lg:gap-5">
             <div className="flex flex-col justify-center rounded-2xl bg-[#f8f3ea] p-6 sm:p-8 lg:col-span-6">
               <h2 className="text-2xl font-normal leading-[1.15] text-[#1f1b17] md:text-3xl">
-                Private dining in the main house
+                Bespoke private dining at Eden
               </h2>
               <p className="mt-3 text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-                Gather family or colleagues around the formal dining table beneath crystal light and garden views. Our private chef prepares each course using seasonal Vermont ingredients, with full table service and wine pairings.
+                Elevate your stay with a private dining experience crafted exclusively for your table by our private in-house chef. Gather around candlelit vintages, seasonal Vermont harvests, and unhurried conversation—with multi-course tasting menus, dedicated waitstaff, and sommelier pairings.
               </p>
             </div>
             <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden rounded-2xl lg:col-span-6 lg:aspect-auto lg:min-h-[300px]">
-              <ResponsivePhoto
-                basePath="/gallery/Eden-Site%20Photos/125"
-                alt="Candlelit formal dining table with white tulips beneath a sculptural chandelier at Eden Estate"
-                sizes="(min-width: 1024px) 48vw, 100vw"
-                width={1086}
-                height={1448}
-                className="h-full w-full object-cover object-[50%_58%] sm:object-[50%_52%] lg:absolute lg:inset-0 lg:object-[50%_48%]"
+              <img
+                src="/images/private-dining-wine.jpg"
+                alt="Red wine being poured at a candlelit private chef dinner table with seasonal greenery and warm bokeh lights at Eden Estate"
+                loading="lazy"
+                className="h-full w-full object-cover object-center lg:absolute lg:inset-0"
               />
             </div>
           </RevealBlock>

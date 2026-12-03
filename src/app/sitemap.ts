@@ -16,6 +16,7 @@ const ROUTE_LAST_MODIFIED: Record<string, string> = {
   "/guides/ski-season/": "2026-12-03",
   "/guides/stowe-fall-foliage/": "2026-05-01",
   "/guides/stowe-family-reunions/": "2026-12-03",
+  "/guides/holidays-at-eden/": "2026-12-03",
   "/gallery/": "2026-12-03",
   "/reviews/": "2026-05-01",
   "/contact/": "2026-12-03",
@@ -41,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/guides/ski-season/",
     "/guides/stowe-fall-foliage/",
     "/guides/stowe-family-reunions/",
+    "/guides/holidays-at-eden/",
   ]);
   return routes.map((path) => ({
     url: new URL(path, base).toString(),

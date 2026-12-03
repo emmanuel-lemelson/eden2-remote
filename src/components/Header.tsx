@@ -55,6 +55,7 @@ const experienceGuides = [
   { name: "Ski Season", href: "/guides/ski-season/" },
   { name: "Fall Foliage", href: "/guides/stowe-fall-foliage/" },
   { name: "Family Reunions", href: "/guides/stowe-family-reunions/" },
+  { name: "Holidays at Eden", href: "/guides/holidays-at-eden/" },
 ];
 
 export function Header() {
