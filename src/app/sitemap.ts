@@ -15,7 +15,7 @@ const ROUTE_LAST_MODIFIED: Record<string, string> = {
   "/guides/stowe-estate-wedding-guide/": "2026-12-01",
   "/guides/ski-season/": "2026-12-03",
   "/guides/stowe-fall-foliage/": "2026-05-01",
-  "/guides/stowe-family-reunions/": "2026-05-01",
+  "/guides/stowe-family-reunions/": "2026-12-03",
   "/gallery/": "2026-12-03",
   "/reviews/": "2026-05-01",
   "/contact/": "2026-12-03",

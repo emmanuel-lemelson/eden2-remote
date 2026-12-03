@@ -11,14 +11,14 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden: The Lemelson Estate",
   description:
-    "Explore 28 private acres at Eden: The Lemelson Estate in Stowe, VT—perennial gardens, chemical-free twin spring-fed trout ponds, championship clay tennis, billiards, 86-inch cinema, and Wiessner Woods trails.",
+    "Explore 28 private acres at Eden: The Lemelson Estate in Stowe, VT—perennial stone gardens, chemical-free twin spring-fed trout ponds, championship clay tennis, sunlit bluestone terraces, and Wiessner Woods trails.",
   alternates: {
     canonical: `${PRODUCTION_URL}/grounds/`,
   },
   openGraph: {
     title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden: The Lemelson Estate",
     description:
-      "28 private acres in Stowe with perennial gardens, twin spring-fed trout ponds, private clay tennis court, billiards hall, cinema lounge, and 5-minute walks to Wiessner Woods.",
+      "28 private acres in Stowe with perennial stone gardens, twin spring-fed trout ponds, private clay tennis court, sunlit bluestone terraces, and 5-minute walks to Wiessner Woods.",
     url: `${PRODUCTION_URL}/grounds/`,
     type: "website",
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden: The Lemelson Estate",
     description:
-      "28 secluded acres in Stowe, VT: perennial gardens, twin spring-fed trout ponds, clay tennis court, billiards, cinema & Wiessner Woods.",
+      "28 secluded acres in Stowe, VT: perennial stone gardens, twin spring-fed trout ponds, clay tennis court, bluestone terraces & Wiessner Woods.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -52,9 +52,9 @@ const groundsHighlights = [
       "Natural, chemical-free waters. The upper pond warms in the summer sun; the deeper lower pond has a timber dock and is stocked with trout.",
   },
   {
-    title: "Cinema, billiards & Sonos",
+    title: "Four-season lawns & private trails",
     detail:
-      "86-inch 4K home cinema with Denon surround sound, full-size mahogany billiards table, foosball, air hockey, and whole-estate Sonos audio.",
+      "Sunlit bluestone terraces, wildflower-lined banks, and 28 secluded acres for summer lawn games, autumn foliage walks, snowshoeing, and sledding—five minutes on foot from Wiessner Woods.",
   },
 ];
 
@@ -80,9 +80,9 @@ const groundsFaqs: FaqItem[] = [
       "Yes. Step outside onto Eden's 28 private acres for snowshoeing, sledding, and forest walks, or walk five minutes down Edson Hill Road to Wiessner Woods and the Catamount Trail network.",
   },
   {
-    question: "What indoor recreation is available at the estate?",
+    question: "Is the clay tennis court private, and what outdoor seasons can we enjoy on the grounds?",
     answer:
-      "The lower level includes a full-size mahogany billiards table, foosball, air hockey, board games, a private cinema lounge with an 86-inch 4K screen and Denon surround sound, six 4K Smart TVs, and Sonos audio throughout the Great Room, bar, and outdoor terrace.",
+      "Yes. The clay tennis court, heated outdoor pool, bluestone terraces, and both spring-fed trout ponds are exclusively for your group. Summer brings tennis, swimming, and trout fishing; autumn turns the 28 acres into peak Stowe foliage; and winter transforms the lawns into private sledding and snowshoeing terrain.",
   },
 ];
 
@@ -151,7 +151,7 @@ export default function GroundsPage() {
               Across 28 secluded acres
             </h2>
             <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-              Play morning matches on the private clay court, swim or fish the spring-fed trout ponds, and gather by evening in the mahogany billiards hall and 86-inch cinema lounge.
+              Play morning matches on the private clay court, swim or fish the chemical-free spring-fed trout ponds, and wander wildflower-lined lawns and bluestone terraces surrounded by Vermont pines.
             </p>
           </RevealBlock>
 
@@ -184,11 +184,11 @@ export default function GroundsPage() {
                 <div className="overflow-hidden rounded-2xl">
                   <div className="aspect-[4/3] w-full md:aspect-[16/10]">
                     <ResponsivePhoto
-                      basePath="/gallery/Eden-Site%20Photos/130"
-                      alt="Lower-level mahogany billiards hall and leather lounge at Eden Estate"
+                      basePath="/gallery/Eden-Site%20Photos/58"
+                      alt="Spring-fed pond reflecting blue sky with pink and purple wildflowers along the bank and Eden Estate nestled among summer trees and rolling lawns"
                       sizes="(min-width: 768px) 40vw, 50vw"
-                      width={1200}
-                      height={800}
+                      width={1536}
+                      height={1024}
                       className="h-full w-full object-cover"
                     />
                   </div>
@@ -263,7 +263,7 @@ export default function GroundsPage() {
 
       <FaqSection
         className="!bg-[#f8f3ea]"
-        title="Grounds & recreation questions"
+        title="Gardens & grounds questions"
         items={groundsFaqs}
       />
 
@@ -271,11 +271,11 @@ export default function GroundsPage() {
       <section className="grid bg-[#1f1b17] md:grid-cols-2">
         <div className="relative aspect-[16/10] w-full overflow-hidden md:aspect-auto md:min-h-[360px] lg:min-h-[440px]">
           <ResponsivePhoto
-            basePath="/gallery/Eden-Site%20Photos/18"
-            alt="Spacious lower-level cinema and family lounge with leather sofas and fireplace at Eden Estate"
+            basePath="/gallery/enhanced/2"
+            alt="Sunset aerial view over Eden: The Lemelson Estate's 28 private acres showing the residence, heated pool, spring-fed pond, clay tennis court, and Green Mountains"
             sizes="(min-width: 768px) 50vw, 100vw"
-            width={1200}
-            height={800}
+            width={2400}
+            height={1600}
             className="h-full w-full object-cover md:absolute md:inset-0"
           />
         </div>

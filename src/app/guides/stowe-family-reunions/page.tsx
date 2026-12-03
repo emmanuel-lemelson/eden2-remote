@@ -10,16 +10,16 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Stowe Family Reunion & Large Group Rental (Sleeps 20) — Eden Estate",
+  title: "Best Stowe Family Vacation Rental & Reunion Estate (Sleeps 20) — Eden",
   description:
-    "Gather up to 20 guests across 8 bedrooms and 28 private acres in Stowe, VT. Enjoy one private estate with a children's playroom, heated pool, 3 hot tubs, clay tennis court & zero platform fees.",
+    "Book the best luxury family vacation rental in Stowe, VT—8 bedrooms sleeping 20 across 28 private acres with an 86-inch home cinema, mahogany billiards hall, game room, kids' playroom, heated pool, 3 hot tubs, clay tennis & zero platform fees.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
   },
   openGraph: {
-    title: "Stowe Family Reunion & Large Group Rental (Sleeps 20) — Eden Estate",
+    title: "Best Stowe Family Vacation Rental & Reunion Estate (Sleeps 20) — Eden",
     description:
-      "Private 8-bedroom estate stay in Stowe sleeping up to 20 across 11,400 sq ft, with heated pool, 3 hot tubs, clay tennis court, kids' playroom & zero platform fees.",
+      "Book the best luxury family vacation rental in Stowe, VT—8 bedrooms sleeping 20 across 28 private acres with an 86-inch home cinema, mahogany billiards hall, game room, kids' playroom, heated pool, 3 hot tubs, clay tennis & zero platform fees.",
     url: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
     type: "website",
     images: [
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Stowe Family Reunion & Large Group Rental (Sleeps 20) — Eden Estate",
+    title: "Best Stowe Family Vacation Rental & Reunion Estate (Sleeps 20) — Eden",
     description:
-      "Gather up to 20 family members under one roof in Stowe, VT with children's playroom, private apartment suite, pool, hot tubs, tennis court & zero platform fees.",
+      "Book the best luxury family vacation rental in Stowe, VT—8 bedrooms sleeping 20 across 28 private acres with an 86-inch home cinema, mahogany billiards hall, game room, kids' playroom, heated pool, 3 hot tubs, clay tennis & zero platform fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -100,6 +100,29 @@ const reunionFaqs: FaqItem[] = [
     answer:
       "Yes. Dogs are welcome on family vacation stays across the 28 private acres, and reserving directly on lemelsonestate.com avoids third-party Airbnb or Vrbo guest service fees.",
   },
+  {
+    question: "What indoor entertainment is available on rainy days or after skiing?",
+    answer:
+      "The lower-level recreation wing features an 86-inch 4K cinema lounge with Denon surround sound and a stone fireplace, a full-size mahogany billiards table, foosball, air hockey, and board games. Upstairs, families also enjoy a dedicated children's playroom, six 4K Smart TVs, a mahogany grand piano in the Great Room, and whole-estate Sonos audio.",
+  },
+];
+
+const indoorEntertainmentHighlights = [
+  {
+    title: "86-inch 4K cinema & Sonos",
+    detail:
+      "Plush leather sofas around a stone fireplace with an 86-inch 4K screen, Denon surround sound, six 4K Smart TVs across the residence, and whole-estate Sonos audio.",
+  },
+  {
+    title: "Billiards, foosball & air hockey",
+    detail:
+      "A full-size mahogany billiards table, wooden foosball, air hockey, and classic board games give kids, teens, and adults their own evening hangout.",
+  },
+  {
+    title: "Playroom, nursery & grand piano",
+    detail:
+      "An indoor children's playroom stocked with family gear, a dedicated nursery beside the main primary suite, and a mahogany grand piano in the Great Room.",
+  },
 ];
 
 export default function StoweFamilyReunionsPage() {
@@ -123,6 +146,9 @@ export default function StoweFamilyReunionsPage() {
 
             <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
               Bring three generations together under one roof across eight bedrooms and 28 acres, with a children&apos;s playroom, private apartment suite, heated pool, clay tennis court, and pets welcome.
+            </p>
+            <p className="mt-2 text-xs font-medium tracking-[0.04em] text-[#6f5a2e] sm:text-sm md:mx-auto">
+              8 Bedrooms · Sleeps 20 · Cinema &amp; Billiards · Kids&apos; Playroom · Heated Pool
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
@@ -224,8 +250,76 @@ export default function StoweFamilyReunionsPage() {
         </div>
       </section>
 
+      {/* New White Section: Cinema, billiards & game room */}
+      <section className="bg-white py-10 md:py-16">
+        <div className="lux-container space-y-8 md:space-y-12">
+          <RevealBlock className="space-y-3">
+            <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
+              Cinema, billiards &amp; game room
+            </h2>
+            <p className="max-w-[58ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
+              When the sun sets or snow falls outside, gather downstairs in the lower-level recreation wing—featuring a full-size mahogany billiards table, an 86-inch 4K home cinema with Denon surround sound, foosball, air hockey, board games, a grand piano upstairs, and whole-estate Sonos audio.
+            </p>
+          </RevealBlock>
+
+          <RevealBlock delayMs={40}>
+            <div className="grid gap-4 md:grid-cols-12 md:items-stretch">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl md:col-span-7 md:aspect-auto">
+                <ResponsivePhoto
+                  basePath="/gallery/Eden-Site%20Photos/130"
+                  alt="Lower-level mahogany billiards hall with green felt, leather lounge seating, and stone fireplace at Eden Estate"
+                  sizes="(min-width: 768px) 58vw, 100vw"
+                  width={1448}
+                  height={1086}
+                  className="h-full w-full object-cover md:absolute md:inset-0"
+                />
+              </div>
+
+              <div className="grid grid-cols-2 gap-4 md:col-span-5 md:grid-cols-1">
+                <div className="overflow-hidden rounded-2xl">
+                  <div className="aspect-[4/3] w-full md:aspect-[16/10]">
+                    <ResponsivePhoto
+                      basePath="/gallery/Eden-Site%20Photos/18"
+                      alt="Spacious lower-level cinema and family lounge with leather sofas, wood-paneled fireplace, and 86-inch 4K screen at Eden Estate"
+                      sizes="(min-width: 768px) 40vw, 50vw"
+                      width={1536}
+                      height={1024}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                </div>
+                <div className="overflow-hidden rounded-2xl">
+                  <div className="aspect-[4/3] w-full md:aspect-[16/10]">
+                    <ResponsivePhoto
+                      basePath="/gallery/Eden-Site%20Photos/71"
+                      alt="Lower-level recreation and fitness room featuring a wooden foosball table and cardio equipment at Eden Estate"
+                      sizes="(min-width: 768px) 40vw, 50vw"
+                      width={1536}
+                      height={1024}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </RevealBlock>
+
+          <RevealBlock delayMs={60}>
+            <div className="grid gap-x-6 gap-y-5 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-8 lg:grid-cols-3">
+              {indoorEntertainmentHighlights.map((item) => (
+                <div key={item.title}>
+                  <h3 className="text-lg font-medium text-[#1f1b17] md:text-xl">{item.title}</h3>
+                  <p className="mt-1.5 text-[15px] leading-[1.6] text-[#44403c] sm:mt-2 md:text-base">{item.detail}</p>
+                </div>
+              ))}
+            </div>
+          </RevealBlock>
+        </div>
+      </section>
+
       <FaqSection
-        title="Family reunion questions"
+        className="!bg-[#f8f3ea]"
+        title="Family vacation & reunion questions"
         items={reunionFaqs}
       />
 
