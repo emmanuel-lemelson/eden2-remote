@@ -12,6 +12,25 @@ const navItems = [
   { name: "Reserve Now", href: "/contact" },
 ];
 
+const estateLinks = [
+  {
+    title: "Dining & Chef",
+    href: "/dining/",
+  },
+  {
+    title: "Spa & Wellness",
+    href: "/wellness/",
+  },
+  {
+    title: "Gardens & Grounds",
+    href: "/grounds/",
+  },
+  {
+    title: "St. Katherine Chapel",
+    href: "/chapel/",
+  },
+];
+
 const experienceLinks = [
   {
     title: "Luxury Stays",
@@ -42,6 +61,10 @@ export function Header() {
   const pathname = usePathname();
   const normalizedPath = pathname?.replace(/\/$/, "") || "/";
   const isExperiencesActive =
+    normalizedPath.startsWith("/dining") ||
+    normalizedPath.startsWith("/wellness") ||
+    normalizedPath.startsWith("/grounds") ||
+    normalizedPath.startsWith("/chapel") ||
     normalizedPath.startsWith("/stays") ||
     normalizedPath.startsWith("/weddings") ||
     normalizedPath.startsWith("/retreats") ||
@@ -130,12 +153,12 @@ export function Header() {
             aria-label="Eden Estate Home"
           >
             <Image
-              src="/The Lemelson Estate (1).png"
-              alt="Eden Estate wordmark"
-              className="h-20 w-auto md:h-28 object-contain"
+              src="/eden-logo-header.svg"
+              alt="Eden: The Lemelson Estate"
+              className="h-9 w-auto md:h-12 object-contain"
               priority
-              width={340}
-              height={136}
+              width={451}
+              height={161}
             />
           </Link>
         </div>
@@ -143,7 +166,7 @@ export function Header() {
         {/* Right / Main Desktop Navigation */}
         <nav
           aria-label="Primary"
-          className="hidden flex-none items-center gap-6 lg:gap-8 xl:gap-9 text-[0.9375rem] font-medium tracking-tight text-stone-900 md:flex"
+          className="hidden flex-none items-center gap-6 lg:gap-8 xl:gap-9 text-[15px] font-medium tracking-tight text-stone-900 md:flex"
         >
           <Link
             href="/"
@@ -248,10 +271,41 @@ export function Header() {
                   : "pointer-events-none -translate-y-1 opacity-0"
               }`}
             >
-              <div className="w-[380px] max-w-[calc(100vw-2rem)] rounded-2xl bg-[#fdfbf7]/95 p-4 normal-case tracking-normal ring-1 ring-[#1f1b17]/[0.08] shadow-[0_4px_12px_-2px_rgba(31,27,23,0.06),0_20px_44px_-12px_rgba(31,27,23,0.16)] backdrop-blur-xl">
-                <div className="grid grid-cols-2 gap-5">
+              <div className="w-[560px] max-w-[calc(100vw-2rem)] rounded-2xl bg-[#fdfbf7]/95 p-5 normal-case tracking-normal ring-1 ring-[#1f1b17]/[0.08] shadow-[0_4px_12px_-2px_rgba(31,27,23,0.06),0_20px_44px_-12px_rgba(31,27,23,0.16)] backdrop-blur-xl">
+                <div className="grid grid-cols-3 gap-5">
                   <div>
-                    <p className="mb-2 text-[13px] font-semibold text-[#575049]">
+                    <p className="mb-2 text-sm font-semibold text-[#575049]">
+                      The Estate
+                    </p>
+                    <ul className="space-y-0.5">
+                      {estateLinks.map((item) => {
+                        const normalizedHref = item.href.replace(/\/$/, "") || "/";
+                        const isItemActive = normalizedPath === normalizedHref;
+                        return (
+                          <li key={item.href}>
+                            <Link
+                              href={item.href}
+                              aria-current={isItemActive ? "page" : undefined}
+                              onClick={() => {
+                                isHoverPreviewRef.current = false;
+                                setIsExperiencesOpen(false);
+                              }}
+                              className={`group -mx-2 flex items-center rounded-lg px-2.5 py-1.5 text-sm tracking-[-0.01em] transition-colors duration-150 ${
+                                isItemActive
+                                  ? "bg-[#1f1b17]/[0.06] font-semibold text-[#1f1b17]"
+                                  : "font-medium text-[#44403c] hover:bg-[#1f1b17]/[0.04] hover:text-[#1f1b17]"
+                              }`}
+                            >
+                              <span>{item.title}</span>
+                            </Link>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+
+                  <div className="border-l border-[#1f1b17]/[0.07] pl-5">
+                    <p className="mb-2 text-sm font-semibold text-[#575049]">
                       Experiences
                     </p>
                     <ul className="space-y-0.5">
@@ -267,7 +321,7 @@ export function Header() {
                                 isHoverPreviewRef.current = false;
                                 setIsExperiencesOpen(false);
                               }}
-                              className={`group -mx-2 flex items-center rounded-lg px-2.5 py-1.5 text-[14px] tracking-[-0.01em] transition-colors duration-150 ${
+                              className={`group -mx-2 flex items-center rounded-lg px-2.5 py-1.5 text-sm tracking-[-0.01em] transition-colors duration-150 ${
                                 isItemActive
                                   ? "bg-[#1f1b17]/[0.06] font-semibold text-[#1f1b17]"
                                   : "font-medium text-[#44403c] hover:bg-[#1f1b17]/[0.04] hover:text-[#1f1b17]"
@@ -282,7 +336,7 @@ export function Header() {
                   </div>
 
                   <div className="border-l border-[#1f1b17]/[0.07] pl-5">
-                    <p className="mb-2 text-[13px] font-semibold text-[#575049]">
+                    <p className="mb-2 text-sm font-semibold text-[#575049]">
                       Seasonal guides
                     </p>
                     <ul className="space-y-0.5">
@@ -298,7 +352,7 @@ export function Header() {
                                 isHoverPreviewRef.current = false;
                                 setIsExperiencesOpen(false);
                               }}
-                              className={`group -mx-2 flex items-center rounded-lg px-2.5 py-1.5 text-[14px] tracking-[-0.01em] transition-colors duration-150 ${
+                              className={`group -mx-2 flex items-center rounded-lg px-2.5 py-1.5 text-sm tracking-[-0.01em] transition-colors duration-150 ${
                                 isGuideActive
                                   ? "bg-[#1f1b17]/[0.06] font-semibold text-[#1f1b17]"
                                   : "font-medium text-[#44403c] hover:bg-[#1f1b17]/[0.04] hover:text-[#1f1b17]"
@@ -434,7 +488,11 @@ export function Header() {
 
               {isMobileExperiencesOpen ? (
                 <div className="mb-2 mt-1 flex flex-col gap-0.5 border-l-2 border-[#d2c4a3]/70 pl-4">
-                  {[...experienceLinks.map((e) => ({ name: e.title, href: e.href })), ...experienceGuides].map((sub) => {
+                  {[
+                    ...estateLinks.map((e) => ({ name: e.title, href: e.href })),
+                    ...experienceLinks.map((e) => ({ name: e.title, href: e.href })),
+                    ...experienceGuides,
+                  ].map((sub) => {
                     const normalizedSubHref = sub.href.replace(/\/$/, "") || "/";
                     const isSubActive = normalizedPath === normalizedSubHref;
                     return (

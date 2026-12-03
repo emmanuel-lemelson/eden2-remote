@@ -40,7 +40,7 @@ export default function ContactPage() {
       {/* Editorial Header */}
       <section className="pt-6 pb-4 md:pt-9 md:pb-5">
         <div className="lux-container max-w-4xl">
-          <h1 className="text-[clamp(2rem,4.5vw,3rem)] font-semibold leading-[1.06] tracking-[-0.025em] text-[#1f1b17]">
+          <h1 className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
             Plan Your Stay
           </h1>
           <p className="mt-2.5 max-w-xl text-[15px] leading-[1.6] text-[#44403c] text-pretty">

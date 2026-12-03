@@ -16,6 +16,10 @@ const footerColumns = [
     heading: "Estate",
     label: "Estate navigation",
     links: [
+      { name: "Dining & Chef", href: "/dining/" },
+      { name: "Spa & Wellness", href: "/wellness/" },
+      { name: "Gardens & Grounds", href: "/grounds/" },
+      { name: "St. Katherine Chapel", href: "/chapel/" },
       { name: "Gallery", href: "/gallery/" },
       { name: "Reviews", href: "/reviews/" },
       { name: "News", href: "/news/" },
@@ -87,12 +91,12 @@ export function Footer() {
               className="inline-flex items-center"
             >
               <Image
-                src="/The Lemelson Estate (1).png"
-                alt="Eden Estate wordmark"
-                width={500}
-                height={500}
+                src="/eden-logo-full.svg"
+                alt="Eden: The Lemelson Estate"
+                width={451}
+                height={191}
                 loading="lazy"
-                className="-my-6 h-32 w-auto object-contain md:-my-7 md:h-36"
+                className="h-16 w-auto object-contain md:h-20"
               />
             </Link>
             <div className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-stone-700 md:flex-col md:items-start md:gap-y-0.5">
@@ -112,7 +116,7 @@ export function Footer() {
           <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-8 md:col-span-7">
             {footerColumns.map((col) => (
               <nav key={col.heading} aria-label={col.label}>
-                <p className="mb-2.5 text-xs font-semibold text-stone-900">
+                <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#8f7845]">
                   {col.heading}
                 </p>
                 <ul className="space-y-1.5 text-sm text-stone-700">

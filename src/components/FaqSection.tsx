@@ -48,7 +48,7 @@ export function FaqSection({
   };
 
   return (
-    <section className={`bg-white pb-14 pt-16 md:pb-20 md:pt-24 lg:pb-24 lg:pt-28 ${className}`}>
+    <section className={`bg-white pb-12 pt-12 md:pb-16 md:pt-16 ${className}`}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -58,7 +58,7 @@ export function FaqSection({
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
             <div className="space-y-8 lg:col-span-7">
               <div className="space-y-4">
-                <h2 className="text-3xl font-semibold leading-[1.12] text-stone-900 md:text-4xl">
+                <h2 className="text-3xl font-normal leading-[1.12] text-stone-900 md:text-4xl">
                   {title}
                 </h2>
                 {description ? (
@@ -127,7 +127,7 @@ export function FaqSection({
         ) : (
           <div className="mx-auto max-w-3xl space-y-8">
             <div className="space-y-3">
-              <h2 className="text-3xl font-semibold leading-[1.12] text-stone-900 md:text-4xl">
+              <h2 className="text-3xl font-normal leading-[1.12] text-stone-900 md:text-4xl">
                 {title}
               </h2>
               {description ? (

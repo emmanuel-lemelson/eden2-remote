@@ -110,7 +110,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
           </svg>
         </div>
-        <h2 className="mt-5 text-2xl font-semibold text-[#1f1b17] tracking-tight sm:text-3xl">
+        <h2 className="mt-5 text-2xl font-normal text-[#1f1b17] tracking-tight sm:text-3xl">
           Inquiry received
         </h2>
         <p className="mx-auto mt-3 max-w-md text-[15px] text-[#44403c] leading-relaxed">
@@ -171,9 +171,9 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   }
 
   const labelClass =
-    "block text-[13px] font-medium leading-snug text-[#1f1b17]";
+    "block text-sm font-medium leading-snug text-[#1f1b17]";
   const inputClass =
-    "w-full min-h-[44px] sm:min-h-[42px] rounded-xl border border-[#d6cec2] bg-white px-3.5 py-2 text-base md:text-[14.5px] text-[#1f1b17] placeholder:text-stone-400 transition-colors duration-150 hover:border-[#b5aa99] focus-visible:border-[#1f1b17] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f1b17]/15";
+    "w-full min-h-[44px] sm:min-h-[42px] rounded-xl border border-[#d6cec2] bg-white px-3.5 py-2 text-base md:text-sm text-[#1f1b17] placeholder:text-stone-400 transition-colors duration-150 hover:border-[#b5aa99] focus-visible:border-[#1f1b17] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f1b17]/15";
 
   return (
     <div className="rounded-2xl border border-[#e5ddd0] bg-[#fdfbf7] p-5 sm:p-6 md:p-7">
@@ -285,7 +285,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         {/* Row 3: Requested Stay */}
         <div className="border-t border-[#e8e1d5] pt-4">
           <fieldset className="m-0 border-0 p-0">
-            <legend className="mb-2.5 text-[13px] font-medium text-[#6f5a2e]">
+            <legend className="mb-2.5 text-sm font-medium text-[#6f5a2e]">
               Requested stay
             </legend>
 
@@ -371,7 +371,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             <div className="mt-2.5">
               <label
                 htmlFor="flexibleDates"
-                className="inline-flex min-h-[28px] cursor-pointer select-none items-center gap-2 text-[13.5px] text-[#44403c] transition hover:text-[#1f1b17]"
+                className="inline-flex min-h-[28px] cursor-pointer select-none items-center gap-2 text-sm text-[#44403c] transition hover:text-[#1f1b17]"
               >
                 <input
                   type="checkbox"
@@ -400,7 +400,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             placeholder="Tell us about your group, dates, or any special requests..."
             value={formData.requirements}
             onChange={handleChange}
-            className="w-full min-h-[88px] resize-y rounded-xl border border-[#d6cec2] bg-white px-3.5 py-2.5 text-base md:text-[14.5px] text-[#1f1b17] placeholder:text-stone-400 transition-colors duration-150 hover:border-[#b5aa99] focus-visible:border-[#1f1b17] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f1b17]/15"
+            className="w-full min-h-[88px] resize-y rounded-xl border border-[#d6cec2] bg-white px-3.5 py-2.5 text-base md:text-sm text-[#1f1b17] placeholder:text-stone-400 transition-colors duration-150 hover:border-[#b5aa99] focus-visible:border-[#1f1b17] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f1b17]/15"
           />
         </div>
 
@@ -421,7 +421,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           <button
             type="submit"
             disabled={status.submitting}
-            className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-7 py-2.5 text-[14.5px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto cursor-pointer"
+            className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-[#111111] px-7 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto cursor-pointer"
           >
             {status.submitting ? (
               <>

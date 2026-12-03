@@ -103,7 +103,7 @@ export function HighlightsGrid({ items }: HighlightsGridProps) {
                 <p className="text-xs uppercase tracking-[0.4em] text-stone-500">
                   {items[activeIndex].subtitle}
                 </p>
-                <h3 className="mt-4 text-3xl font-semibold text-stone-900">
+                <h3 className="mt-4 text-3xl font-medium text-stone-900">
                   {items[activeIndex].title}
                 </h3>
                 <p className="mt-6 text-base text-stone-700">

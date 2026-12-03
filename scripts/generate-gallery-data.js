@@ -41,10 +41,12 @@ const gallerySectionConfig = [
       111, // Outdoor dining table next to private tennis court
       58,  // Spring-fed pond with pink/purple wildflowers, estate in background
       108, // Sun-drenched spring-fed pond, boulders, tall grasses
-      59,  // Dry stone garden wall and wildflowers in front of sunroom
+      117, // Wide lakeside reflection of estate in spring-fed pond
       110, // Landscaped stone steps leading up terraced lawn
-      109, // Cherub stone planters with yellow/red roses, pond background
+      118, // Golden-hour close-up of copper giraffe sculptures in bloom
+      119, // Ornate cherub rose urns in lush garden terrace
       77,  // Rustic white urn planter with pink roses
+      120, // Stone garden entrance pathway with pink-rose urns and blue double doors
       78,  // Winter night-time view of rear facade illuminated
       68   // Wide winter exterior elevation under clear blue sky
     ],
@@ -56,10 +58,10 @@ const gallerySectionConfig = [
     photos: [
       98,  // Great Room panoramic showing soaring double-height ceilings, timber trusses, Chesterfield sofas (Cover)
       99,  // Great Room showing sofas, staircase, loft walkway
+      121, // Grand Great Room with balcony, staircase, Chesterfield sofas & fireplace
       4,   // Great Room looking down from loft walkway onto conversation area
       101, // Great Room conversation seating next to grand piano and tall windows
-      100, // Great Room massive stone fireplace and dark wood paneling
-      20,  // Entryway polished console table, ornate oval mirror, crystal lamp
+      122, // Straight-on fireside seating in Great Room with stone fireplace
       10,  // Upper-level loft landing with dark wrought-iron chandelier
       19,  // Silver-threaded damask sofa detail against classic white wainscoting
       15,  // Macro detail shot of gold-leaf and silver hand-carved woodwork
@@ -78,9 +80,8 @@ const gallerySectionConfig = [
     photos: [
       22,  // Gourmet kitchen wide view with vaulted ceilings, island (Cover)
       24,  // Gourmet kitchen highlighting custom white cabinets, built-in ovens
-      23,  // Kitchen sink window view overlooking green backyard lawn and pond
-      25,  // Close-up of professional built-in stainless steel wall ovens
       28,  // Formal Great Dining Room set for a dinner party, crystal chandelier
+      125, // Traditional dining room with sculptural antler chandelier by bay windows
       13,  // Dining table close-up with red wine and leather nailhead chairs
       17,  // Casual dining nook in bay alcove looking at spring blossoms
       29   // Breakfast nook bay windows under high octagonal wood-paneled ceiling
@@ -92,13 +93,13 @@ const gallerySectionConfig = [
     directory: "Eden-Site Photos",
     photos: [
       102, // Palatial Master Suite with king bed and private deck exit (Cover)
+      126, // Sunlit French-inspired Master Suite bed and glass doors to deck
       33,  // Sunlit window seat alcove in a guest bedroom (reading nook)
       36,  // Spacious custom walk-in dressing room/closet with marble island
       37,  // Spacious guest bedroom with king bed and streaming sunbeams
-      40,  // Guest bedroom under vaulted ceiling with arched window
       42,  // Double queen bedroom with premium white linens and wood console
       38,  // Whimsical yellow bedroom with white metal canopy four-poster queen bed
-      43,  // Cozy guest bedroom with queen bed and grey upholstered armchair
+      127, // Cozy sunlit nursery reading nook with armchair and crib
       39,  // Charming guest bedroom with twin beds and patterned quilts
       41,  // Children's bedroom with white twin bunk bed plus twin bed
       35   // Bed detail showing pillows and Mount Mansfield chocolates welcome gift
@@ -114,12 +115,7 @@ const gallerySectionConfig = [
       70,  // Cedar sauna close-up with warm wood and sauna accessories
       106, // Indoor spa area showing white soaking tub with lit candles
       53,  // Wooden spa console table with rolled towels and water bottles
-      48,  // Ensuite bathroom soaking tub in grey marble deck under windows
-      50,  // Ensuite guest bathroom, white vanity, marble shower
-      52,  // Close-up of mosaic glass tiles on shower wall
-      47,  // Pristine guest bathroom with long double-sink vanity
       49,  // Modern bathroom double vanity with green glass vessel sinks
-      54,  // Ensuite guest bathroom under sloped ceiling with skylight
       56,  // Powder room with dark wood vanity, white marble top
       55   // Powder room with deep reddish-pink walls, antique vanity
     ],
@@ -130,6 +126,7 @@ const gallerySectionConfig = [
     directory: "Eden-Site Photos",
     photos: [
       93,  // Downstairs family room wide view showing pool table (Cover)
+      130, // Lower-level billiards and media lounge framed behind pool table
       18,  // Downstairs family and recreation room with lit fireplace
       71,  // Recreation room with wooden foosball table
       96,  // Professional home gym/fitness center fully equipped

@@ -94,7 +94,7 @@ export function ContactForm() {
             <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
           </svg>
         </div>
-        <h3 className="mt-6 text-2xl font-semibold text-[var(--color-charcoal)] sm:text-3xl">
+        <h3 className="mt-6 text-2xl font-medium text-[var(--color-charcoal)] sm:text-3xl">
           Inquiry Received
         </h3>
         <p className="mx-auto mt-4 max-w-lg text-base text-stone-700 leading-relaxed">

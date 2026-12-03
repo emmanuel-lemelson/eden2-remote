@@ -117,24 +117,24 @@ export default function StoweFamilyReunionsPage() {
       <section className="bg-white pb-8 pt-5 md:pb-16 md:pt-12">
         <div className="lux-container">
           <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2rem,6.5vw,5.25rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-[#1f1b17] md:leading-[0.96]">
+            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
               Gather at Eden
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-[15px] leading-[1.5] text-[#44403c] md:mt-4 md:text-[20px]">
+            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
               Bring three generations together under one roof across eight bedrooms and 28 acres, with a children&apos;s playroom, private apartment suite, heated pool, clay tennis court, and pets welcome.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
               <Link
                 href="/contact/"
-                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
+                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
                 Plan your reunion
               </Link>
               <Link
                 href="/stays/"
-                className="whitespace-nowrap text-[14px] font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
+                className="whitespace-nowrap text-sm font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
               >
                 Floor-by-floor layout →
               </Link>
@@ -158,13 +158,13 @@ export default function StoweFamilyReunionsPage() {
       </section>
 
       {/* Calm editorial overview + family spaces photo spread (Great Room + Kids bunk room + Game room) */}
-      <section className="bg-[#f8f3ea] py-12 md:py-24 lg:py-28">
+      <section className="bg-[#f8f3ea] py-10 md:py-14">
         <div className="lux-container space-y-8 md:space-y-12">
           <RevealBlock className="space-y-4">
-            <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
               Why families choose Eden
             </h2>
-            <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+            <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               Keep grandparents, parents, and children comfortable across 11,400 square feet of shared living areas, quiet bedroom wings, and 28 private acres.
             </p>
           </RevealBlock>
@@ -173,8 +173,8 @@ export default function StoweFamilyReunionsPage() {
             <div className="grid gap-3.5 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
               {familyReasons.map((item) => (
                 <div key={item.title} className="rounded-2xl bg-white p-4 sm:p-6">
-                  <h3 className="text-[16px] font-semibold text-[#1f1b17] sm:text-lg">{item.title}</h3>
-                  <p className="mt-1.5 text-[14.5px] leading-[1.6] text-[#44403c] sm:mt-2.5 sm:text-[16px]">{item.detail}</p>
+                  <h3 className="text-lg font-medium text-[#1f1b17] md:text-xl">{item.title}</h3>
+                  <p className="mt-1.5 text-[15px] leading-[1.6] text-[#44403c] sm:mt-2.5 md:text-base">{item.detail}</p>
                 </div>
               ))}
             </div>
@@ -243,10 +243,10 @@ export default function StoweFamilyReunionsPage() {
         </div>
 
         <RevealBlock className="flex flex-col items-start justify-center gap-6 bg-[#1f1b17] px-6 py-12 text-[#f8f3ea] sm:px-10 md:px-10 md:py-12 lg:py-20 lg:pl-16 lg:pr-[max(4rem,calc((100vw-72rem)/2+2.5rem))] xl:pl-20">
-          <h2 className="text-3xl font-semibold leading-[1.1] text-white sm:text-4xl">
+          <h2 className="text-3xl font-normal leading-[1.1] text-white md:text-4xl">
             Bring the whole family
           </h2>
-          <p className="max-w-[42ch] text-[16px] leading-[1.6] text-[#e8dac0] md:text-[17px]">
+          <p className="max-w-[42ch] text-[15px] leading-[1.6] text-[#e8dac0] md:text-base">
             Reserve directly without platform fees, with Stowe concierge assistance for chef dinners, groceries, and activities.
           </p>
           <div className="flex flex-wrap items-center gap-5 pt-1">

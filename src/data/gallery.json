@@ -15,10 +15,12 @@
       111,
       58,
       108,
-      59,
+      117,
       110,
-      109,
+      118,
+      119,
       77,
+      120,
       78,
       68
     ],
@@ -53,11 +55,11 @@
       {
         "src": "/gallery/Eden-Site%20Photos/1@1200w.webp",
         "alt": "Exterior daytime view of the estate's grand front entrance. Features stone columns, robust timber framing, a round architectural window, and a unique circular copper-domed wing. Bright autumn foliage with yellow-orange leaves frames the house under a clear, bright blue sky with sharp daylight casting distinct shadows. [Season: Autumn] [Lighting: Bright, direct daylight] [Content: Front elevation, circular driveway, landscaping, stone masonry, architectural exterior]",
-        "srcset": "/gallery/Eden-Site%20Photos/1@400w.webp 400w, /gallery/Eden-Site%20Photos/1@800w.webp 800w, /gallery/Eden-Site%20Photos/1@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/1@400w.avif 400w, /gallery/Eden-Site%20Photos/1@800w.avif 800w, /gallery/Eden-Site%20Photos/1@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/1@400w.webp 400w, /gallery/Eden-Site%20Photos/1@800w.webp 800w, /gallery/Eden-Site%20Photos/1@1200w.webp 1200w, /gallery/Eden-Site%20Photos/1@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/1@400w.avif 400w, /gallery/Eden-Site%20Photos/1@800w.avif 800w, /gallery/Eden-Site%20Photos/1@1200w.avif 1200w, /gallery/Eden-Site%20Photos/1@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 900
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/enhanced/86@1200w.webp",
@@ -89,20 +91,20 @@
       {
         "src": "/gallery/Eden-Site%20Photos/69@1200w.webp",
         "alt": "A luxurious stone-paved pool patio lounge set with premium dark wicker sofas and chairs featuring deep red cushions around a coffee table. Next to it is a dining table under a white umbrella, surrounded by manicured green lawns and trees. [Season: Summer] [Lighting: Soft afternoon daylight] [Content: Patio seating, pool deck, wicker sofas, umbrella table, backyard exterior]",
-        "srcset": "/gallery/Eden-Site%20Photos/69@400w.webp 400w, /gallery/Eden-Site%20Photos/69@800w.webp 800w, /gallery/Eden-Site%20Photos/69@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/69@400w.avif 400w, /gallery/Eden-Site%20Photos/69@800w.avif 800w, /gallery/Eden-Site%20Photos/69@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/69@400w.webp 400w, /gallery/Eden-Site%20Photos/69@800w.webp 800w, /gallery/Eden-Site%20Photos/69@1200w.webp 1200w, /gallery/Eden-Site%20Photos/69@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/69@400w.avif 400w, /gallery/Eden-Site%20Photos/69@800w.avif 800w, /gallery/Eden-Site%20Photos/69@1200w.avif 1200w, /gallery/Eden-Site%20Photos/69@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 900
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/Eden-Site%20Photos/111@1200w.webp",
         "alt": "Outdoor dining or sitting area next to a private tennis court. Features a round wooden table with four metal mesh chairs under a beige umbrella, surrounded by thick green shrubs and tall pine trees under a clear blue sky. [Season: Summer] [Lighting: Bright, warm summer daylight] [Content: Patio dining table, tennis court background, outdoor umbrella, garden exterior]",
-        "srcset": "/gallery/Eden-Site%20Photos/111@400w.webp 400w, /gallery/Eden-Site%20Photos/111@800w.webp 800w, /gallery/Eden-Site%20Photos/111@1200w.webp 1200w, /gallery/Eden-Site%20Photos/111@1600w.webp 1600w, /gallery/Eden-Site%20Photos/111@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/111@400w.avif 400w, /gallery/Eden-Site%20Photos/111@800w.avif 800w, /gallery/Eden-Site%20Photos/111@1200w.avif 1200w, /gallery/Eden-Site%20Photos/111@1600w.avif 1600w, /gallery/Eden-Site%20Photos/111@2000w.avif 2000w",
+        "srcset": "/gallery/Eden-Site%20Photos/111@400w.webp 400w, /gallery/Eden-Site%20Photos/111@800w.webp 800w, /gallery/Eden-Site%20Photos/111@1200w.webp 1200w, /gallery/Eden-Site%20Photos/111@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/111@400w.avif 400w, /gallery/Eden-Site%20Photos/111@800w.avif 800w, /gallery/Eden-Site%20Photos/111@1200w.avif 1200w, /gallery/Eden-Site%20Photos/111@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1920
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/Eden-Site%20Photos/58@1200w.webp",
@@ -110,8 +112,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/58@400w.webp 400w, /gallery/Eden-Site%20Photos/58@800w.webp 800w, /gallery/Eden-Site%20Photos/58@1200w.webp 1200w, /gallery/Eden-Site%20Photos/58@1600w.webp 1600w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/58@400w.avif 400w, /gallery/Eden-Site%20Photos/58@800w.avif 800w, /gallery/Eden-Site%20Photos/58@1200w.avif 1200w, /gallery/Eden-Site%20Photos/58@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/108@1200w.webp",
@@ -123,13 +125,13 @@
         "height": 1920
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/59@1200w.webp",
-        "alt": "Intimate garden perspective of a low dry stone retaining wall with purple and blue wildflowers and evergreen shrubs in front of the estate's sunroom bay window alcove. A large green lawn is in the foreground. [Season: Summer] [Lighting: Bright daylight] [Content: Stone garden wall, wildflowers, sunroom exterior, green lawn]",
-        "srcset": "/gallery/Eden-Site%20Photos/59@400w.webp 400w, /gallery/Eden-Site%20Photos/59@800w.webp 800w, /gallery/Eden-Site%20Photos/59@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/59@400w.avif 400w, /gallery/Eden-Site%20Photos/59@800w.avif 800w, /gallery/Eden-Site%20Photos/59@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/117@1200w.webp",
+        "alt": "Wide lakeside view of Eden: The Lemelson Estate reflected in the calm spring-fed pond, framed by lush summer trees, manicured lawns, and a bright blue sky with soft clouds. [Season: Summer] [Lighting: Bright daylight] [Content: Estate exterior, pond reflection, summer lawn, gardens]",
+        "srcset": "/gallery/Eden-Site%20Photos/117@400w.webp 400w, /gallery/Eden-Site%20Photos/117@800w.webp 800w, /gallery/Eden-Site%20Photos/117@1200w.webp 1200w, /gallery/Eden-Site%20Photos/117@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/117@400w.avif 400w, /gallery/Eden-Site%20Photos/117@800w.avif 800w, /gallery/Eden-Site%20Photos/117@1200w.avif 1200w, /gallery/Eden-Site%20Photos/117@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/Eden-Site%20Photos/110@1200w.webp",
@@ -141,13 +143,22 @@
         "height": 3413
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/109@1200w.webp",
-        "alt": "Beautiful garden view showing two ornate cherub-themed stone planters—one with yellow-green plants, the other with red roses. A calm pond and green woods are blurred in the background. [Season: Summer] [Lighting: Warm, sunny daylight] [Content: Cherub planters, stone urns, roses, pond background]",
-        "srcset": "/gallery/Eden-Site%20Photos/109@400w.webp 400w, /gallery/Eden-Site%20Photos/109@800w.webp 800w, /gallery/Eden-Site%20Photos/109@1200w.webp 1200w, /gallery/Eden-Site%20Photos/109@1600w.webp 1600w, /gallery/Eden-Site%20Photos/109@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/109@400w.avif 400w, /gallery/Eden-Site%20Photos/109@800w.avif 800w, /gallery/Eden-Site%20Photos/109@1200w.avif 1200w, /gallery/Eden-Site%20Photos/109@1600w.avif 1600w, /gallery/Eden-Site%20Photos/109@2000w.avif 2000w",
+        "src": "/gallery/Eden-Site%20Photos/118@1200w.webp",
+        "alt": "Sunlit garden close-up of the three handcrafted copper giraffe sculptures standing among vibrant green foliage and wildflowers bathed in warm golden-hour sunlight. [Season: Summer] [Lighting: Warm golden hour] [Content: Copper giraffe sculptures, estate gardens, landscaping]",
+        "srcset": "/gallery/Eden-Site%20Photos/118@400w.webp 400w, /gallery/Eden-Site%20Photos/118@800w.webp 800w, /gallery/Eden-Site%20Photos/118@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/118@400w.avif 400w, /gallery/Eden-Site%20Photos/118@800w.avif 800w, /gallery/Eden-Site%20Photos/118@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 3413
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/119@1200w.webp",
+        "alt": "Two ornate stone cherub urn planters overflowing with red roses and lush greenery along a stone garden terrace, surrounded by birch trees and bright blooming flowers. [Season: Summer] [Lighting: Bright sunny daylight] [Content: Cherub stone planters, red roses, garden terrace]",
+        "srcset": "/gallery/Eden-Site%20Photos/119@400w.webp 400w, /gallery/Eden-Site%20Photos/119@800w.webp 800w, /gallery/Eden-Site%20Photos/119@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/119@400w.avif 400w, /gallery/Eden-Site%20Photos/119@800w.avif 800w, /gallery/Eden-Site%20Photos/119@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/77@1200w.webp",
@@ -155,8 +166,17 @@
         "srcset": "/gallery/Eden-Site%20Photos/77@400w.webp 400w, /gallery/Eden-Site%20Photos/77@800w.webp 800w, /gallery/Eden-Site%20Photos/77@1200w.webp 1200w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/77@400w.avif 400w, /gallery/Eden-Site%20Photos/77@800w.avif 800w, /gallery/Eden-Site%20Photos/77@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/120@1200w.webp",
+        "alt": "Charming stone garden pathway lined with ornamental plantings and antique urns overflowing with pink roses, leading toward a shaded pavilion entrance with classic blue double doors. [Season: Summer] [Lighting: Bright natural daylight] [Content: Garden entrance, stone steps, blue double doors, rose urns]",
+        "srcset": "/gallery/Eden-Site%20Photos/120@400w.webp 400w, /gallery/Eden-Site%20Photos/120@800w.webp 800w, /gallery/Eden-Site%20Photos/120@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/120@400w.avif 400w, /gallery/Eden-Site%20Photos/120@800w.avif 800w, /gallery/Eden-Site%20Photos/120@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/78@1200w.webp",
@@ -185,10 +205,10 @@
     "photos": [
       98,
       99,
+      121,
       4,
       101,
-      100,
-      20,
+      122,
       10,
       19,
       15,
@@ -219,6 +239,15 @@
         "height": 1704
       },
       {
+        "src": "/gallery/Eden-Site%20Photos/121@1200w.webp",
+        "alt": "Expansive Great Room showcasing soaring two-story ceilings, a wrap-around upper balcony, curved grand staircase, stone hearth fireplace, rich wood paneling, and tufted leather Chesterfield sofas over a Persian rug. [Season: Indoor] [Lighting: Bright natural daylight and warm chandelier light] [Content: Great room, upper balcony, staircase, Chesterfield sofas, stone fireplace]",
+        "srcset": "/gallery/Eden-Site%20Photos/121@400w.webp 400w, /gallery/Eden-Site%20Photos/121@800w.webp 800w, /gallery/Eden-Site%20Photos/121@1200w.webp 1200w, /gallery/Eden-Site%20Photos/121@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/121@400w.avif 400w, /gallery/Eden-Site%20Photos/121@800w.avif 800w, /gallery/Eden-Site%20Photos/121@1200w.avif 1200w, /gallery/Eden-Site%20Photos/121@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
         "src": "/gallery/enhanced/4@1200w.webp",
         "alt": "High-angle interior view looking down from the loft walkway onto the Great Room's spacious conversation seating area. Features two button-tufted grey Chesterfield sofas and two matching button-tufted armchairs arranged on a large red-patterned Persian rug around a square coffee table. A mahogany grand piano sits near large windows looking out at green gardens. Highlights polished hardwood floors and the edge of a massive stone fireplace. [Season: Summer] [Lighting: Bright, natural daytime light] [Content: Great room interior, furniture, piano, Persian rug, hardwood floors]",
         "srcset": "/gallery/enhanced/4@400w.webp 400w, /gallery/enhanced/4@800w.webp 800w, /gallery/enhanced/4@1200w.webp 1200w, /gallery/enhanced/4@1600w.webp 1600w, /gallery/enhanced/4@2000w.webp 2000w",
@@ -237,22 +266,13 @@
         "height": 1708
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/100@1200w.webp",
-        "alt": "Interior view of the Great Room focusing on the massive stone fireplace with a fire crackling inside the hearth. Framed by custom dark wood paneling, columns, and built-in display shelves. The room has shiny hardwood floors. [Season: Indoor] [Lighting: Warm, cozy firelight and soft recessed spotlights] [Content: Stone fireplace, fireplace hearth, wood paneling, great room details]",
-        "srcset": "/gallery/Eden-Site%20Photos/100@400w.webp 400w, /gallery/Eden-Site%20Photos/100@800w.webp 800w, /gallery/Eden-Site%20Photos/100@1200w.webp 1200w, /gallery/Eden-Site%20Photos/100@1600w.webp 1600w, /gallery/Eden-Site%20Photos/100@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/100@400w.avif 400w, /gallery/Eden-Site%20Photos/100@800w.avif 800w, /gallery/Eden-Site%20Photos/100@1200w.avif 1200w, /gallery/Eden-Site%20Photos/100@1600w.avif 1600w, /gallery/Eden-Site%20Photos/100@2000w.avif 2000w",
+        "src": "/gallery/Eden-Site%20Photos/122@1200w.webp",
+        "alt": "Inviting fireside seating area in the Great Room centered on the massive stone fireplace with a crackling wood fire, framed by custom dark wood paneling, glowing wall sconces, plush armchairs, and a carved wooden coffee table. [Season: Indoor] [Lighting: Warm firelight and ambient sconces] [Content: Stone fireplace, wood paneling, fireside armchairs, Great Room]",
+        "srcset": "/gallery/Eden-Site%20Photos/122@400w.webp 400w, /gallery/Eden-Site%20Photos/122@800w.webp 800w, /gallery/Eden-Site%20Photos/122@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/122@400w.avif 400w, /gallery/Eden-Site%20Photos/122@800w.avif 800w, /gallery/Eden-Site%20Photos/122@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1707
-      },
-      {
-        "src": "/gallery/enhanced/20@1200w.webp",
-        "alt": "Interior entry hallway view showcasing a polished dark wood console table with decorative drawer pulls, standing under a large oval mirror with an ornate frame. A table lamp with a crystal stand and white shade sits on the console table next to white wainscoting panels on cream walls. [Season: Indoor] [Lighting: Warm lamp light and soft side daylight] [Content: Entryway console, antique mirror, table lamp, hallway interior]",
-        "srcset": "/gallery/enhanced/20@400w.webp 400w, /gallery/enhanced/20@800w.webp 800w, /gallery/enhanced/20@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/20@400w.avif 400w, /gallery/enhanced/20@800w.avif 800w, /gallery/enhanced/20@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 896,
+        "height": 1200
       },
       {
         "src": "/gallery/Eden-Site%20Photos/10@1200w.webp",
@@ -269,8 +289,8 @@
         "srcset": "/gallery/enhanced/19@400w.webp 400w, /gallery/enhanced/19@800w.webp 800w, /gallery/enhanced/19@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/19@400w.avif 400w, /gallery/enhanced/19@800w.avif 800w, /gallery/enhanced/19@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/15@1200w.webp",
@@ -278,8 +298,8 @@
         "srcset": "/gallery/enhanced/15@400w.webp 400w, /gallery/enhanced/15@800w.webp 800w, /gallery/enhanced/15@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/15@400w.avif 400w, /gallery/enhanced/15@800w.avif 800w, /gallery/enhanced/15@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/9@1200w.webp",
@@ -287,17 +307,17 @@
         "srcset": "/gallery/Eden-Site%20Photos/9@400w.webp 400w, /gallery/Eden-Site%20Photos/9@800w.webp 800w, /gallery/Eden-Site%20Photos/9@1200w.webp 1200w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/9@400w.avif 400w, /gallery/Eden-Site%20Photos/9@800w.avif 800w, /gallery/Eden-Site%20Photos/9@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/31@1200w.webp",
         "alt": "Another view of the bright sunroom showing the wicker seating, a large stone fireplace on the left with a lit fire, and white brick chimney walls. Large windows let in plenty of daylight. [Season: Summer/Spring] [Lighting: Bright daylight with warm fireplace glow] [Content: Sunroom, brick fireplace, wicker sofas, indoor-outdoor living]",
-        "srcset": "/gallery/enhanced/31@400w.webp 400w, /gallery/enhanced/31@800w.webp 800w, /gallery/enhanced/31@1200w.webp 1200w, /gallery/enhanced/31@1600w.webp 1600w, /gallery/enhanced/31@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/31@400w.avif 400w, /gallery/enhanced/31@800w.avif 800w, /gallery/enhanced/31@1200w.avif 1200w, /gallery/enhanced/31@1600w.avif 1600w, /gallery/enhanced/31@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/31@400w.webp 400w, /gallery/enhanced/31@800w.webp 800w, /gallery/enhanced/31@1200w.webp 1200w, /gallery/enhanced/31@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/31@400w.avif 400w, /gallery/enhanced/31@800w.avif 800w, /gallery/enhanced/31@1200w.avif 1200w, /gallery/enhanced/31@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1264,
+        "height": 848
       },
       {
         "src": "/gallery/Eden-Site%20Photos/30@1200w.webp",
@@ -305,8 +325,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/30@400w.webp 400w, /gallery/Eden-Site%20Photos/30@800w.webp 800w, /gallery/Eden-Site%20Photos/30@1200w.webp 1200w, /gallery/Eden-Site%20Photos/30@1600w.webp 1600w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/30@400w.avif 400w, /gallery/Eden-Site%20Photos/30@800w.avif 800w, /gallery/Eden-Site%20Photos/30@1200w.avif 1200w, /gallery/Eden-Site%20Photos/30@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/enhanced/57@1200w.webp",
@@ -320,11 +340,11 @@
       {
         "src": "/gallery/enhanced/16@1200w.webp",
         "alt": "Cozy, warm study and media room featuring a large flat-screen TV showing a blue title screen 'TREES OF PEACE' mounted inside a custom white-distressed media unit. A plush leather armchair is in the corner, and a tall built-in wooden bookshelf filled with books frames the space under soft recessed lights. [Season: Autumn/Winter] [Lighting: Soft, warm recessed spotlights] [Content: Study room, media console, television, library bookshelf, cozy interior]",
-        "srcset": "/gallery/enhanced/16@400w.webp 400w, /gallery/enhanced/16@800w.webp 800w, /gallery/enhanced/16@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/16@400w.avif 400w, /gallery/enhanced/16@800w.avif 800w, /gallery/enhanced/16@1200w.avif 1200w",
+        "srcset": "/gallery/enhanced/16@400w.webp 400w, /gallery/enhanced/16@800w.webp 800w, /gallery/enhanced/16@1200w.webp 1200w, /gallery/enhanced/16@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/16@400w.avif 400w, /gallery/enhanced/16@800w.avif 800w, /gallery/enhanced/16@1200w.avif 1200w, /gallery/enhanced/16@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1269,
+        "height": 1239
       },
       {
         "src": "/gallery/enhanced/11@1200w.webp",
@@ -344,9 +364,8 @@
     "photos": [
       22,
       24,
-      23,
-      25,
       28,
+      125,
       13,
       17,
       29
@@ -358,8 +377,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/22@400w.webp 400w, /gallery/Eden-Site%20Photos/22@800w.webp 800w, /gallery/Eden-Site%20Photos/22@1200w.webp 1200w, /gallery/Eden-Site%20Photos/22@1600w.webp 1600w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/22@400w.avif 400w, /gallery/Eden-Site%20Photos/22@800w.avif 800w, /gallery/Eden-Site%20Photos/22@1200w.avif 1200w, /gallery/Eden-Site%20Photos/22@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/24@1200w.webp",
@@ -367,53 +386,44 @@
         "srcset": "/gallery/Eden-Site%20Photos/24@400w.webp 400w, /gallery/Eden-Site%20Photos/24@800w.webp 800w, /gallery/Eden-Site%20Photos/24@1200w.webp 1200w, /gallery/Eden-Site%20Photos/24@1600w.webp 1600w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/24@400w.avif 400w, /gallery/Eden-Site%20Photos/24@800w.avif 800w, /gallery/Eden-Site%20Photos/24@1200w.avif 1200w, /gallery/Eden-Site%20Photos/24@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/23@1200w.webp",
-        "alt": "Close-up view of a kitchen double-basin undermount sink with a gooseneck faucet, set in dark granite countertops directly under a large three-pane window that looks out at a lush green backyard lawn and a calm pond. [Season: Summer/Spring] [Lighting: Bright daylight pouring in] [Content: Kitchen sink, granite counter, window view, backyard pond]",
-        "srcset": "/gallery/Eden-Site%20Photos/23@400w.webp 400w, /gallery/Eden-Site%20Photos/23@800w.webp 800w, /gallery/Eden-Site%20Photos/23@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/23@400w.avif 400w, /gallery/Eden-Site%20Photos/23@800w.avif 800w, /gallery/Eden-Site%20Photos/23@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 848,
-        "height": 1264
-      },
-      {
-        "src": "/gallery/enhanced/25@1200w.webp",
-        "alt": "Close-up of double built-in stainless steel professional wall ovens integrated into white cabinetry. To the left is a granite countertop, tile backsplash, and a shelf with white mugs. [Season: Indoor] [Lighting: Bright, clean kitchen lighting] [Content: Built-in ovens, stainless steel appliances, kitchen details]",
-        "srcset": "/gallery/enhanced/25@400w.webp 400w, /gallery/enhanced/25@800w.webp 800w, /gallery/enhanced/25@1200w.webp 1200w, /gallery/enhanced/25@1600w.webp 1600w, /gallery/enhanced/25@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/25@400w.avif 400w, /gallery/enhanced/25@800w.avif 800w, /gallery/enhanced/25@1200w.avif 1200w, /gallery/enhanced/25@1600w.avif 1600w, /gallery/enhanced/25@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/enhanced/28@1200w.webp",
         "alt": "Formal Great Dining Room showing a long wooden table prepared for a dinner party, a large wooden display hutch on the left, a large crystal chandelier hanging from a white tray ceiling, and a large light-patterned rug over hardwood floors. Multiple windows look out on lush green trees. [Season: Summer/Spring] [Lighting: Soft, bright daytime light] [Content: Dining room, hutch cabinet, crystal chandelier, dining table interior]",
-        "srcset": "/gallery/enhanced/28@400w.webp 400w, /gallery/enhanced/28@800w.webp 800w, /gallery/enhanced/28@1200w.webp 1200w, /gallery/enhanced/28@1600w.webp 1600w, /gallery/enhanced/28@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/28@400w.avif 400w, /gallery/enhanced/28@800w.avif 800w, /gallery/enhanced/28@1200w.avif 1200w, /gallery/enhanced/28@1600w.avif 1600w, /gallery/enhanced/28@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/28@400w.webp 400w, /gallery/enhanced/28@800w.webp 800w, /gallery/enhanced/28@1200w.webp 1200w, /gallery/enhanced/28@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/28@400w.avif 400w, /gallery/enhanced/28@800w.avif 800w, /gallery/enhanced/28@1200w.avif 1200w, /gallery/enhanced/28@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/125@1200w.webp",
+        "alt": "Intimate traditional dining space featuring an inlaid wooden dining table with upholstered armchairs beneath a sculptural antler chandelier, framed by tall garden-view windows. [Season: Summer] [Lighting: Bright natural daylight and warm chandelier glow] [Content: Traditional dining room, antler chandelier, garden view windows]",
+        "srcset": "/gallery/Eden-Site%20Photos/125@400w.webp 400w, /gallery/Eden-Site%20Photos/125@800w.webp 800w, /gallery/Eden-Site%20Photos/125@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/125@400w.avif 400w, /gallery/Eden-Site%20Photos/125@800w.avif 800w, /gallery/Eden-Site%20Photos/125@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/13@1200w.webp",
         "alt": "Close-up detail of a formal dining or conference table. Shows a long polished dark wood table set with a bottle of red wine and two crystal wine glasses, surrounded by high-backed classic chairs upholstered in premium antique sage green textured leather with brass nailhead trim. [Season: Autumn/Winter] [Lighting: Soft, warm ambient dining light] [Content: Dining table close-up, leather chairs, wine glasses, formal dining interior]",
-        "srcset": "/gallery/enhanced/13@400w.webp 400w, /gallery/enhanced/13@800w.webp 800w, /gallery/enhanced/13@1200w.webp 1200w, /gallery/enhanced/13@1600w.webp 1600w, /gallery/enhanced/13@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/13@400w.avif 400w, /gallery/enhanced/13@800w.avif 800w, /gallery/enhanced/13@1200w.avif 1200w, /gallery/enhanced/13@1600w.avif 1600w, /gallery/enhanced/13@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/13@400w.webp 400w, /gallery/enhanced/13@800w.webp 800w, /gallery/enhanced/13@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/13@400w.avif 400w, /gallery/enhanced/13@800w.avif 800w, /gallery/enhanced/13@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/17@1200w.webp",
         "alt": "Brightly lit casual dining nook inside a multi-windowed bay alcove. Features a round dark wood table, four upholstered chairs with high backs, and an ornate dark metal chandelier. Large windows look out on a green lawn and pink blossoming trees. [Season: Spring] [Lighting: Bright, fresh morning daylight] [Content: Breakfast nook, dining table, bay window, spring garden exterior]",
-        "srcset": "/gallery/enhanced/17@400w.webp 400w, /gallery/enhanced/17@800w.webp 800w, /gallery/enhanced/17@1200w.webp 1200w, /gallery/enhanced/17@1600w.webp 1600w, /gallery/enhanced/17@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/17@400w.avif 400w, /gallery/enhanced/17@800w.avif 800w, /gallery/enhanced/17@1200w.avif 1200w, /gallery/enhanced/17@1600w.avif 1600w, /gallery/enhanced/17@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/17@400w.webp 400w, /gallery/enhanced/17@800w.webp 800w, /gallery/enhanced/17@1200w.webp 1200w, /gallery/enhanced/17@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/17@400w.avif 400w, /gallery/enhanced/17@800w.avif 800w, /gallery/enhanced/17@1200w.avif 1200w, /gallery/enhanced/17@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/29@1200w.webp",
@@ -421,8 +431,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/29@400w.webp 400w, /gallery/Eden-Site%20Photos/29@800w.webp 800w, /gallery/Eden-Site%20Photos/29@1200w.webp 1200w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/29@400w.avif 400w, /gallery/Eden-Site%20Photos/29@800w.avif 800w, /gallery/Eden-Site%20Photos/29@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 1801
+        "width": 1024,
+        "height": 1536
       }
     ]
   },
@@ -432,13 +442,13 @@
     "directory": "Eden-Site Photos",
     "photos": [
       102,
+      126,
       33,
       36,
       37,
-      40,
       42,
       38,
-      43,
+      127,
       39,
       41,
       35
@@ -454,85 +464,85 @@
         "height": 1707
       },
       {
+        "src": "/gallery/Eden-Site%20Photos/126@1200w.webp",
+        "alt": "Sunlit corner of the Master Suite featuring a carved French-inspired king bed dressed in crisp white linens, vaulted ceiling, warm hardwood floors, and glass French doors opening onto a private wooded deck. [Season: Summer] [Lighting: Soft natural daylight] [Content: Master suite bedroom, French doors, carved king bed, private deck]",
+        "srcset": "/gallery/Eden-Site%20Photos/126@400w.webp 400w, /gallery/Eden-Site%20Photos/126@800w.webp 800w, /gallery/Eden-Site%20Photos/126@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/126@400w.avif 400w, /gallery/Eden-Site%20Photos/126@800w.avif 800w, /gallery/Eden-Site%20Photos/126@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
+      },
+      {
         "src": "/gallery/Eden-Site%20Photos/33@1200w.webp",
         "alt": "A sunlit window seat alcove in a guest bedroom. Features a blue cushion on the built-in bench, white trim paneling, and two wall sconces on either side. The window looks out onto green summer trees. [Season: Summer] [Lighting: Bright, soft daylight] [Content: Window seat, bedroom alcove, wall sconces, reading nook]",
-        "srcset": "/gallery/Eden-Site%20Photos/33@400w.webp 400w, /gallery/Eden-Site%20Photos/33@800w.webp 800w, /gallery/Eden-Site%20Photos/33@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/33@400w.avif 400w, /gallery/Eden-Site%20Photos/33@800w.avif 800w, /gallery/Eden-Site%20Photos/33@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/33@400w.webp 400w, /gallery/Eden-Site%20Photos/33@800w.webp 800w, /gallery/Eden-Site%20Photos/33@1200w.webp 1200w, /gallery/Eden-Site%20Photos/33@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/33@400w.avif 400w, /gallery/Eden-Site%20Photos/33@800w.avif 800w, /gallery/Eden-Site%20Photos/33@1200w.avif 1200w, /gallery/Eden-Site%20Photos/33@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/36@1200w.webp",
         "alt": "Spacious custom walk-in dressing room or closet. Features a large central marble-topped island with drawers, a mirrored ceiling light fixture, custom wood drawers, shelves, and built-in hanging wardrobes. [Season: Indoor] [Lighting: Bright, pristine white light] [Content: Walk-in closet, dressing island, custom wardrobes, storage room]",
-        "srcset": "/gallery/Eden-Site%20Photos/36@400w.webp 400w, /gallery/Eden-Site%20Photos/36@800w.webp 800w, /gallery/Eden-Site%20Photos/36@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/36@400w.avif 400w, /gallery/Eden-Site%20Photos/36@800w.avif 800w, /gallery/Eden-Site%20Photos/36@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/36@400w.webp 400w, /gallery/Eden-Site%20Photos/36@800w.webp 800w, /gallery/Eden-Site%20Photos/36@1200w.webp 1200w, /gallery/Eden-Site%20Photos/36@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/36@400w.avif 400w, /gallery/Eden-Site%20Photos/36@800w.avif 800w, /gallery/Eden-Site%20Photos/36@1200w.avif 1200w, /gallery/Eden-Site%20Photos/36@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/37@1200w.webp",
         "alt": "Spacious guest bedroom with a vaulted ceiling, light green walls, a king-sized bed with wooden posts, a white TV stand console, and bright windows looking out onto a green summer landscape. [Season: Summer] [Lighting: Bright daylight with distinct sun beams casting across the floor] [Content: Guest bedroom, king bed, vaulted ceiling, sunbeams]",
-        "srcset": "/gallery/Eden-Site%20Photos/37@400w.webp 400w, /gallery/Eden-Site%20Photos/37@800w.webp 800w, /gallery/Eden-Site%20Photos/37@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/37@400w.avif 400w, /gallery/Eden-Site%20Photos/37@800w.avif 800w, /gallery/Eden-Site%20Photos/37@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/37@400w.webp 400w, /gallery/Eden-Site%20Photos/37@800w.webp 800w, /gallery/Eden-Site%20Photos/37@1200w.webp 1200w, /gallery/Eden-Site%20Photos/37@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/37@400w.avif 400w, /gallery/Eden-Site%20Photos/37@800w.avif 800w, /gallery/Eden-Site%20Photos/37@1200w.avif 1200w, /gallery/Eden-Site%20Photos/37@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 801
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/40@1200w.webp",
-        "alt": "Guest bedroom under a vaulted ceiling with warm yellow-cream walls, featuring a bed with white linens, white bi-fold closet doors, a large central arched window flanked by two rectangular windows with open white shutters, showing green forest trees. [Season: Summer] [Lighting: Bright, diffused daytime light] [Content: Vaulted bedroom, white shutters, arched window, forest view]",
-        "srcset": "/gallery/Eden-Site%20Photos/40@400w.webp 400w, /gallery/Eden-Site%20Photos/40@800w.webp 800w, /gallery/Eden-Site%20Photos/40@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/40@400w.avif 400w, /gallery/Eden-Site%20Photos/40@800w.avif 800w, /gallery/Eden-Site%20Photos/40@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1535,
+        "height": 1025
       },
       {
         "src": "/gallery/Eden-Site%20Photos/42@1200w.webp",
         "alt": "Guest bedroom with two queen beds dressed in white linens and decorative patterned throw pillows. Features a long dark wood storage console under three windows looking out at green summer lawns. An ornate rug is on the hardwood floor. [Season: Summer] [Lighting: Soft daylight and warm bedside lamp light] [Content: Double queen bedroom, wood console, lawn view]",
-        "srcset": "/gallery/Eden-Site%20Photos/42@400w.webp 400w, /gallery/Eden-Site%20Photos/42@800w.webp 800w, /gallery/Eden-Site%20Photos/42@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/42@400w.avif 400w, /gallery/Eden-Site%20Photos/42@800w.avif 800w, /gallery/Eden-Site%20Photos/42@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/42@400w.webp 400w, /gallery/Eden-Site%20Photos/42@800w.webp 800w, /gallery/Eden-Site%20Photos/42@1200w.webp 1200w, /gallery/Eden-Site%20Photos/42@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/42@400w.avif 400w, /gallery/Eden-Site%20Photos/42@800w.avif 800w, /gallery/Eden-Site%20Photos/42@1200w.avif 1200w, /gallery/Eden-Site%20Photos/42@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/38@1200w.webp",
         "alt": "Whimsical bedroom featuring a white metal canopy four-poster queen bed, yellow walls, dark hardwood floors, a white dresser, and a window with green summer lawn views. [Season: Summer] [Lighting: Soft daylight and warm lamp light] [Content: Canopy bed, yellow bedroom, wood floors, garden view]",
-        "srcset": "/gallery/Eden-Site%20Photos/38@400w.webp 400w, /gallery/Eden-Site%20Photos/38@800w.webp 800w, /gallery/Eden-Site%20Photos/38@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/38@400w.avif 400w, /gallery/Eden-Site%20Photos/38@800w.avif 800w, /gallery/Eden-Site%20Photos/38@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/38@400w.webp 400w, /gallery/Eden-Site%20Photos/38@800w.webp 800w, /gallery/Eden-Site%20Photos/38@1200w.webp 1200w, /gallery/Eden-Site%20Photos/38@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/38@400w.avif 400w, /gallery/Eden-Site%20Photos/38@800w.avif 800w, /gallery/Eden-Site%20Photos/38@1200w.avif 1200w, /gallery/Eden-Site%20Photos/38@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1536,
+        "height": 1024
       },
       {
-        "src": "/gallery/enhanced/43@1200w.webp",
-        "alt": "Cozy guest bedroom featuring a queen bed with white linens, a ceiling fan, light beige walls, a grey upholstered armchair, and a window. [Season: Indoor] [Lighting: Soft, pleasant recessed ceiling lights] [Content: Cozy bedroom, queen bed, armchair, neutral tones]",
-        "srcset": "/gallery/enhanced/43@400w.webp 400w, /gallery/enhanced/43@800w.webp 800w, /gallery/enhanced/43@1200w.webp 1200w, /gallery/enhanced/43@1600w.webp 1600w, /gallery/enhanced/43@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/43@400w.avif 400w, /gallery/enhanced/43@800w.avif 800w, /gallery/enhanced/43@1200w.avif 1200w, /gallery/enhanced/43@1600w.avif 1600w, /gallery/enhanced/43@2000w.avif 2000w",
+        "src": "/gallery/Eden-Site%20Photos/127@1200w.webp",
+        "alt": "Warm, sunlit nursery reading corner inside a guest suite featuring a plush upholstered armchair, a classic wooden crib, and bright garden-facing windows. [Season: Indoor] [Lighting: Soft natural daylight] [Content: Nursery corner, reading chair, crib, family-friendly bedroom]",
+        "srcset": "/gallery/Eden-Site%20Photos/127@400w.webp 400w, /gallery/Eden-Site%20Photos/127@800w.webp 800w, /gallery/Eden-Site%20Photos/127@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/127@400w.avif 400w, /gallery/Eden-Site%20Photos/127@800w.avif 800w, /gallery/Eden-Site%20Photos/127@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/39@1200w.webp",
         "alt": "Charming guest bedroom with two twin beds featuring dark wood headboards and patterned gold/brown quilts. A ceiling fan, white walls, and a large three-pane window look out onto green grass. [Season: Summer] [Lighting: Bright, airy daylight] [Content: Twin bedroom, two beds, ceiling fan, garden view]",
-        "srcset": "/gallery/Eden-Site%20Photos/39@400w.webp 400w, /gallery/Eden-Site%20Photos/39@800w.webp 800w, /gallery/Eden-Site%20Photos/39@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/39@400w.avif 400w, /gallery/Eden-Site%20Photos/39@800w.avif 800w, /gallery/Eden-Site%20Photos/39@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/39@400w.webp 400w, /gallery/Eden-Site%20Photos/39@800w.webp 800w, /gallery/Eden-Site%20Photos/39@1200w.webp 1200w, /gallery/Eden-Site%20Photos/39@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/39@400w.avif 400w, /gallery/Eden-Site%20Photos/39@800w.avif 800w, /gallery/Eden-Site%20Photos/39@1200w.avif 1200w, /gallery/Eden-Site%20Photos/39@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 801
+        "width": 1535,
+        "height": 1025
       },
       {
         "src": "/gallery/Eden-Site%20Photos/41@1200w.webp",
         "alt": "Children's or guest bedroom with a white bunk bed (twin over twin) and an additional twin bed, light purple-blue walls, and three windows overlooking a green field. [Season: Summer] [Lighting: Soft, pleasant daylight] [Content: Bunk beds, triple bedroom, kids room, field view]",
-        "srcset": "/gallery/Eden-Site%20Photos/41@400w.webp 400w, /gallery/Eden-Site%20Photos/41@800w.webp 800w, /gallery/Eden-Site%20Photos/41@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/41@400w.avif 400w, /gallery/Eden-Site%20Photos/41@800w.avif 800w, /gallery/Eden-Site%20Photos/41@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/41@400w.webp 400w, /gallery/Eden-Site%20Photos/41@800w.webp 800w, /gallery/Eden-Site%20Photos/41@1200w.webp 1200w, /gallery/Eden-Site%20Photos/41@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/41@400w.avif 400w, /gallery/Eden-Site%20Photos/41@800w.avif 800w, /gallery/Eden-Site%20Photos/41@1200w.avif 1200w, /gallery/Eden-Site%20Photos/41@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/35@1200w.webp",
@@ -555,12 +565,7 @@
       70,
       106,
       53,
-      48,
-      50,
-      52,
-      47,
       49,
-      54,
       56,
       55
     ],
@@ -577,11 +582,11 @@
       {
         "src": "/gallery/Eden-Site%20Photos/105@1200w.webp",
         "alt": "Master bathroom vanity showing custom white cabinets, a dark wood floor, a double marble vanity countertop with undermount sinks, gold faucets, and large mirrored alcoves under soft vanity lights. [Season: Indoor] [Lighting: Warm, clean vanity lighting] [Content: Double vanity, white cabinets, marble counter, bathroom mirrors]",
-        "srcset": "/gallery/Eden-Site%20Photos/105@400w.webp 400w, /gallery/Eden-Site%20Photos/105@800w.webp 800w, /gallery/Eden-Site%20Photos/105@1200w.webp 1200w, /gallery/Eden-Site%20Photos/105@1600w.webp 1600w, /gallery/Eden-Site%20Photos/105@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/105@400w.avif 400w, /gallery/Eden-Site%20Photos/105@800w.avif 800w, /gallery/Eden-Site%20Photos/105@1200w.avif 1200w, /gallery/Eden-Site%20Photos/105@1600w.avif 1600w, /gallery/Eden-Site%20Photos/105@2000w.avif 2000w",
+        "srcset": "/gallery/Eden-Site%20Photos/105@400w.webp 400w, /gallery/Eden-Site%20Photos/105@800w.webp 800w, /gallery/Eden-Site%20Photos/105@1200w.webp 1200w, /gallery/Eden-Site%20Photos/105@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/105@400w.avif 400w, /gallery/Eden-Site%20Photos/105@800w.avif 800w, /gallery/Eden-Site%20Photos/105@1200w.avif 1200w, /gallery/Eden-Site%20Photos/105@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1704
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/enhanced/70@1200w.webp",
@@ -589,17 +594,17 @@
         "srcset": "/gallery/enhanced/70@400w.webp 400w, /gallery/enhanced/70@800w.webp 800w, /gallery/enhanced/70@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/70@400w.avif 400w, /gallery/enhanced/70@800w.avif 800w, /gallery/enhanced/70@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/106@1200w.webp",
         "alt": "Indoor spa area showing a large white soaking tub set in a light marble tile surround with candles lit along the deck. A grey rolled towel sits on the edge. [Season: Indoor] [Lighting: Soft, warm, relaxing candle-lit and ambient light] [Content: Spa soaking tub, marble tiling, lit candles, relaxation area]",
-        "srcset": "/gallery/Eden-Site%20Photos/106@400w.webp 400w, /gallery/Eden-Site%20Photos/106@800w.webp 800w, /gallery/Eden-Site%20Photos/106@1200w.webp 1200w, /gallery/Eden-Site%20Photos/106@1600w.webp 1600w, /gallery/Eden-Site%20Photos/106@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/106@400w.avif 400w, /gallery/Eden-Site%20Photos/106@800w.avif 800w, /gallery/Eden-Site%20Photos/106@1200w.avif 1200w, /gallery/Eden-Site%20Photos/106@1600w.avif 1600w, /gallery/Eden-Site%20Photos/106@2000w.avif 2000w",
+        "srcset": "/gallery/Eden-Site%20Photos/106@400w.webp 400w, /gallery/Eden-Site%20Photos/106@800w.webp 800w, /gallery/Eden-Site%20Photos/106@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/106@400w.avif 400w, /gallery/Eden-Site%20Photos/106@800w.avif 800w, /gallery/Eden-Site%20Photos/106@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 3413
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/53@1200w.webp",
@@ -607,62 +612,17 @@
         "srcset": "/gallery/enhanced/53@400w.webp 400w, /gallery/enhanced/53@800w.webp 800w, /gallery/enhanced/53@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/53@400w.avif 400w, /gallery/enhanced/53@800w.avif 800w, /gallery/enhanced/53@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/48@1200w.webp",
-        "alt": "Full bathroom ensuite featuring a white soaking tub set in a grey marble deck under two double-hung windows with white frames looking out onto green summer trees. The walls are painted a soft green, and two framed prints hang on the wall. [Season: Summer] [Lighting: Soft, bright daylight] [Content: Soaking tub, green bathroom, double windows, garden view]",
-        "srcset": "/gallery/Eden-Site%20Photos/48@400w.webp 400w, /gallery/Eden-Site%20Photos/48@800w.webp 800w, /gallery/Eden-Site%20Photos/48@1200w.webp 1200w, /gallery/Eden-Site%20Photos/48@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/48@400w.avif 400w, /gallery/Eden-Site%20Photos/48@800w.avif 800w, /gallery/Eden-Site%20Photos/48@1200w.avif 1200w, /gallery/Eden-Site%20Photos/48@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/50@1200w.webp",
-        "alt": "Full guest bathroom ensuite with a white double vanity, granite countertop, an undermount sink, classic white cabinets and columns framing a mirrored cabinet, and a walk-in shower on the left with green/grey marble tiling. [Season: Indoor] [Lighting: Warm, clean vanity light] [Content: Guest bathroom, white vanity, granite counter, marble shower]",
-        "srcset": "/gallery/Eden-Site%20Photos/50@400w.webp 400w, /gallery/Eden-Site%20Photos/50@800w.webp 800w, /gallery/Eden-Site%20Photos/50@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/50@400w.avif 400w, /gallery/Eden-Site%20Photos/50@800w.avif 800w, /gallery/Eden-Site%20Photos/50@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/gallery/enhanced/52@1200w.webp",
-        "alt": "Close-up of a tiled shower wall with tiny black, white, and grey mosaic glass tiles, showing a glass partition door. [Season: Indoor] [Lighting: Bright, sparkling indoor light] [Content: Mosaic tiles, shower wall, glass door, modern bathroom]",
-        "srcset": "/gallery/enhanced/52@400w.webp 400w, /gallery/enhanced/52@800w.webp 800w, /gallery/enhanced/52@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/52@400w.avif 400w, /gallery/enhanced/52@800w.avif 800w, /gallery/enhanced/52@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/47@1200w.webp",
-        "alt": "Pristine guest bathroom with a long white double-sink vanity, white custom cabinets on both sides, a marble countertop, large mirrors, a vaulted ceiling, and pale green walls. [Season: Indoor] [Lighting: Bright, clean vanity lighting] [Content: Guest bathroom, double vanity, white cabinets, vaulted ceiling]",
-        "srcset": "/gallery/Eden-Site%20Photos/47@400w.webp 400w, /gallery/Eden-Site%20Photos/47@800w.webp 800w, /gallery/Eden-Site%20Photos/47@1200w.webp 1200w, /gallery/Eden-Site%20Photos/47@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/47@400w.avif 400w, /gallery/Eden-Site%20Photos/47@800w.avif 800w, /gallery/Eden-Site%20Photos/47@1200w.avif 1200w, /gallery/Eden-Site%20Photos/47@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/49@1200w.webp",
         "alt": "Modern bathroom vanity with a long dark wood cabinet, a large mirror with a dark frame, and two unique light-green translucent glass vessel sinks with modern chrome faucets. The walls are a soft peach/cream color. [Season: Indoor] [Lighting: Bright vanity lighting] [Content: Double vessel sinks, glass sinks, dark wood vanity, modern bathroom]",
-        "srcset": "/gallery/Eden-Site%20Photos/49@400w.webp 400w, /gallery/Eden-Site%20Photos/49@800w.webp 800w, /gallery/Eden-Site%20Photos/49@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/49@400w.avif 400w, /gallery/Eden-Site%20Photos/49@800w.avif 800w, /gallery/Eden-Site%20Photos/49@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/49@400w.webp 400w, /gallery/Eden-Site%20Photos/49@800w.webp 800w, /gallery/Eden-Site%20Photos/49@1200w.webp 1200w, /gallery/Eden-Site%20Photos/49@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/49@400w.avif 400w, /gallery/Eden-Site%20Photos/49@800w.avif 800w, /gallery/Eden-Site%20Photos/49@1200w.avif 1200w, /gallery/Eden-Site%20Photos/49@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/gallery/enhanced/54@1200w.webp",
-        "alt": "Ensuite guest bathroom under a sloped ceiling, showing a white toilet, a walk-in bathtub/shower with a glass door, a skylight letting in daylight, and dark wood vanity cabinets. [Season: Summer/Spring] [Lighting: Soft daylight and warm interior light] [Content: Guest bathroom, skylight, toilet, bathtub, vanity]",
-        "srcset": "/gallery/enhanced/54@400w.webp 400w, /gallery/enhanced/54@800w.webp 800w, /gallery/enhanced/54@1200w.webp 1200w, /gallery/enhanced/54@1600w.webp 1600w, /gallery/enhanced/54@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/54@400w.avif 400w, /gallery/enhanced/54@800w.avif 800w, /gallery/enhanced/54@1200w.avif 1200w, /gallery/enhanced/54@1600w.avif 1600w, /gallery/enhanced/54@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/enhanced/56@1200w.webp",
@@ -670,8 +630,8 @@
         "srcset": "/gallery/enhanced/56@400w.webp 400w, /gallery/enhanced/56@800w.webp 800w, /gallery/enhanced/56@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/56@400w.avif 400w, /gallery/enhanced/56@800w.avif 800w, /gallery/enhanced/56@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/enhanced/55@1200w.webp",
@@ -679,8 +639,8 @@
         "srcset": "/gallery/enhanced/55@400w.webp 400w, /gallery/enhanced/55@800w.webp 800w, /gallery/enhanced/55@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/55@400w.avif 400w, /gallery/enhanced/55@800w.avif 800w, /gallery/enhanced/55@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1086,
+        "height": 1448
       }
     ]
   },
@@ -690,6 +650,7 @@
     "directory": "Eden-Site Photos",
     "photos": [
       93,
+      130,
       18,
       71,
       96,
@@ -723,13 +684,22 @@
         "height": 800
       },
       {
+        "src": "/gallery/Eden-Site%20Photos/130@1200w.webp",
+        "alt": "Expansive lower-level recreation lounge centered on a classic mahogany billiards table with green felt, backed by plush leather sofas, a stone fireplace, flat-screen media wall, and custom game seating. [Season: Indoor] [Lighting: Warm recessed lighting and fireplace glow] [Content: Pool table, billiards lounge, basement recreation room, media area]",
+        "srcset": "/gallery/Eden-Site%20Photos/130@400w.webp 400w, /gallery/Eden-Site%20Photos/130@800w.webp 800w, /gallery/Eden-Site%20Photos/130@1200w.webp 1200w, /gallery/Eden-Site%20Photos/130@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/130@400w.avif 400w, /gallery/Eden-Site%20Photos/130@800w.avif 800w, /gallery/Eden-Site%20Photos/130@1200w.avif 1200w, /gallery/Eden-Site%20Photos/130@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
         "src": "/gallery/Eden-Site%20Photos/18@1200w.webp",
         "alt": "Wide view of a spacious downstairs family and game room. Features a conversation area with two large brown leather sofas and a matching armchair on a light carpet around wood and stone tables. In the background is a flat-screen TV on the wall, a fireplace with a lit fire, and warm wood-paneled walls. [Season: Autumn/Winter] [Lighting: Soft, warm recessed ceiling lights and fire glow] [Content: Family room, leather furniture, fireplace, media room interior]",
-        "srcset": "/gallery/Eden-Site%20Photos/18@400w.webp 400w, /gallery/Eden-Site%20Photos/18@800w.webp 800w, /gallery/Eden-Site%20Photos/18@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/18@400w.avif 400w, /gallery/Eden-Site%20Photos/18@800w.avif 800w, /gallery/Eden-Site%20Photos/18@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/18@400w.webp 400w, /gallery/Eden-Site%20Photos/18@800w.webp 800w, /gallery/Eden-Site%20Photos/18@1200w.webp 1200w, /gallery/Eden-Site%20Photos/18@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/18@400w.avif 400w, /gallery/Eden-Site%20Photos/18@800w.avif 800w, /gallery/Eden-Site%20Photos/18@1200w.avif 1200w, /gallery/Eden-Site%20Photos/18@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/71@1200w.webp",
@@ -737,8 +707,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/71@400w.webp 400w, /gallery/Eden-Site%20Photos/71@800w.webp 800w, /gallery/Eden-Site%20Photos/71@1200w.webp 1200w, /gallery/Eden-Site%20Photos/71@1600w.webp 1600w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/71@400w.avif 400w, /gallery/Eden-Site%20Photos/71@800w.avif 800w, /gallery/Eden-Site%20Photos/71@1200w.avif 1200w, /gallery/Eden-Site%20Photos/71@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/enhanced/96@1200w.webp",
@@ -752,11 +722,11 @@
       {
         "src": "/gallery/enhanced/90@1200w.webp",
         "alt": "An outdoor hot tub/spa bubbling with turquoise water, situated next to a serene pond. Potted purple flowers sit in the foreground, with green hills and lawns in the background. [Season: Summer] [Lighting: Soft daylight] [Content: Outdoor hot tub, backyard pond, green lawn, hot tub bubbling]",
-        "srcset": "/gallery/enhanced/90@400w.webp 400w, /gallery/enhanced/90@800w.webp 800w, /gallery/enhanced/90@1200w.webp 1200w, /gallery/enhanced/90@1600w.webp 1600w, /gallery/enhanced/90@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/90@400w.avif 400w, /gallery/enhanced/90@800w.avif 800w, /gallery/enhanced/90@1200w.avif 1200w, /gallery/enhanced/90@1600w.avif 1600w, /gallery/enhanced/90@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/90@400w.webp 400w, /gallery/enhanced/90@800w.webp 800w, /gallery/enhanced/90@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/90@400w.avif 400w, /gallery/enhanced/90@800w.avif 800w, /gallery/enhanced/90@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1800,
-        "height": 2400
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/91@1200w.webp",
@@ -770,20 +740,20 @@
       {
         "src": "/gallery/enhanced/92@1200w.webp",
         "alt": "An outdoor spa hot tub steaming heavily in the middle of a winter landscape covered in thick white snow. Tall pine trees stand in the background under a soft winter sky. [Season: Winter] [Lighting: Soft, cool winter daylight] [Content: Steaming hot tub, snow covered ground, winter landscape, pine trees]",
-        "srcset": "/gallery/enhanced/92@400w.webp 400w, /gallery/enhanced/92@800w.webp 800w, /gallery/enhanced/92@1200w.webp 1200w, /gallery/enhanced/92@1600w.webp 1600w, /gallery/enhanced/92@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/92@400w.avif 400w, /gallery/enhanced/92@800w.avif 800w, /gallery/enhanced/92@1200w.avif 1200w, /gallery/enhanced/92@1600w.avif 1600w, /gallery/enhanced/92@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/92@400w.webp 400w, /gallery/enhanced/92@800w.webp 800w, /gallery/enhanced/92@1200w.webp 1200w, /gallery/enhanced/92@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/92@400w.avif 400w, /gallery/enhanced/92@800w.avif 800w, /gallery/enhanced/92@1200w.avif 1200w, /gallery/enhanced/92@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/enhanced/32@1200w.webp",
         "alt": "Close-up of an outdoor fire pit or fireplace with roaring orange flames. In the foreground, white marshmallows are seen on wooden sticks ready for roasting. [Season: Winter/Autumn] [Lighting: Warm, intense firelight at night or twilight] [Content: Fire pit, roasting marshmallows, campfire flames]",
-        "srcset": "/gallery/enhanced/32@400w.webp 400w, /gallery/enhanced/32@800w.webp 800w, /gallery/enhanced/32@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/32@400w.avif 400w, /gallery/enhanced/32@800w.avif 800w, /gallery/enhanced/32@1200w.avif 1200w",
+        "srcset": "/gallery/enhanced/32@400w.webp 400w, /gallery/enhanced/32@800w.webp 800w, /gallery/enhanced/32@1200w.webp 1200w, /gallery/enhanced/32@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/32@400w.avif 400w, /gallery/enhanced/32@800w.avif 800w, /gallery/enhanced/32@1200w.avif 1200w, /gallery/enhanced/32@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1254,
+        "height": 1254
       },
       {
         "src": "/gallery/Eden-Site%20Photos/95@1200w.webp",
@@ -905,11 +875,11 @@
       {
         "src": "/gallery/Eden-Site%20Photos/81@1200w.webp",
         "alt": "Panoramic winter landscape showing a winding, frozen river or stream in a snow-covered valley. A classic white church steeple and village buildings are nestled in the snow-covered forest. In the background are majestic mountains dusted in snow. [Season: Winter] [Lighting: Cool winter daylight] [Content: Winter village, snowy river, church steeple, mountain range]",
-        "srcset": "/gallery/Eden-Site%20Photos/81@400w.webp 400w, /gallery/Eden-Site%20Photos/81@800w.webp 800w, /gallery/Eden-Site%20Photos/81@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/81@400w.avif 400w, /gallery/Eden-Site%20Photos/81@800w.avif 800w, /gallery/Eden-Site%20Photos/81@1200w.avif 1200w",
+        "srcset": "/gallery/Eden-Site%20Photos/81@400w.webp 400w, /gallery/Eden-Site%20Photos/81@800w.webp 800w, /gallery/Eden-Site%20Photos/81@1200w.webp 1200w, /gallery/Eden-Site%20Photos/81@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/81@400w.avif 400w, /gallery/Eden-Site%20Photos/81@800w.avif 800w, /gallery/Eden-Site%20Photos/81@1200w.avif 1200w, /gallery/Eden-Site%20Photos/81@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 813
+        "width": 1536,
+        "height": 1024
       }
     ]
   }

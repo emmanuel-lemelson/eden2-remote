@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
+import { FloorPlanTabs } from "@/components/FloorPlanTabs";
 import { ResponsivePhoto } from "@/components/ResponsivePhoto";
 import { RevealBlock, ScalingHeroTitle } from "@/components/WeddingMotion";
 import { getVacationRentalSchema } from "@/lib/seo-schema";
@@ -108,6 +109,37 @@ const levels = [
   },
 ];
 
+const suiteHighlights = [
+  {
+    title: "Upper Primary Suite",
+    detail: "Private garden balcony, sitting lounge, marble soaking bath, and adjoining nursery.",
+    photo: "/gallery/Eden-Site%20Photos/126",
+    alt: "Upper Primary Suite with carved wooden king bed and French doors opening to the private garden balcony at Eden Estate",
+    imgClassName: "h-full w-full object-cover object-[50%_52%] lg:object-[50%_48%]",
+  },
+  {
+    title: "First-Floor Primary Suite",
+    detail: "Spacious main-level primary bedroom with an en-suite bath and direct single-floor access.",
+    photo: "/gallery/Eden-Site%20Photos/37",
+    alt: "First-Floor Primary Suite with king bed at Eden Estate",
+    imgClassName: "h-full w-full object-cover object-center",
+  },
+  {
+    title: "Marble Dressing Room",
+    detail: "Custom honey-wood walk-in closet with a central marble island and private in-suite safe.",
+    photo: "/gallery/Eden-Site%20Photos/36",
+    alt: "Custom walk-in dressing room with marble island and honey-wood cabinetry at Eden Estate",
+    imgClassName: "h-full w-full object-cover object-center",
+  },
+  {
+    title: "Nursery, Kids & Guest Apartment",
+    detail: "Dedicated nursery, children's playroom, bunk rooms, and a private two-bedroom Guest Apartment.",
+    photo: "/gallery/Eden-Site%20Photos/127",
+    alt: "Sunlit nursery corner with cream wooden crib and upholstered reading armchair at Eden Estate",
+    imgClassName: "h-full w-full object-cover object-[50%_66%] lg:object-[50%_62%]",
+  },
+];
+
 const distances = [
   { place: "Topnotch Stable & Sleigh Rides", time: "2 min drive" },
   { place: "Notchbrook Swimming Hole", time: "3 min drive" },
@@ -198,24 +230,24 @@ export default function StaysPage() {
       <section className="bg-white pb-8 pt-5 md:pb-16 md:pt-12">
         <div className="lux-container">
           <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2rem,6.5vw,5.25rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-[#1f1b17] md:leading-[0.96]">
+            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
               Stays at Eden
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-[15px] leading-[1.5] text-[#44403c] md:mt-4 md:text-[20px]">
+            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
               Five minutes from Stowe Mountain Resort on 28 private acres: 11,400 sq ft, 8 bedrooms, 20 guests, pet-friendly. Book direct for zero platform fees.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
               <Link
                 href="/contact/"
-                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
+                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
                 Book direct
               </Link>
               <Link
                 href="/gallery/"
-                className="whitespace-nowrap text-[14px] font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
+                className="whitespace-nowrap text-sm font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
               >
                 View gallery →
               </Link>
@@ -239,13 +271,13 @@ export default function StaysPage() {
       </section>
 
       {/* Section 1: Estate at a glance + uneven gallery wall + plain amenities */}
-      <section className="bg-[#f8f3ea] py-12 md:py-24 lg:py-28">
+      <section className="bg-[#f8f3ea] py-10 md:py-16">
         <div className="lux-container space-y-8 md:space-y-16">
           <RevealBlock className="space-y-4">
-            <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
               Estate at a glance
             </h2>
-            <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+            <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               Eden pairs the warmth of a private Vermont mountain home with resort amenities reserved solely for your group, backed by 62 five-star reviews across Airbnb, Vrbo, and more.
             </p>
           </RevealBlock>
@@ -257,7 +289,7 @@ export default function StaysPage() {
                   <dt className="text-xs font-medium text-[#6f5a2e] sm:text-sm">
                     {spec.label}
                   </dt>
-                  <dd className="mt-0.5 text-[14.5px] font-semibold text-[#1f1b17] text-balance sm:mt-1 sm:text-[16px]">
+                  <dd className="mt-0.5 text-[15px] font-semibold text-[#1f1b17] text-balance sm:mt-1 md:text-base">
                     {spec.value}
                   </dd>
                 </div>
@@ -312,8 +344,8 @@ export default function StaysPage() {
             <div className="grid gap-x-6 gap-y-5 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-8 lg:grid-cols-3">
               {amenities.map((item) => (
                 <div key={item.title}>
-                  <h3 className="text-lg font-semibold text-[#1f1b17] sm:text-xl">{item.title}</h3>
-                  <p className="mt-1.5 text-[15px] leading-[1.6] text-[#44403c] sm:mt-2 sm:text-[16px]">{item.detail}</p>
+                  <h3 className="text-lg font-medium text-[#1f1b17] md:text-xl">{item.title}</h3>
+                  <p className="mt-1.5 text-[15px] leading-[1.6] text-[#44403c] sm:mt-2 md:text-base">{item.detail}</p>
                 </div>
               ))}
             </div>
@@ -322,11 +354,11 @@ export default function StaysPage() {
       </section>
 
       {/* Section 2: Three levels paired row-by-row with equal-height level photography */}
-      <section className="bg-white py-12 md:py-24 lg:py-28">
+      <section className="bg-white py-10 md:py-16">
         <div className="lux-container space-y-10 md:space-y-16">
           <div className="space-y-6">
             <RevealBlock>
-              <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+              <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
                 Three levels for twenty guests
               </h2>
             </RevealBlock>
@@ -339,8 +371,8 @@ export default function StaysPage() {
                   className="grid gap-4 lg:grid-cols-12 lg:items-stretch lg:gap-5"
                 >
                   <div className="flex flex-col justify-center rounded-2xl bg-[#f8f3ea] p-6 sm:p-7 lg:col-span-6">
-                    <h3 className="text-lg font-semibold text-[#1f1b17]">{lvl.name}</h3>
-                    <p className="mt-1.5 text-[16px] leading-[1.6] text-[#44403c]">{lvl.summary}</p>
+                    <h3 className="text-lg font-medium text-[#1f1b17]">{lvl.name}</h3>
+                    <p className="mt-1.5 text-base leading-[1.6] text-[#44403c]">{lvl.summary}</p>
                   </div>
                   <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl lg:col-span-6 lg:aspect-auto lg:min-h-[180px]">
                     <ResponsivePhoto
@@ -357,13 +389,49 @@ export default function StaysPage() {
             </div>
           </div>
 
+          <RevealBlock delayMs={40}>
+            <FloorPlanTabs />
+          </RevealBlock>
+
+          <RevealBlock delayMs={45} className="space-y-6">
+            <div className="space-y-2">
+              <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
+                Eight suites &amp; family quarters
+              </h2>
+              <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
+                Two primary wings, a custom marble dressing room, a dedicated nursery, a children&apos;s playroom, and a private Guest Apartment—with complete interior privacy and zero interior cameras.
+              </p>
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {suiteHighlights.map((suite) => (
+                <div key={suite.title} className="overflow-hidden rounded-2xl bg-[#f8f3ea]">
+                  <div className="aspect-[4/3] w-full overflow-hidden">
+                    <ResponsivePhoto
+                      basePath={suite.photo}
+                      alt={suite.alt}
+                      sizes="(min-width: 1024px) 24vw, (min-width: 640px) 48vw, 100vw"
+                      width={1200}
+                      height={900}
+                      className={suite.imgClassName}
+                    />
+                  </div>
+                  <div className="p-4 sm:p-5">
+                    <h3 className="text-lg font-medium text-[#1f1b17]">{suite.title}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-[#44403c]">{suite.detail}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </RevealBlock>
+
           <RevealBlock delayMs={50} className="rounded-2xl bg-[#f8f3ea] p-5 sm:p-8 lg:p-12">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-10">
               <div className="space-y-4 lg:col-span-5">
-                <h2 className="text-3xl font-semibold leading-[1.1] text-[#1f1b17]">
+                <h2 className="text-3xl md:text-4xl font-normal leading-[1.1] text-[#1f1b17]">
                   Minutes from Stowe
                 </h2>
-                <p className="max-w-[46ch] text-[16px] leading-[1.6] text-[#44403c] md:text-[17px]">
+                <p className="max-w-[46ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
                   Located in the quiet Edson Hill Road area with quick access to Mount Mansfield lifts, October foliage drives, and Stowe trails.
                 </p>
                 <div className="flex flex-col items-start gap-y-2.5 pt-2 text-[15px] font-semibold text-[#1f1b17] sm:flex-row sm:flex-wrap sm:gap-x-6">
@@ -397,10 +465,10 @@ export default function StaysPage() {
           </RevealBlock>
           <RevealBlock delayMs={50} className="space-y-6">
             <div className="space-y-2.5">
-              <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+              <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
                 Estate specifications &amp; booking policies
               </h2>
-              <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+              <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
                 Verified property details, seasonal amenity availability, and direct-booking terms for planning a Stowe stay at Eden.
               </p>
             </div>
@@ -447,10 +515,10 @@ export default function StaysPage() {
         </div>
 
         <RevealBlock className="flex flex-col items-start justify-center gap-6 bg-[#1f1b17] px-6 py-12 text-[#f8f3ea] sm:px-10 md:px-10 md:py-12 lg:py-20 lg:pl-16 lg:pr-[max(4rem,calc((100vw-72rem)/2+2.5rem))] xl:pl-20">
-          <h2 className="text-3xl font-semibold leading-[1.1] text-white sm:text-4xl">
+          <h2 className="text-3xl font-normal leading-[1.1] text-white md:text-4xl">
             Reserve Eden direct
           </h2>
-          <p className="max-w-[42ch] text-[16px] leading-[1.6] text-[#e8dac0] md:text-[17px]">
+          <p className="max-w-[42ch] text-[15px] leading-[1.6] text-[#e8dac0] md:text-base">
             Share your dates and group size with our Stowe concierge team to reserve directly without third-party booking fees.
           </p>
           <div className="flex flex-wrap items-center gap-5 pt-1">

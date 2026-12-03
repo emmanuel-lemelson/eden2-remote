@@ -573,7 +573,7 @@ export function GallerySectionGrid({ sections }: Props) {
   let runningImageIndex = 0;
 
   return (
-    <div className="lux-container space-y-20 md:space-y-28">
+    <div className="lux-container space-y-12 md:space-y-16">
       {sections.map((section) => {
         const sectionStartIndex = runningImageIndex;
         runningImageIndex += section.images.length;

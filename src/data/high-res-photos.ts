@@ -21,6 +21,7 @@ export const HIGH_RES_PHOTOS = new Set<string>([
   "/gallery/enhanced/90",
   "/gallery/enhanced/92",
   "/gallery/enhanced/96",
+  "/gallery/Eden-Site Photos/1",
   "/gallery/Eden-Site Photos/100",
   "/gallery/Eden-Site Photos/101",
   "/gallery/Eden-Site Photos/102",

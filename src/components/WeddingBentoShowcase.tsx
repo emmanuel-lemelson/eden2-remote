@@ -27,7 +27,7 @@ const spaces: SpaceTile[] = [
     id: "grounds-chapel",
     name: "Tented Receptions",
     subtitle: "Dine with panoramic views of the Green Mountains",
-    photo: "/images/weddings-tent-banner.jpg",
+    photo: "/images/weddings-tent-banner.jpg?v=3",
     alt: "Illuminated white sailcloth wedding reception tent at twilight beside the hydrangea-lined stone wall at Eden: The Lemelson Estate",
     spanClass: "aspect-[4/3] md:col-span-5 md:aspect-auto md:min-h-[300px] lg:min-h-[350px]",
     sizes: "(min-width: 768px) 42vw, 100vw",
@@ -88,10 +88,10 @@ export function WeddingBentoShowcase() {
             className="pointer-events-none absolute inset-x-0 bottom-0 h-[44%] bg-gradient-to-t from-black/95 via-black/60 to-transparent md:h-1/2"
           />
           <div className="absolute inset-x-0 bottom-0 p-4 [text-shadow:0_2px_12px_rgba(0,0,0,0.8)] sm:p-6 md:p-7">
-            <h3 className="text-xl font-semibold leading-tight text-white sm:text-2xl lg:text-3xl">
+            <h3 className="text-xl font-medium leading-tight text-white sm:text-2xl lg:text-3xl">
               {space.name}
             </h3>
-            <p className="mt-1 text-[13px] leading-snug text-[#f8f3ea] sm:text-[14px] md:text-[15px]">
+            <p className="mt-1 text-sm leading-snug text-[#f8f3ea] sm:text-sm md:text-[15px]">
               {space.subtitle}
             </p>
           </div>

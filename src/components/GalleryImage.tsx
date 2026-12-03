@@ -76,20 +76,38 @@ export function GalleryImage({
     classes.push(className);
   }
 
+  const ASSET_VERSION = "20261203";
+  const bustUrl = (u: string) => (u.includes("?") ? u : `${u}?v=${ASSET_VERSION}`);
+  const bustSrcSet = (set?: string) =>
+    set
+      ? set
+          .split(",")
+          .map((part) => {
+            const trimmed = part.trim();
+            const spaceIdx = trimmed.lastIndexOf(" ");
+            if (spaceIdx === -1) return bustUrl(trimmed);
+            return `${bustUrl(trimmed.slice(0, spaceIdx))} ${trimmed.slice(spaceIdx + 1)}`;
+          })
+          .join(", ")
+      : undefined;
+
   const resolvedSizes = sizes ?? DEFAULT_SIZES;
   const shouldLoadEager = isInitialEager || eagerOverride;
+  const bustedAvifSrcSet = bustSrcSet(avifSrcSet);
+  const bustedSrcSet = bustSrcSet(srcSet);
+  const bustedSrc = bustUrl(src);
 
   return (
     <picture>
-      {avifSrcSet ? (
-        <source type="image/avif" srcSet={avifSrcSet} sizes={resolvedSizes} />
+      {bustedAvifSrcSet ? (
+        <source type="image/avif" srcSet={bustedAvifSrcSet} sizes={resolvedSizes} />
       ) : null}
-      {srcSet ? (
-        <source type="image/webp" srcSet={srcSet} sizes={resolvedSizes} />
+      {bustedSrcSet ? (
+        <source type="image/webp" srcSet={bustedSrcSet} sizes={resolvedSizes} />
       ) : null}
       <img
         ref={imgRef}
-        src={src}
+        src={bustedSrc}
         sizes={resolvedSizes}
         alt={alt}
         loading={shouldLoadEager ? "eager" : "lazy"}

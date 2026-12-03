@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
@@ -185,22 +184,14 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }}
       />
-      <section className="bg-white">
-        <div className="lux-container flex flex-col items-center gap-5 pb-8 pt-0 text-center text-stone-900 md:gap-7 md:pb-10 md:pt-2">
-          <div className="flex flex-col items-center gap-3 md:gap-5">
-            <Image
-              src="/The Lemelson Estate (1).png"
-              alt="The Lemelson Estate wordmark"
-              width={680}
-              height={680}
-              className="h-48 w-auto -mt-10 -mb-6 md:h-72 md:-mt-12 md:-mb-8"
-              priority
-            />
-            <h1 className="text-4xl font-semibold leading-tight text-balance md:text-5xl">
-              Luxury Private Estate &amp; Vacation Rental in Stowe, Vermont
+      <section className="bg-white pb-8 pt-6 md:pb-12 md:pt-12">
+        <div className="lux-container flex flex-col items-center gap-6 text-center text-[#1f1b17] md:gap-8">
+          <div className="mx-auto max-w-4xl text-center">
+            <h1 className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
+              Eden: The Lemelson Estate
             </h1>
-            <p className="text-xs uppercase tracking-[0.35em] text-stone-700 sm:text-sm md:text-base">
-              Eden: The Lemelson Estate · 28 Private Acres
+            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
+              A private 28-acre luxury estate &amp; vacation rental in Stowe, Vermont.
             </p>
           </div>
 
@@ -241,13 +232,13 @@ export default function Home() {
             <Link
               href="/contact"
               aria-describedby="hero-direct-booking-note"
-              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[0.95rem] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#8f7845]"
+              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#8f7845]"
             >
               Reserve Now
             </Link>
             <p
               id="hero-direct-booking-note"
-              className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-medium tracking-[0.03em] text-stone-700 sm:text-[0.8125rem]"
+              className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-medium tracking-[0.03em] text-stone-700"
             >
               {["Book directly", "No 3rd party platform fees", "Best rate guaranteed"].map((item) => (
                 <span key={item} className="inline-flex items-center gap-1.5">
@@ -278,7 +269,7 @@ export default function Home() {
       <section className="py-10 md:py-14 bg-white animate-fade-up fade-delay-1">
         <div className="lux-container space-y-8 md:space-y-10">
           <div className="space-y-2">
-            <h2 className="text-3xl font-semibold tracking-tight text-stone-900 md:text-4xl">
+            <h2 className="text-3xl font-normal tracking-tight text-stone-900 md:text-4xl">
               Estate at a glance.
             </h2>
             <p className="text-base text-stone-700">
@@ -328,7 +319,7 @@ export default function Home() {
                 </div>
                 <div className="flex flex-1 flex-col justify-between p-6">
                   <div>
-                    <h3 className="text-xl font-semibold tracking-tight text-stone-900 sm:text-2xl">
+                    <h3 className="text-xl font-medium tracking-tight text-stone-900 md:text-2xl">
                       {card.title}
                     </h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-stone-700">
@@ -348,7 +339,6 @@ export default function Home() {
           <div className="flex flex-wrap items-center justify-start gap-2.5 pt-1">
             <span className="mr-1 text-sm font-medium text-stone-700">Guides:</span>
             {[
-              { label: "Vermont Luxury Estate", href: "/guides/vermont-luxury-estate-rental/" },
               { label: "Estate Wedding Guide", href: "/guides/stowe-estate-wedding-guide/" },
               { label: "Ski Season", href: "/guides/ski-season/" },
               { label: "Fall Foliage", href: "/guides/stowe-fall-foliage/" },
@@ -438,7 +428,7 @@ export default function Home() {
           <div className="flex justify-center">
             <Link
               href="/gallery"
-              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[0.95rem] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
+              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
             >
               View More Photos
             </Link>
@@ -449,7 +439,7 @@ export default function Home() {
       <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)] animate-fade-up">
         <div className="lux-container flex flex-col items-center gap-6">
           <div className="flex flex-col items-center gap-3 text-center max-w-3xl">
-            <h2 className="text-3xl font-semibold text-stone-900 md:text-4xl">What Our Guests Say</h2>
+            <h2 className="text-3xl font-normal text-stone-900 md:text-4xl">What Our Guests Say</h2>
             <p className="flex items-center gap-2 text-base font-medium text-stone-700">
               <span className="flex items-center gap-0.5 text-[#8f7845]" aria-hidden="true">
                 {Array.from({ length: 5 }).map((_, i) => (
@@ -469,7 +459,7 @@ export default function Home() {
           <div className="mt-2 flex justify-center">
             <Link
               href="/reviews"
-              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[0.95rem] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
+              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
             >
               Read More Reviews
             </Link>
@@ -486,7 +476,7 @@ export default function Home() {
 
       <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)] animate-fade-up fade-delay-2">
         <div className="lux-container overflow-hidden rounded-3xl border border-white/70 bg-white/90 p-8 text-center shadow-[0_24px_48px_-32px_rgba(58,45,20,0.18)] md:p-12">
-          <h2 className="text-3xl font-semibold text-stone-900 md:text-4xl">
+          <h2 className="text-3xl font-normal text-stone-900 md:text-4xl">
             Reserve Eden for your next gathering.
           </h2>
           <p className="mt-4 text-base text-stone-700">
@@ -495,13 +485,13 @@ export default function Home() {
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[0.95rem] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
+              className="inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
             >
               Reserve Now
             </Link>
             <Link
               href="/gallery"
-              className="inline-flex items-center rounded-full border border-black bg-transparent px-8 py-3.5 text-[0.95rem] font-semibold text-black transition duration-200 hover:bg-black/5 active:scale-[0.98]"
+              className="inline-flex items-center rounded-full border border-black bg-transparent px-8 py-3.5 text-[15px] font-semibold text-black transition duration-200 hover:bg-black/5 active:scale-[0.98]"
             >
               Explore the Estate
             </Link>

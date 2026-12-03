@@ -216,11 +216,11 @@ export default function StoweEstateWeddingGuidePage() {
       <section className="bg-white pb-8 pt-5 md:pb-16 md:pt-12">
         <div className="lux-container">
           <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2rem,6vw,4.75rem)] font-semibold leading-[1.03] tracking-[-0.03em] text-[#1f1b17] md:leading-[0.98]">
+            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
               Planning a Stowe Estate Wedding
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[58ch] text-balance text-[15px] leading-[1.5] text-[#44403c] md:mt-4 md:text-[20px]">
+            <p className="mx-auto mt-3 max-w-[58ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
               Your 2026 guide to private estate weddings in Stowe, Vermont, covering estate buyouts vs. resorts, weekend formats, tented Upper Meadow logistics up to 300 guests, and zero F&amp;B minimums at{" "}
               <Link href="/weddings/" className="font-medium text-[#1f1b17] underline underline-offset-4 hover:text-[#6f5a2e]">
                 Eden: The Lemelson Estate
@@ -231,13 +231,13 @@ export default function StoweEstateWeddingGuidePage() {
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
               <Link
                 href="/contact/"
-                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
+                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
                 Schedule a private tour
               </Link>
               <Link
                 href="/weddings/"
-                className="whitespace-nowrap text-[14px] font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
+                className="whitespace-nowrap text-sm font-medium text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e] md:text-[15px]"
               >
                 Explore Eden Weddings →
               </Link>
@@ -248,10 +248,10 @@ export default function StoweEstateWeddingGuidePage() {
         <div className="lux-container mt-5 md:mt-8">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl md:aspect-auto md:h-[46svh] md:min-h-[300px] md:max-h-[500px] md:rounded-3xl">
             <img
-              src="/images/weddings-tent-banner.jpg"
+              src="/images/weddings-tent-banner.jpg?v=3"
               alt="Illuminated white sailcloth wedding reception tent at twilight on the grounds of Eden: The Lemelson Estate in Stowe, Vermont"
-              width={1376}
-              height={768}
+              width={2048}
+              height={1143}
               fetchPriority="high"
               className="h-full w-full object-cover object-center"
             />
@@ -260,13 +260,13 @@ export default function StoweEstateWeddingGuidePage() {
       </section>
 
       {/* Section 1: 2026 Wedding Package Formats & Capacities */}
-      <section className="bg-[#f8f3ea] py-12 md:py-24">
+      <section className="bg-[#f8f3ea] py-10 md:py-14">
         <div className="lux-container space-y-8 md:space-y-10">
           <RevealBlock className="space-y-3">
-            <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
               2026 Wedding Package Formats &amp; Capacities
             </h2>
-            <p className="max-w-[60ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+            <p className="max-w-[60ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               Eden hosts a limited number of private estate weddings each year across 28 secluded acres. Off-peak spans mid-April to mid-May and mid-October to mid-November.
             </p>
           </RevealBlock>
@@ -300,14 +300,14 @@ export default function StoweEstateWeddingGuidePage() {
       </section>
 
       {/* Section 2: Estate vs Resort Comparison + Planning Pillars */}
-      <section className="bg-white py-12 md:py-24">
+      <section className="bg-white py-10 md:py-14">
         <div className="lux-container space-y-12 md:space-y-16">
           <RevealBlock className="space-y-6">
             <div className="space-y-3">
-              <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+              <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
                 Private Estate Buyout vs. Stowe Resort Venue
               </h2>
-              <p className="max-w-[58ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+              <p className="max-w-[58ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
                 How reserving an exclusive 28-acre Stowe estate compares to booking a traditional slopeside resort ballroom or shared lawn.
               </p>
             </div>
@@ -335,14 +335,14 @@ export default function StoweEstateWeddingGuidePage() {
           </RevealBlock>
 
           <RevealBlock delayMs={40} className="space-y-6">
-            <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
               Key Logistics for a Stowe Estate Wedding
             </h2>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {planningPillars.map((pillar) => (
                 <div key={pillar.title} className="rounded-2xl bg-[#f8f3ea] p-5 sm:p-6">
-                  <h3 className="text-[16px] font-semibold text-[#1f1b17] sm:text-lg">{pillar.title}</h3>
-                  <p className="mt-2 text-[14.5px] leading-[1.6] text-[#44403c] sm:text-[15.5px]">
+                  <h3 className="text-lg font-medium text-[#1f1b17] md:text-xl">{pillar.title}</h3>
+                  <p className="mt-2 text-sm leading-[1.6] text-[#44403c] sm:text-base">
                     {pillar.detail}
                   </p>
                 </div>
@@ -353,7 +353,7 @@ export default function StoweEstateWeddingGuidePage() {
           <RevealBlock delayMs={50} className="rounded-2xl bg-[#f8f3ea] p-6 sm:p-8">
             <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
               <div className="space-y-2.5 lg:col-span-5">
-                <h2 className="text-2xl font-semibold leading-[1.15] text-[#1f1b17]">
+                <h2 className="text-3xl md:text-4xl font-normal leading-[1.15] text-[#1f1b17]">
                   Stowe Wedding Weekend Proximity
                 </h2>
                 <p className="text-[15px] leading-[1.6] text-[#44403c]">
@@ -362,7 +362,7 @@ export default function StoweEstateWeddingGuidePage() {
                 <div className="pt-1">
                   <Link
                     href="/stays/"
-                    className="text-[14.5px] font-semibold text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e]"
+                    className="text-sm font-semibold text-[#1f1b17] underline underline-offset-4 transition hover:text-[#6f5a2e]"
                   >
                     See the 3-level residence &amp; 8 bedrooms →
                   </Link>
@@ -401,10 +401,10 @@ export default function StoweEstateWeddingGuidePage() {
         </div>
 
         <RevealBlock className="flex flex-col items-start justify-center gap-6 bg-[#161412] px-6 py-12 text-[#f8f3ea] sm:px-10 md:px-12 lg:py-20 lg:pl-16 lg:pr-[max(4rem,calc((100vw-72rem)/2+2.5rem))] xl:pl-20">
-          <h2 className="text-3xl font-semibold leading-[1.1] text-white sm:text-4xl">
+          <h2 className="text-3xl font-normal leading-[1.1] text-white md:text-4xl">
             Request the 2026 Wedding Brochure
           </h2>
-          <p className="max-w-[44ch] text-[16px] leading-[1.6] text-[#e8dac0] md:text-[17px]">
+          <p className="max-w-[44ch] text-[15px] leading-[1.6] text-[#e8dac0] md:text-base">
             Receive 2026 package details, three-level floor plans, and outdoor tent layout maps, or schedule a private tour of Eden in Stowe.
           </p>
           <div className="flex flex-wrap items-center gap-5 pt-1">

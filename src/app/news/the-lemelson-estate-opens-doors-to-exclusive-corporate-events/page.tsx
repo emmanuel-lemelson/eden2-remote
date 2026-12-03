@@ -107,7 +107,7 @@ export default function CorporateEventsArticle() {
         </div>
 
         <header className="mb-12 md:mx-12 lg:mx-20 text-left">
-          <h1 className="text-[2.1rem] font-semibold leading-tight text-stone-900 text-balance sm:text-4xl md:text-5xl">
+          <h1 className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.1] tracking-[-0.015em] text-[#1f1b17] text-balance">
             The Lemelson Estate Opens Doors to Exclusive Corporate Events
           </h1>
           <time
@@ -239,7 +239,7 @@ export default function CorporateEventsArticle() {
           <div className="grid gap-12 md:grid-cols-2">
             {/* Media & Booking Inquiries */}
             <div>
-              <h2 className="text-lg font-semibold text-stone-900 mb-4">
+              <h2 className="text-lg font-normal text-stone-900 mb-4">
                 Media &amp; booking inquiries
               </h2>
               <div className="space-y-2 text-stone-700">
@@ -260,7 +260,7 @@ export default function CorporateEventsArticle() {
 
             {/* About Eden: The Lemelson Estate */}
             <div>
-              <h2 className="text-lg font-semibold text-stone-900 mb-4">
+              <h2 className="text-lg font-normal text-stone-900 mb-4">
                 About Eden: The Lemelson Estate
               </h2>
               <p className="text-stone-700 leading-relaxed">

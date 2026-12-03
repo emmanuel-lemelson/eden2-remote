@@ -64,8 +64,8 @@ const weekendChapters = [
     verb: "Event Coordination",
     caption:
       "Month-of event management and day-of coordination—guiding planning, contract clarity, logistics, setup, and cleanup.",
-    photo: "/images/wedding-john-a.jpg",
-    alt: "Bride, groom, and wedding party walking across the grounds at Eden: The Lemelson Estate",
+    photo: "/images/wedding-event-coordination.jpg",
+    alt: "Bride and groom walking hand-in-hand beside the reflective pond with Eden: The Lemelson Estate and autumn foliage behind them",
     isStaticImage: true,
     imageClassName: "object-center",
   },
@@ -195,21 +195,21 @@ export default function WeddingsPage() {
       <section className="bg-white pb-8 pt-5 md:pb-16 md:pt-12">
         <div className="lux-container">
           <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2rem,6.5vw,5.25rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-[#1f1b17] md:leading-[0.96]">
+            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
               Weddings at Eden
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-[15px] leading-[1.5] text-[#44403c] md:mt-4 md:text-[20px]">
+            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
               New England&apos;s most prestigious private estate in Stowe, Vermont.
             </p>
-            <p className="mx-auto mt-2.5 text-[13px] font-medium tracking-[0.04em] text-[#6f5a2e] md:text-[14px]">
+            <p className="mx-auto mt-2.5 text-sm font-medium tracking-[0.04em] text-[#6f5a2e] md:text-sm">
               28 Acres · Sleeps 20 · Tented Receptions up to 300
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
               <Link
                 href="/contact/"
-                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
+                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
                 Inquire for dates
               </Link>
@@ -232,10 +232,10 @@ export default function WeddingsPage() {
       </section>
 
       {/* 2. Spaces Across the Estate: 4-tile bento showcase */}
-      <section className="bg-[#f8f3ea] py-12 md:py-28">
+      <section className="bg-[#f8f3ea] py-10 md:py-16">
         <div className="lux-container space-y-7 md:space-y-12">
           <RevealBlock className="space-y-3">
-            <h2 className="text-2xl font-semibold leading-[1.1] text-[#1f1b17] lining-nums md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.1] text-[#1f1b17] lining-nums md:text-4xl">
               A Vermont wedding venue unmatched
             </h2>
           </RevealBlock>
@@ -247,18 +247,18 @@ export default function WeddingsPage() {
       </section>
 
       {/* 3. Couples' Stories: All three wedding reviews in one row */}
-      <section className="bg-white py-12 md:py-28">
+      <section className="bg-white py-10 md:py-16">
         <div className="lux-container space-y-7 md:space-y-12">
           <RevealBlock className="space-y-3">
-            <h2 className="text-2xl font-semibold leading-[1.1] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.1] text-[#1f1b17] md:text-4xl">
               Celebrations at Eden
             </h2>
-            <p className="text-[16px] leading-[1.6] text-[#44403c] md:text-[17px]">
+            <p className="text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               5.0-star rating across 62 verified reviews on Airbnb, Vrbo, The Knot, and Zola.
             </p>
           </RevealBlock>
 
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid items-start gap-8 md:grid-cols-3">
             {coupleStories.map((story, idx) => (
               <RevealBlock
                 key={story.credit}
@@ -282,16 +282,16 @@ export default function WeddingsPage() {
                         sizes="(min-width: 768px) 32vw, 100vw"
                         width={800}
                         height={1000}
-                        maxWidth={800}
+                        maxWidth={story.photo.endsWith("/82") ? 800 : 1200}
                         className="block h-full w-full object-cover object-[50%_18%]"
                       />
                     )}
                   </div>
                 </div>
-                <blockquote className="text-[16px] leading-[1.6] text-[#1f1b17] text-pretty">
+                <blockquote className="text-base leading-[1.6] text-[#1f1b17] text-pretty">
                   &ldquo;{story.quote}&rdquo;
                 </blockquote>
-                <p className="text-[14px] font-medium text-[#6f5a2e]">
+                <p className="text-sm font-medium text-[#6f5a2e]">
                   {story.credit}
                 </p>
               </RevealBlock>
@@ -301,15 +301,15 @@ export default function WeddingsPage() {
       </section>
 
       {/* 4. The Wedding Weekend: Obsidian chapter */}
-      <section className="bg-[#161412] py-12 text-[#f8f3ea] md:py-28">
+      <section className="bg-[#161412] py-10 text-[#f8f3ea] md:py-16">
         <div className="lux-container space-y-7 md:space-y-12">
           <RevealBlock className="space-y-3">
-            <h2 className="text-2xl font-semibold leading-[1.1] text-white md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.1] text-white md:text-4xl">
               Exclusive Amenities and Services
             </h2>
           </RevealBlock>
 
-          <div className="grid gap-8 md:grid-cols-3">
+          <div className="grid items-start gap-8 md:grid-cols-3">
             {weekendChapters.map((chapter, idx) => (
               <RevealBlock key={chapter.verb} delayMs={idx * 45} className="space-y-4">
                 <div className="overflow-hidden rounded-2xl">
@@ -334,10 +334,10 @@ export default function WeddingsPage() {
                     )}
                   </div>
                 </div>
-                <h3 className="text-2xl font-semibold text-white">
+                <h3 className="text-2xl font-medium text-white">
                   {chapter.verb}
                 </h3>
-                <p className="text-[16px] leading-[1.6] text-[#e8dac0]">
+                <p className="text-base leading-[1.6] text-[#e8dac0]">
                   {chapter.caption}
                 </p>
               </RevealBlock>
@@ -347,13 +347,13 @@ export default function WeddingsPage() {
       </section>
 
       {/* 4.5. Verified Wedding Venue Facts & Buyout Formats */}
-      <section className="bg-white py-12 md:py-24">
+      <section className="bg-white py-10 md:py-16">
         <div className="lux-container space-y-6">
           <RevealBlock className="space-y-2.5">
-            <h2 className="text-2xl font-semibold leading-[1.1] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.1] text-[#1f1b17] md:text-4xl">
               Wedding venue facts &amp; buyout formats
             </h2>
-            <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+            <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               Key capacities, on-site lodging specs, and 2026 booking options for private estate weddings in Stowe, Vermont.{" "}
               <Link
                 href="/guides/stowe-estate-wedding-guide/"
@@ -408,10 +408,10 @@ export default function WeddingsPage() {
         </div>
 
         <RevealBlock className="flex flex-col items-start justify-center gap-6 bg-[#161412] px-6 py-12 text-[#f8f3ea] sm:px-10 md:px-12 lg:py-20 lg:pl-16 lg:pr-[max(4rem,calc((100vw-72rem)/2+2.5rem))] xl:pl-20">
-          <h2 className="text-3xl font-semibold leading-[1.1] text-white sm:text-4xl">
+          <h2 className="text-3xl font-normal leading-[1.1] text-white md:text-4xl">
             Request the private brochure
           </h2>
-          <p className="max-w-[44ch] text-[16px] leading-[1.6] text-[#e8dac0] md:text-[17px]">
+          <p className="max-w-[44ch] text-[15px] leading-[1.6] text-[#e8dac0] md:text-base">
             Get our 2026 brochure (packages, three-level floor plans, and tent layouts), and schedule a private tour of the grounds and select interior areas.
           </p>
           <div className="flex flex-wrap items-center gap-5 pt-1">

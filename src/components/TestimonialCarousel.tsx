@@ -178,7 +178,7 @@ export function PerfectReviewsBadge({
     <div className="flex items-center gap-4 rounded-xl border border-stone-200 bg-white/90 px-5 py-3 text-stone-950 shadow-[0_12px_32px_-12px_rgba(58,45,20,0.12)] backdrop-blur-sm">
       <div className="flex flex-col items-center leading-none">
         <span className="text-2xl font-semibold tracking-tight text-stone-900">{reviewCount}</span>
-        <span className="mt-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-stone-700">
+        <span className="mt-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-stone-700">
           {countLabel}
         </span>
       </div>
@@ -265,15 +265,15 @@ export function TestimonialCarousel({
               </div>
 
               {item.title ? (
-                <h3 className="mt-2.5 ![font-family:var(--font-body)] text-[0.95rem] font-semibold leading-snug tracking-normal text-stone-900 text-balance">
+                <h3 className="mt-2.5 ![font-family:var(--font-body)] text-base font-semibold leading-snug tracking-normal text-stone-900 text-balance">
                   {item.title}
                 </h3>
               ) : null}
 
-              <blockquote className="mt-2 leading-6 text-[0.925rem] text-stone-700 text-pretty">
-                <span className="text-[1.02rem] font-medium text-stone-600">“</span>
+              <blockquote className="mt-2 leading-6 text-[15px] text-stone-700 text-pretty">
+                <span className="text-base font-medium text-stone-600">“</span>
                 {item.quote}
-                <span className="text-[1.02rem] font-medium text-stone-600">”</span>
+                <span className="text-base font-medium text-stone-600">”</span>
               </blockquote>
 
               <footer className="mt-auto border-t border-stone-200/70 pt-3.5">

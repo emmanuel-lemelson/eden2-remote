@@ -64,7 +64,7 @@ export default function NewsPage() {
         />
         <div className="mb-8">
           <div>
-            <h1 className="text-4xl font-semibold text-stone-900 md:text-5xl">News</h1>
+            <h1 className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">News</h1>
           </div>
         </div>
 
@@ -92,10 +92,10 @@ export default function NewsPage() {
                   />
                 </div>
                 <div className={`p-5 sm:p-6 ${featured ? "md:flex md:flex-col md:justify-center md:p-10 lg:p-12" : ""}`}>
-                  <time dateTime={a.date} className="text-[0.65rem] uppercase tracking-[0.3em] text-stone-500">
+                  <time dateTime={a.date} className="text-xs uppercase tracking-[0.3em] text-stone-500">
                     {new Date(a.date).toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
                   </time>
-                  <h2 className={`mt-2 font-semibold text-stone-900 text-balance ${featured ? "text-2xl lg:text-3xl" : "text-xl sm:text-2xl"}`}>
+                  <h2 className={`mt-2 font-normal text-stone-900 text-balance ${featured ? "text-2xl lg:text-3xl" : "text-xl sm:text-2xl"}`}>
                     {a.title}
                   </h2>
                   <p className="mt-2 line-clamp-3 text-sm text-stone-700">{a.dek}</p>

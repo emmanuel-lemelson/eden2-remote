@@ -69,15 +69,15 @@ function ReviewCard({ r, className = "" }: { r: NormalizedReview; className?: st
       </div>
 
       {r.title ? (
-        <h3 className="mt-2.5 ![font-family:var(--font-body)] text-[0.95rem] font-semibold leading-snug tracking-normal text-stone-900 text-balance">
+        <h3 className="mt-2.5 ![font-family:var(--font-body)] text-base font-semibold leading-snug tracking-normal text-stone-900 text-balance">
           {r.title}
         </h3>
       ) : null}
 
-      <p className="mt-2 whitespace-pre-line leading-6 text-[0.925rem] text-stone-700 text-pretty">
-        <span className="text-[1.02rem] font-medium text-stone-600">“</span>
+      <p className="mt-2 whitespace-pre-line leading-6 text-[15px] text-stone-700 text-pretty">
+        <span className="text-base font-medium text-stone-600">“</span>
         {displayText}
-        <span className="text-[1.02rem] font-medium text-stone-600">”</span>
+        <span className="text-base font-medium text-stone-600">”</span>
       </p>
       {long && (
         <button

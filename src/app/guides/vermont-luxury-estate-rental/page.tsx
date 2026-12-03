@@ -179,18 +179,18 @@ export default function VermontLuxuryEstateRentalPage() {
       <section className="bg-white pb-8 pt-4 md:pb-14 md:pt-8">
         <div className="lux-container">
           <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2rem,6.5vw,5.25rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-[#1f1b17] md:leading-[0.96]">
+            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
               A Private Vermont Estate
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[56ch] text-balance text-[15px] leading-[1.5] text-[#44403c] md:mt-4 md:text-[20px]">
+            <p className="mx-auto mt-3 max-w-[56ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
               An 11,400 sq ft private mansion on 28 secluded acres in Stowe, Vermont—built for groups up to 20 guests across 8 bedrooms, just five minutes from Stowe Mountain Resort with direct booking and zero third-party fees.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
               <Link
                 href="/contact/"
-                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-[14px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
+                className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
                 Inquire for dates
               </Link>
@@ -214,13 +214,13 @@ export default function VermontLuxuryEstateRentalPage() {
       </section>
 
       {/* Estate Highlights Grid + Photo Spread */}
-      <section className="bg-[#f8f3ea] py-12 md:py-24 lg:py-28">
+      <section className="bg-[#f8f3ea] py-10 md:py-14">
         <div className="lux-container space-y-8 md:space-y-12">
           <RevealBlock className="space-y-4">
-            <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+            <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
               Built for groups up to 20 guests
             </h2>
-            <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+            <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               Whether you are hosting an intimate family escape or filling all 8 bedrooms, Eden gives everyone room to gather together and retreat in complete privacy across Vermont&apos;s Green Mountains.
             </p>
           </RevealBlock>
@@ -229,8 +229,8 @@ export default function VermontLuxuryEstateRentalPage() {
             <div className="grid gap-3.5 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
               {estateHighlights.map((item) => (
                 <div key={item.title} className="rounded-2xl bg-white p-4 sm:p-6">
-                  <h3 className="text-[16px] font-semibold text-[#1f1b17] sm:text-lg">{item.title}</h3>
-                  <p className="mt-1.5 text-[14.5px] leading-[1.6] text-[#44403c] sm:mt-2.5 sm:text-[16px]">
+                  <h3 className="text-lg font-medium text-[#1f1b17] md:text-xl">{item.title}</h3>
+                  <p className="mt-1.5 text-[15px] leading-[1.6] text-[#44403c] sm:mt-2.5 md:text-base">
                     {item.detail}
                   </p>
                 </div>
@@ -283,14 +283,14 @@ export default function VermontLuxuryEstateRentalPage() {
       </section>
 
       {/* Comparison Table & Travel Logistics */}
-      <section className="bg-white py-12 md:py-24">
+      <section className="bg-white py-10 md:py-14">
         <div className="lux-container space-y-12 md:space-y-16">
           <RevealBlock className="space-y-6">
             <div className="space-y-3">
-              <h2 className="text-2xl font-semibold leading-[1.12] text-[#1f1b17] md:text-4xl">
+              <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
                 Private Estate (Direct) vs. Resort &amp; Platforms
               </h2>
-              <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-[17px]">
+              <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
                 Compare booking Eden directly against splitting your group across resort rooms or paying third-party service fees on Airbnb and Vrbo.
               </p>
             </div>
@@ -357,7 +357,7 @@ export default function VermontLuxuryEstateRentalPage() {
           <RevealBlock delayMs={40} className="rounded-2xl bg-[#f8f3ea] p-6 sm:p-8">
             <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
               <div className="space-y-2 lg:col-span-5">
-                <h2 className="text-2xl font-semibold leading-[1.15] text-[#1f1b17]">
+                <h2 className="text-3xl md:text-4xl font-normal leading-[1.15] text-[#1f1b17]">
                   Getting to Stowe, Vermont
                 </h2>
                 <p className="text-[15px] leading-[1.6] text-[#44403c]">
@@ -387,8 +387,8 @@ export default function VermontLuxuryEstateRentalPage() {
       <section className="grid bg-[#1f1b17] md:grid-cols-2">
         <div className="relative aspect-[16/10] w-full overflow-hidden md:aspect-auto md:min-h-[360px] lg:min-h-[460px]">
           <ResponsivePhoto
-            basePath="/gallery/Eden-Site%20Photos/100"
-            alt="Great Room stone fireplace and timber beams at Eden: The Lemelson Estate"
+            basePath="/gallery/enhanced/4"
+            alt="High-angle view from the loft balcony overlooking the Great Room's leather Chesterfield sofas, grand piano, and lit stone fireplace at Eden: The Lemelson Estate"
             sizes="(min-width: 768px) 50vw, 100vw"
             width={2560}
             height={1704}
@@ -397,10 +397,10 @@ export default function VermontLuxuryEstateRentalPage() {
         </div>
 
         <RevealBlock className="flex flex-col items-start justify-center gap-6 bg-[#1f1b17] px-6 py-12 text-[#f8f3ea] sm:px-10 md:px-10 md:py-12 lg:py-20 lg:pl-16 lg:pr-[max(4rem,calc((100vw-72rem)/2+2.5rem))] xl:pl-20">
-          <h2 className="text-3xl font-semibold leading-[1.1] text-white sm:text-4xl">
+          <h2 className="text-3xl font-normal leading-[1.1] text-white md:text-4xl">
             Reserve Vermont&apos;s private mountain estate
           </h2>
-          <p className="max-w-[42ch] text-[16px] leading-[1.6] text-[#e8dac0] md:text-[17px]">
+          <p className="max-w-[42ch] text-[15px] leading-[1.6] text-[#e8dac0] md:text-base">
             Check seasonal availability and book directly with our Stowe estate team—no Airbnb or Vrbo guest fees.
           </p>
           <div className="flex flex-wrap items-center gap-5 pt-1">

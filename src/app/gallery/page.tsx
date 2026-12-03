@@ -62,7 +62,7 @@ export default function GalleryPage() {
       <section className="lux-section !pt-4 md:!pt-8">
         <div className="lux-container">
           <div className="overflow-hidden rounded-3xl border border-stone-200/70 bg-white/80 px-6 py-10 text-center md:px-12 md:py-14">
-          <h2 className="text-3xl font-semibold text-stone-900 text-balance md:text-4xl">
+          <h2 className="text-3xl font-normal text-stone-900 text-balance md:text-4xl">
             Tailored for Every Guest
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-base text-stone-700 text-pretty">
@@ -71,7 +71,7 @@ export default function GalleryPage() {
           <Link
             href="/contact"
             prefetch={true}
-            className="mt-8 inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[0.95rem] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
+            className="mt-8 inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
           >
             Connect with the Team
           </Link>
