@@ -9,10 +9,26 @@
   Cross-Origin-Resource-Policy: same-origin
   Cross-Origin-Embedder-Policy: unsafe-none
 
-# Long-lived caching for gallery imagery and responsive variants.
+# Ensure the /gallery/ HTML page and Next.js RSC payload are always revalidated
+/gallery
+  Cache-Control: public, max-age=0, must-revalidate
+
+/gallery/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/gallery/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/gallery/index.txt
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Long-lived caching for gallery imagery and responsive variants only.
 # Files are content-stable; re-enhancing a photo while reusing its filename
 # requires a Cloudflare cache purge (or a filename change) to be picked up.
-/gallery/*
+/gallery/enhanced/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/gallery/Eden-Site%20Photos/*
   Cache-Control: public, max-age=31536000, immutable
 
 # Next.js content-hashed static bundles, fonts, and styles

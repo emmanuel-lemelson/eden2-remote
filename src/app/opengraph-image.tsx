@@ -1,3 +1,5 @@
+import { readFileSync } from "fs";
+import path from "path";
 import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
@@ -10,6 +12,11 @@ export const size = {
 export const contentType = "image/png";
 
 export default async function Image() {
+  const imageBuffer = readFileSync(
+    path.join(process.cwd(), "public", "opengraph-image.png"),
+  );
+  const dataUri = `data:image/png;base64,${imageBuffer.toString("base64")}`;
+
   return new ImageResponse(
     (
       <div
@@ -20,10 +27,8 @@ export default async function Image() {
         }}
       >
         <img
-          // Use a JPEG asset for maximum compatibility with the OG renderer
-          src="https://lemelsonestate.com/newsletter%201/DJI_0005.jpg"
-          alt="Eden Estate exterior view"
-          // Explicit dimensions are required by the OG renderer
+          src={dataUri}
+          alt="Eden: The Lemelson Estate aerial sunset view in Stowe, Vermont"
           width={size.width}
           height={size.height}
           style={{

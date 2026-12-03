@@ -83,20 +83,24 @@ export default function ChapelPage() {
         <div className="lux-container space-y-8 md:space-y-12">
           <RevealBlock>
             <div className="grid gap-4 md:grid-cols-2 md:gap-5">
-              <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-white">
+              <div className="aspect-[580/637] overflow-hidden rounded-2xl bg-white">
                 <img
                   src="/images/st-katherine-chapel-iconostasis.jpg"
                   alt="Interior of St. Katherine Orthodox Chapel"
+                  width={580}
+                  height={637}
                   loading="lazy"
-                  className="h-full w-full object-cover object-[50%_34%] md:object-[50%_32%]"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
-              <div className="aspect-[4/3] overflow-hidden rounded-2xl bg-white">
+              <div className="aspect-[580/637] overflow-hidden rounded-2xl bg-white">
                 <img
                   src="/images/st-katherine-chapel-nave.jpg"
                   alt="Interior nave of St. Katherine Orthodox Chapel"
+                  width={580}
+                  height={637}
                   loading="lazy"
-                  className="h-full w-full object-cover object-[50%_58%] md:object-[50%_56%]"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
             </div>
