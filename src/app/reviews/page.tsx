@@ -211,26 +211,8 @@ function normalizeData(data: ReviewsFile) {
 
 export default async function ReviewsPage() {
   const normalized = normalizeData(reviewsData as ReviewsFile);
-  const aggregateSchema = {
-    "@context": "https://schema.org",
-    "@type": "VacationRental",
-    "@id": "https://lemelsonestate.com/#vacation-rental",
-    name: "Eden: The Lemelson Estate",
-    url: "https://lemelsonestate.com/",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "5.0",
-      bestRating: "5",
-      worstRating: "1",
-      reviewCount: normalized.summary.total,
-    },
-  };
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aggregateSchema) }}
-      />
       <section className="pt-8 pb-6">
         <div className="lux-container space-y-4">
           <Breadcrumbs

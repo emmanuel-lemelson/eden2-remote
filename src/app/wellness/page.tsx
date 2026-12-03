@@ -9,14 +9,14 @@ import { PRODUCTION_URL } from "@/lib/seo-schema";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden: The Lemelson Estate",
+  title: "Private Spa, Sauna & Wellness in Stowe | Eden",
   description:
-    "Unwind in Eden's private indoor travertine whirlpool, Finnish dry cedar sauna, mosaic steam shower, year-round 102°F Garden Spa, heated summer pool, and sunlit fitness studio in Stowe, Vermont.",
+    "Indoor travertine whirlpool, Finnish cedar sauna, mosaic steam shower, 102°F Garden Spa, heated pool and fitness studio.",
   alternates: {
     canonical: `${PRODUCTION_URL}/wellness/`,
   },
   openGraph: {
-    title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden: The Lemelson Estate",
+    title: "Private Spa, Sauna & Wellness in Stowe | Eden",
     description:
       "Three spas, dry cedar sauna, mosaic steam shower, heated pool, sunlit fitness studio, and in-residence massage & yoga—reserved solely for your group in Stowe, Vermont.",
     url: `${PRODUCTION_URL}/wellness/`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden: The Lemelson Estate",
+    title: "Private Spa, Sauna & Wellness in Stowe | Eden",
     description:
       "Private indoor thermal wing, year-round 102°F pondside Garden Spa, heated summer pool, and sunlit fitness studio in Stowe, Vermont.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

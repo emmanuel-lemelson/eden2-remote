@@ -11,14 +11,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 const PAGE_URL = `${PRODUCTION_URL}/guides/vermont-luxury-estate-rental/`;
 
 export const metadata: Metadata = {
-  title: "Luxury Mansion & Private Estate Rental in Vermont (Sleeps Up to 20) — Eden",
+  title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
   description:
-    "Rent an 11,400 sq ft, 8-bedroom luxury private estate in Vermont on 28 secluded acres in Stowe. Ideal for groups up to 20 guests (with no minimum guest count), featuring a heated pool, 3 hot tubs, sauna, clay tennis court, pets welcome & zero platform fees.",
+    "11,400 sq ft, 8-bedroom private estate on 28 acres in Stowe for groups up to 20: heated pool, sauna, clay tennis, pets welcome.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Luxury Mansion & Private Estate Rental in Vermont (Sleeps Up to 20) — Eden",
+    title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
     description:
       "Rent an 11,400 sq ft, 8-bedroom luxury private estate in Vermont on 28 secluded acres in Stowe. Ideal for groups up to 20 guests, with heated pool, 3 hot tubs, sauna, clay tennis court, pets welcome & zero platform fees.",
     url: PAGE_URL,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Luxury Mansion & Private Estate Rental in Vermont (Sleeps Up to 20) — Eden",
+    title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
     description:
       "11,400 sq ft private Vermont mansion on 28 acres in Stowe. Sleeps up to 20 guests across 8 bedrooms with heated pool, 3 hot tubs, cedar sauna, clay tennis court & zero platform fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

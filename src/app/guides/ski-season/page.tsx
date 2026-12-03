@@ -10,14 +10,14 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Luxury Stowe Ski House Rental Near Mount Mansfield (8BR) | Eden: The Lemelson Estate",
+  title: "Stowe Ski House Rental, 8BR Sleeps 20 | Eden",
   description:
-    "Stay 5 minutes from Stowe Mountain Resort at Eden: an 11,400 sq ft, 8-bedroom luxury Stowe ski house sleeping 20 with heated radiant floors, 3 hot tubs, cedar sauna, steam shower & Wiessner Woods trails.",
+    "11,400 sq ft, 8-bedroom ski house 5 minutes from Stowe Mountain Resort: radiant floors, hot tubs, cedar sauna, steam shower.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/ski-season/`,
   },
   openGraph: {
-    title: "Luxury Stowe Ski House Rental Near Mount Mansfield (8BR) | Eden: The Lemelson Estate",
+    title: "Stowe Ski House Rental, 8BR Sleeps 20 | Eden",
     description:
       "8-bedroom, 11,400 sq ft luxury Stowe ski house 5 minutes from Stowe Mountain Resort. Sleeps 20, heated radiant floors, 3 hot tubs, sauna, steam shower & pet-friendly.",
     url: `${PRODUCTION_URL}/guides/ski-season/`,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Luxury Stowe Ski House Rental Near Mount Mansfield (8BR) | Eden: The Lemelson Estate",
+    title: "Stowe Ski House Rental, 8BR Sleeps 20 | Eden",
     description:
       "8-bedroom luxury Stowe ski house 5 min from Mount Mansfield lifts. Sleeps 20, heated radiant floors, 3 hot tubs, cedar sauna & zero third-party fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],

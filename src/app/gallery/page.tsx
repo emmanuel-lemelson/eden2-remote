@@ -9,14 +9,14 @@ import galleryData from "@/data/gallery.json";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Photo Gallery | Eden Luxury 8-Bedroom Estate in Stowe, VT",
+  title: "Photo Gallery | Eden 8-Bedroom Estate, Stowe VT",
   description:
-    "Explore photos of Eden, a luxury 8-bedroom estate in Stowe, Vermont featuring spa amenities, heated pool, cedar sauna, clay tennis court, and Worcester Mountain views.",
+    "Photos of Eden, an 8-bedroom Stowe, Vermont estate: heated pool, cedar sauna, clay tennis court and Worcester Mountain views.",
   alternates: {
     canonical: "https://lemelsonestate.com/gallery/",
   },
   openGraph: {
-    title: "Photo Gallery | Eden Luxury 8-Bedroom Estate in Stowe, VT",
+    title: "Photo Gallery | Eden 8-Bedroom Estate, Stowe VT",
     description:
       "Curated images of Eden’s grounds, interiors, bedrooms, and spa amenities across all seasons in Stowe, Vermont.",
     url: "https://lemelsonestate.com/gallery/",

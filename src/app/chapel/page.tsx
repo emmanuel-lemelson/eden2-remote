@@ -8,16 +8,16 @@ import { PRODUCTION_URL } from "@/lib/seo-schema";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "St. Katherine Orthodox Chapel in Stowe, VT | Eden: The Lemelson Estate",
+  title: "St. Katherine Orthodox Chapel | Eden, Stowe VT",
   description:
-    "St. Katherine Orthodox Chapel is a consecrated Greek Orthodox Chapel adjacent to Eden: The Lemelson Estate in Stowe, Vermont, dedicated to St. Katherine of Alexandria, the patron saint of The Lemelson Estate.",
+    "Consecrated Greek Orthodox chapel dedicated to St. Katherine of Alexandria, adjacent to the Eden estate in Stowe, Vermont.",
   alternates: {
     canonical: `${PRODUCTION_URL}/chapel/`,
   },
   openGraph: {
-    title: "St. Katherine Orthodox Chapel in Stowe, VT | Eden: The Lemelson Estate",
+    title: "St. Katherine Orthodox Chapel | Eden, Stowe VT",
     description:
-      "St. Katherine Orthodox Chapel is a consecrated Greek Orthodox Chapel adjacent to Eden: The Lemelson Estate in Stowe, Vermont, dedicated to St. Katherine of Alexandria, the patron saint of The Lemelson Estate.",
+      "Consecrated Greek Orthodox chapel dedicated to St. Katherine of Alexandria, adjacent to the Eden estate in Stowe, Vermont.",
     url: `${PRODUCTION_URL}/chapel/`,
     type: "website",
     images: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "St. Katherine Orthodox Chapel in Stowe, VT | Eden: The Lemelson Estate",
+    title: "St. Katherine Orthodox Chapel | Eden, Stowe VT",
     description:
       "St. Katherine Orthodox Chapel is a consecrated Greek Orthodox Chapel adjacent to Eden in Stowe, Vermont, dedicated to St. Katherine of Alexandria, the patron saint of The Lemelson Estate.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
