@@ -86,39 +86,6 @@ export default function RootLayout({
           </main>
           <Footer />
         </div>
-        {/* JSON-LD structured data */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              '@context': 'https://schema.org',
-              '@type': 'Organization',
-              '@id': `${PRODUCTION_URL}/#organization`,
-              name: 'Eden: The Lemelson Estate',
-              url: CANONICAL_HOME,
-              logo: `${PRODUCTION_URL}/The%20Lemelson%20Estate%20(1).png`,
-              sameAs: [
-                'https://www.airbnb.com/rooms/42793723',
-                'https://www.vrbo.com/1958794',
-                'https://www.expedia.com/Stowe-Hotels-Private-Luxury-Estate.h51018966.Hotel-Information',
-                'https://www.theknot.com/marketplace/edenthe-lemelson-estate-stowe-vt-2087322',
-                'https://www.zola.com/wedding-vendors/wedding-venues/eden-the-lemelson-estate',
-                'https://www.weddingwire.com/biz/eden-the-lemelson-estate/393d590ddd940149.html',
-                'https://www.instagram.com/the_lemelson_estate',
-                'https://x.com/LemelsonEstate',
-                'https://www.linkedin.com/company/eden-the-lemelson-estate/',
-                'https://www.facebook.com/p/Eden-The-Lemelson-Estate-100087154695200/',
-              ],
-              contactPoint: [{
-                '@type': 'ContactPoint',
-                email: 'admin@lemelsoncapital.com',
-                contactType: 'customer service',
-                areaServed: 'US',
-                availableLanguage: ['English'],
-              }],
-            }),
-          }}
-        />
       </body>
     </html>
   );

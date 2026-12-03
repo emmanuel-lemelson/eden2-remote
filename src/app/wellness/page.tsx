@@ -4,19 +4,19 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
 import { ResponsivePhoto } from "@/components/ResponsivePhoto";
 import { RevealBlock, ScalingHeroTitle } from "@/components/WeddingMotion";
-import { PRODUCTION_URL, getVacationRentalSchema } from "@/lib/seo-schema";
+import { PRODUCTION_URL } from "@/lib/seo-schema";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden Estate",
+  title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden: The Lemelson Estate",
   description:
     "Unwind in Eden's private indoor travertine whirlpool, Finnish dry cedar sauna, mosaic steam shower, year-round 102°F Garden Spa, heated summer pool, and sunlit fitness studio in Stowe, Vermont.",
   alternates: {
     canonical: `${PRODUCTION_URL}/wellness/`,
   },
   openGraph: {
-    title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden Estate",
+    title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden: The Lemelson Estate",
     description:
       "Three spas, dry cedar sauna, mosaic steam shower, heated pool, sunlit fitness studio, and in-residence massage & yoga—reserved solely for your group in Stowe, Vermont.",
     url: `${PRODUCTION_URL}/wellness/`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden Estate",
+    title: "Private Spa, Sauna & Wellness Sanctuary in Stowe, VT | Eden: The Lemelson Estate",
     description:
       "Private indoor thermal wing, year-round 102°F pondside Garden Spa, heated summer pool, and sunlit fitness studio in Stowe, Vermont.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
@@ -101,10 +101,6 @@ const wellnessFaqs: FaqItem[] = [
 export default function WellnessPage() {
   return (
     <div className="bg-white text-[#1f1b17]">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getVacationRentalSchema()) }}
-      />
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },

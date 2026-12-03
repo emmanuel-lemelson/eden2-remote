@@ -4,19 +4,19 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
 import { ResponsivePhoto } from "@/components/ResponsivePhoto";
 import { RevealBlock, ScalingHeroTitle } from "@/components/WeddingMotion";
-import { PRODUCTION_URL, getVacationRentalSchema } from "@/lib/seo-schema";
+import { PRODUCTION_URL } from "@/lib/seo-schema";
 
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden Estate",
+  title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden: The Lemelson Estate",
   description:
     "Explore 28 private acres at Eden: The Lemelson Estate in Stowe, VT—perennial gardens, chemical-free twin spring-fed trout ponds, championship clay tennis, billiards, 86-inch cinema, and Wiessner Woods trails.",
   alternates: {
     canonical: `${PRODUCTION_URL}/grounds/`,
   },
   openGraph: {
-    title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden Estate",
+    title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden: The Lemelson Estate",
     description:
       "28 private acres in Stowe with perennial gardens, twin spring-fed trout ponds, private clay tennis court, billiards hall, cinema lounge, and 5-minute walks to Wiessner Woods.",
     url: `${PRODUCTION_URL}/grounds/`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden Estate",
+    title: "Gardens, Trout Ponds, Clay Tennis & Grounds in Stowe | Eden: The Lemelson Estate",
     description:
       "28 secluded acres in Stowe, VT: perennial gardens, twin spring-fed trout ponds, clay tennis court, billiards, cinema & Wiessner Woods.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
@@ -89,10 +89,6 @@ const groundsFaqs: FaqItem[] = [
 export default function GroundsPage() {
   return (
     <div className="bg-white text-[#1f1b17]">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getVacationRentalSchema()) }}
-      />
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },

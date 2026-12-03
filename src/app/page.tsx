@@ -6,7 +6,12 @@ import { AutoPlayVideo } from "@/components/AutoPlayVideo";
 import { WhereToFindUs } from "@/components/WhereToFindUs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
 import { ResponsivePhoto } from "@/components/ResponsivePhoto";
-import { PRODUCTION_URL, getVacationRentalSchema } from "@/lib/seo-schema";
+import {
+  PRODUCTION_URL,
+  getOrganizationSchema,
+  getVacationRentalSchema,
+  getWebsiteSchema,
+} from "@/lib/seo-schema";
 
 export const metadata: Metadata = {
   alternates: {
@@ -17,7 +22,7 @@ export const metadata: Metadata = {
 const quickFacts = [
   { value: "8 Bed · 8 Bath", detail: "11,400 sq ft private residence" },
   { value: "Sleeps 20", detail: "Up to 300 for tented events" },
-  { value: "28 Acres", detail: "Edson Hill Road area, Stowe" },
+  { value: "28 Acres", detail: "Secluded mountain estate, Stowe" },
   { value: "Pool & 3 Spas", detail: "Heated pool, sauna, tennis & gym" },
   { value: "5 Min to Skiing", detail: "Stowe Mountain Resort & trails" },
   { value: "Pet-Friendly", detail: "Pets welcome on stays" },
@@ -176,6 +181,14 @@ export default function Home() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebsiteSchema()) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getOrganizationSchema()) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(getVacationRentalSchema()) }}

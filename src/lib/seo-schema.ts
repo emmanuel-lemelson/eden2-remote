@@ -2,6 +2,61 @@ export const PRODUCTION_URL = "https://lemelsonestate.com";
 const CANONICAL_HOME = `${PRODUCTION_URL}/`;
 
 /**
+ * Returns the WebSite JSON-LD structured data for Google Site Name & entity
+ * disambiguation, scoped to the homepage.
+ */
+export function getWebsiteSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${PRODUCTION_URL}/#website`,
+    name: "Eden: The Lemelson Estate",
+    alternateName: ["The Lemelson Estate", "Eden Estate Stowe"],
+    url: CANONICAL_HOME,
+    publisher: { "@id": `${PRODUCTION_URL}/#organization` },
+  };
+}
+
+/**
+ * Returns the Organization JSON-LD structured data for Eden: The Lemelson Estate,
+ * scoped to the homepage per Google Search Central guidance.
+ */
+export function getOrganizationSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${PRODUCTION_URL}/#organization`,
+    name: "Eden: The Lemelson Estate",
+    alternateName: ["The Lemelson Estate", "Eden Estate Stowe"],
+    description:
+      "Eden: The Lemelson Estate is a private 28-acre luxury vacation rental, estate wedding venue, and executive retreat in Stowe, Vermont, sleeping 20 overnight across 8 bedrooms and hosting tented weddings up to 300 guests.",
+    url: CANONICAL_HOME,
+    logo: `${PRODUCTION_URL}/The%20Lemelson%20Estate%20(1).png`,
+    sameAs: [
+      "https://www.airbnb.com/rooms/42793723",
+      "https://www.vrbo.com/1958794",
+      "https://www.expedia.com/Stowe-Hotels-Private-Luxury-Estate.h51018966.Hotel-Information",
+      "https://www.theknot.com/marketplace/edenthe-lemelson-estate-stowe-vt-2087322",
+      "https://www.zola.com/wedding-vendors/wedding-venues/eden-the-lemelson-estate",
+      "https://www.weddingwire.com/biz/eden-the-lemelson-estate/393d590ddd940149.html",
+      "https://www.instagram.com/the_lemelson_estate",
+      "https://x.com/LemelsonEstate",
+      "https://www.linkedin.com/company/eden-the-lemelson-estate/",
+      "https://www.facebook.com/p/Eden-The-Lemelson-Estate-100087154695200/",
+    ],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        email: "admin@lemelsoncapital.com",
+        contactType: "customer service",
+        areaServed: "US",
+        availableLanguage: ["English"],
+      },
+    ],
+  };
+}
+
+/**
  * Returns the VacationRental + LodgingBusiness JSON-LD structured data for
  * Eden: The Lemelson Estate, scoped to the homepage and /stays/ page.
  */
@@ -10,6 +65,7 @@ export function getVacationRentalSchema() {
     "@context": "https://schema.org",
     "@type": ["VacationRental", "LodgingBusiness"],
     "@id": `${PRODUCTION_URL}/#vacation-rental`,
+    additionalType: "Villa",
     name: "Eden: The Lemelson Estate",
     identifier: "eden-the-lemelson-estate-stowe-vt",
     url: CANONICAL_HOME,
@@ -25,7 +81,7 @@ export function getVacationRentalSchema() {
       `${PRODUCTION_URL}/gallery/Eden-Site%20Photos/113@1200w.webp`,
     ],
     description:
-      "11,400 sq ft, 8-bedroom, 8-bathroom pet-friendly luxury vacation rental estate on 28 private acres in the Edson Hill Road area of Stowe, Vermont, 5 minutes from Stowe Mountain Resort, sleeping up to 20 guests.",
+      "11,400 sq ft, 8-bedroom, 8-bathroom pet-friendly luxury vacation rental estate on 28 private acres in Stowe, Vermont, 5 minutes from Stowe Mountain Resort and Wiessner Woods, sleeping up to 20 guests.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Stowe",
@@ -180,7 +236,7 @@ export function getEventVenueSchema() {
       `${PRODUCTION_URL}/gallery/Eden-Site%20Photos/98@1200w.webp`,
     ],
     description:
-      "Stowe's luxury private mansion and manor estate wedding and executive retreat venue on 28 private acres in Vermont, featuring an 11,400 sq ft residence with on-site lodging for 20 overnight guests and tented meadow receptions up to 300 guests.",
+      "Stowe's luxury private estate wedding and executive retreat venue on 28 private acres in Vermont, featuring an 11,400 sq ft residence with on-site lodging for 20 overnight guests and tented meadow receptions up to 300 guests.",
     priceRange: "$$$$",
     maximumAttendeeCapacity: 300,
     amenityFeature: [

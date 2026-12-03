@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
 import { ResponsivePhoto } from "@/components/ResponsivePhoto";
 import { RevealBlock, ScalingHeroTitle } from "@/components/WeddingMotion";
-import { PRODUCTION_URL, getVacationRentalSchema } from "@/lib/seo-schema";
+import { PRODUCTION_URL } from "@/lib/seo-schema";
 
 export const dynamic = "force-static";
 
@@ -126,10 +126,6 @@ const diningFaqs: FaqItem[] = [
 export default function DiningPage() {
   return (
     <div className="bg-white text-[#1f1b17]">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getVacationRentalSchema()) }}
-      />
       <Breadcrumbs
         items={[
           { name: "Home", href: "/" },
