@@ -16,8 +16,9 @@ type Props = {
 
 // Top 4 photos (immediately visible above the fold) get VIP bandwidth priority.
 const VIP_IMAGE_COUNT = 4;
-// First full section (Estate & Grounds, 17 photos) loads eagerly right behind the top 4.
-const INITIAL_EAGER_COUNT = 17;
+// A small first batch loads eagerly right behind the top 4; the rest arrive via
+// the background waterfall below. Keeping this small leaves bandwidth for LCP.
+const INITIAL_EAGER_COUNT = 10;
 const DEFAULT_SIZES = "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw";
 
 export function GalleryImage({
@@ -34,7 +35,11 @@ export function GalleryImage({
   const isVip = index < VIP_IMAGE_COUNT;
   const isInitialEager = index < INITIAL_EAGER_COUNT;
   const [eagerOverride, setEagerOverride] = useState(isInitialEager);
-  const [isLoaded, setIsLoaded] = useState(false);
+  // The initial batch skips the fade-in so it is visible in the server HTML and
+  // can paint (and count as LCP) before hydration instead of waiting for onLoad.
+  // Masonry columns reorder tiles, so 10 (not 4) covers every tile in the first
+  // viewport on both the 2-column (mobile) and 3-column (desktop) layouts.
+  const [isLoaded, setIsLoaded] = useState(isInitialEager);
 
   // Cached images can finish loading before React attaches onLoad. The ref
   // callback checks `complete` on mount so they don't stay stuck at opacity 0.

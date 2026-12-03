@@ -63,16 +63,20 @@ type Props = {
 const GAP_RATIO = 0.05;
 const LG_QUERY = "(min-width: 1024px)";
 
-/** 2 columns below lg (phone + tablet), 3 from lg. Server/hydration render uses 3. */
-function useColumnCount(): number {
-  return useSyncExternalStore(
+/**
+ * 2 columns below lg (phone + tablet), 3 from lg. Returns null on the server and
+ * during hydration: callers then render both layouts and let CSS pick one, so
+ * every viewport paints its final layout before JS runs (no re-flow flash).
+ */
+function useColumnCount(): 2 | 3 | null {
+  return useSyncExternalStore<2 | 3 | null>(
     (onChange) => {
       const mql = window.matchMedia(LG_QUERY);
       mql.addEventListener("change", onChange);
       return () => mql.removeEventListener("change", onChange);
     },
     () => (window.matchMedia(LG_QUERY).matches ? 3 : 2),
-    () => 3,
+    () => null,
   );
 }
 
@@ -169,9 +173,10 @@ function BalancedMasonry({
     () => section.images.map((img) => img.height / img.width),
     [section.images],
   );
-  const layout = useMemo(() => balanceColumns(ratios, columnCount), [ratios, columnCount]);
+  const mobileLayout = useMemo(() => balanceColumns(ratios, 2), [ratios]);
+  const desktopLayout = useMemo(() => balanceColumns(ratios, 3), [ratios]);
 
-  return (
+  const renderLayout = (layout: ColumnLayout) => (
     <div className="flex items-stretch gap-2 sm:gap-4 md:gap-5">
       {layout.map((column, colIdx) => (
         <div key={colIdx} className="flex min-w-0 flex-1 flex-col gap-2 sm:gap-4 md:gap-5">
@@ -208,6 +213,26 @@ function BalancedMasonry({
         </div>
       ))}
     </div>
+  );
+
+  // Server + hydration (columnCount null): emit both layouts and let CSS show
+  // the right one. Both use identical image URLs and `sizes`, so the browser
+  // fetches each image once; lazy images in the hidden copy are never fetched.
+  // After hydration only the matching layout stays mounted. The wrappers keep
+  // stable keys so the surviving layout's images are not remounted.
+  return (
+    <>
+      {columnCount !== 3 ? (
+        <div key="mobile" className={columnCount === null ? "lg:hidden" : undefined}>
+          {renderLayout(mobileLayout)}
+        </div>
+      ) : null}
+      {columnCount !== 2 ? (
+        <div key="desktop" className={columnCount === null ? "hidden lg:block" : undefined}>
+          {renderLayout(desktopLayout)}
+        </div>
+      ) : null}
+    </>
   );
 }
 
