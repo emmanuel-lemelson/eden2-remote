@@ -58,6 +58,33 @@ const groundsHighlights = [
   },
 ];
 
+const gardenShowcase = [
+  {
+    basePath: "/gallery/Eden-Site%20Photos/77",
+    width: 1086,
+    height: 1448,
+    alt: "Vintage white garden urn overflowing with sunlit pink roses along Eden's lawn",
+  },
+  {
+    basePath: "/gallery/Eden-Site%20Photos/119",
+    width: 1086,
+    height: 1448,
+    alt: "Ornate stone cherub planters blooming with red roses and peonies beside white birch trees at Eden Estate",
+  },
+  {
+    basePath: "/gallery/Eden-Site%20Photos/110",
+    width: 2560,
+    height: 3413,
+    alt: "Moss-lined Vermont fieldstone garden steps climbing through flowering shrubs at golden hour",
+  },
+  {
+    basePath: "/gallery/Eden-Site%20Photos/118",
+    width: 1086,
+    height: 1448,
+    alt: "Handcrafted copper giraffe sculptures surrounded by lush foliage and sunlit maple leaves in Eden's gardens",
+  },
+];
+
 const nearbyWonders = [
   { place: "Topnotch Stables & Winter Sleigh Rides", time: "2 min drive" },
   { place: "Notchbrook Swimming Hole", time: "3 min drive" },
@@ -231,6 +258,23 @@ export default function GroundsPage() {
                 height={1448}
                 className="h-full w-full object-cover object-[50%_62%] lg:absolute lg:inset-0 lg:object-[50%_58%]"
               />
+            </div>
+          </RevealBlock>
+
+          <RevealBlock delayMs={30}>
+            <div className="grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-5">
+              {gardenShowcase.map((photo) => (
+                <div key={photo.basePath} className="aspect-[3/4] w-full overflow-hidden rounded-2xl">
+                  <ResponsivePhoto
+                    basePath={photo.basePath}
+                    alt={photo.alt}
+                    sizes="(min-width: 1024px) 23vw, 48vw"
+                    width={photo.width}
+                    height={photo.height}
+                    className="h-full w-full object-cover object-center"
+                  />
+                </div>
+              ))}
             </div>
           </RevealBlock>
 
