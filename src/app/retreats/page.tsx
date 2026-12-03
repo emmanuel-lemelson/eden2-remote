@@ -69,9 +69,9 @@ const retreatPillars = [
   {
     name: "Offsite recovery & Stowe itineraries",
     summary:
-      "Between sessions, step out to Wiessner Woods five minutes on foot, ski Stowe Mountain Resort five minutes away, play on the clay tennis court, or unwind in the private fitness room, dry cedar sauna, steam shower, and outdoor hot tubs.",
+      "Between sessions, step out to Wiessner Woods five minutes on foot, ski Stowe Mountain Resort five minutes away, play on the clay tennis court, or unwind in the private fitness room, dry cedar sauna, steam shower, indoor travertine whirlpool, and year-round 102°F pondside Garden Spa.",
     photo: "/gallery/enhanced/90",
-    alt: "Outdoor hot tub overlooking the spring-fed pond and Worcester Mountains at Eden",
+    alt: "Year-round 102°F Garden Spa overlooking the spring-fed pond and Green Mountains at Eden",
     imgClassName: "h-full w-full object-cover object-[50%_45%] lg:absolute lg:inset-0",
   },
 ];
@@ -100,7 +100,7 @@ const retreatFaqs: FaqItem[] = [
   {
     question: "What can teams do between meetings, and how many daytime event guests can attend?",
     answer:
-      "Between sessions, guests step out to Wiessner Woods (five-minute walk), drive five minutes to Stowe Mountain Resort, play on the clay tennis court, or unwind in the fitness room, cedar sauna, steam shower, and hot tubs. Larger seasonal receptions for 250+ tented guests can also be arranged on the grounds.",
+      "Between sessions, guests step out to Wiessner Woods (five-minute walk), drive five minutes to Stowe Mountain Resort, play on the clay tennis court, or unwind in the fitness room, cedar sauna, steam shower, indoor spa, and year-round 102°F Garden Spa. Larger seasonal receptions for up to 300 tented guests can also be arranged on the grounds.",
   },
 ];
 

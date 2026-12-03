@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
     description:
-      "Rent an 11,400 sq ft, 8-bedroom luxury private estate in Vermont on 28 secluded acres in Stowe. Ideal for groups up to 20 guests, with heated pool, 3 hot tubs, sauna, clay tennis court, pets welcome & zero platform fees.",
+      "Rent an 11,400 sq ft, 8-bedroom luxury private estate in Vermont on 28 secluded acres in Stowe. Ideal for groups up to 20 guests, with heated pool, 3 spas, sauna, clay tennis court, pets welcome & zero platform fees.",
     url: PAGE_URL,
     type: "article",
     images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
     description:
-      "11,400 sq ft private Vermont mansion on 28 acres in Stowe. Sleeps up to 20 guests across 8 bedrooms with heated pool, 3 hot tubs, cedar sauna, clay tennis court & zero platform fees.",
+      "11,400 sq ft private Vermont mansion on 28 acres in Stowe. Sleeps up to 20 guests across 8 bedrooms with heated pool, 3 spas, cedar sauna, clay tennis court & zero platform fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -51,22 +51,22 @@ const estateHighlights = [
   {
     title: "28 secluded mountain acres",
     detail:
-      "Edson Hill Road area of Stowe with Worcester Range views, twin spring-fed trout ponds, and a 5-minute walk to Wiessner Woods.",
+      "Edson Hill Road area of Stowe with Green Mountain views, twin spring-fed trout ponds, and a 5-minute walk to Wiessner Woods.",
   },
   {
     title: "Year-round wellness & pool",
     detail:
-      "Heated outdoor pool open May–September, two outdoor hot tubs, indoor spa, dry cedar sauna, steam shower, and private gym.",
+      "Seasonal heated outdoor pool and poolside jacuzzi (May–September), year-round 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, steam shower, and private gym.",
   },
   {
     title: "Chef's kitchen & concierge",
     detail:
-      "Sub-Zero & Thermador appliances, formal dining, outdoor grill, plus optional private chef dinners and pre-arrival grocery stocking.",
+      "Double ovens and gourmet appliances, formal dining, outdoor grill, plus optional private chef dinners and pre-arrival grocery stocking.",
   },
   {
     title: "All-season recreation",
     detail:
-      "Clay tennis court, lower-level game room with pool table & foosball, children's playroom, grand piano, Sonos, and 5-minute drive to skiing.",
+      "Clay tennis court, lower-level game room with billiards, foosball & air hockey, dedicated nursery, grand piano, Sonos, and 5-minute drive to skiing.",
   },
   {
     title: "Pets welcome & book direct",
@@ -90,7 +90,7 @@ const comparisonRows = [
   },
   {
     category: "Wellness & grounds",
-    eden: "Heated pool, 2 outdoor hot tubs, indoor spa, cedar sauna, steam shower, gym, clay tennis & trout ponds",
+    eden: "Seasonal heated pool & poolside jacuzzi, year-round 102°F Garden Spa, indoor spa, cedar sauna, steam shower, gym, clay tennis & trout ponds",
     resort: "Crowded shared spa/pool hours; limited private outdoor space",
     platform: "Typically a single hot tub—rarely a heated pool, sauna, tennis court & ponds",
   },
@@ -124,7 +124,7 @@ const estateFaqs: FaqItem[] = [
   {
     question: "How are the 8 bedrooms arranged for couples, kids, and grandparents?",
     answer:
-      "The first floor includes a primary suite and three guest bedrooms alongside the Great Room, formal dining room, and chef's kitchen for comfortable stair-free living. Upstairs, the second floor offers the main primary suite with mountain-view balcony, a nursery, and a private self-contained apartment suite with its own kitchen, living room, primary bedroom, and twin bedroom.",
+      "The first floor includes a primary suite and three guest bedrooms alongside the Great Room, formal dining room, and chef's kitchen for comfortable stair-free living. Upstairs, the second floor offers the main primary suite with private garden balcony, a nursery, and a private self-contained apartment suite with its own kitchen, living room, primary bedroom, and twin bedroom.",
   },
   {
     question: "How does booking direct on lemelsonestate.com compare to Airbnb or Vrbo?",

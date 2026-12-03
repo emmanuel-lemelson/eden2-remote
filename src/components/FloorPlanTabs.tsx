@@ -42,7 +42,7 @@ const FLOORS: FloorSpec[] = [
     highlights: [
       {
         name: "Primary Suite Sanctuary",
-        detail: "Private mountain-view balcony, sitting lounge, adjoining nursery, and estate views.",
+        detail: "Private garden balcony, sitting lounge, adjoining nursery, and estate views.",
       },
       {
         name: "Dressing & Spa Bath",

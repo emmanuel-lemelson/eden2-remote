@@ -83,7 +83,7 @@ const homeFaqs: FaqItem[] = [
   {
     question: "What wellness and family amenities are included?",
     answer:
-      "Guests have exclusive access to two large outdoor hot tubs, an indoor spa, private cedar sauna, steam shower, heated outdoor pool, private gym, clay tennis court, game room, children's playroom, and twin spring-fed trout ponds.",
+      "Guests have exclusive access to the year-round 102°F pondside Garden Spa, an indoor travertine whirlpool spa, private cedar sauna, steam shower, seasonal heated outdoor pool and poolside jacuzzi (May–September), private gym, clay tennis court, lower-level game room, dedicated nursery, and twin spring-fed trout ponds.",
   },
 ];
 
@@ -172,7 +172,7 @@ export default function Home() {
     "@type": "VideoObject",
     name: "Eden: A Journey Over The Lemelson Estate — Stowe, Vermont",
     description:
-      "Aerial tour over Eden: The Lemelson Estate's 28 private acres, residence, heated swimming pool, spring-fed trout ponds, and Worcester Mountain views in Stowe, Vermont.",
+      "Aerial tour over Eden: The Lemelson Estate's 28 private acres, residence, heated swimming pool, spring-fed trout ponds, and Green Mountain views in Stowe, Vermont.",
     thumbnailUrl: ["https://lemelsonestate.com/gallery/enhanced/2@1200w.webp"],
     contentUrl:
       "https://lemelsonestate.com/Eden_%20A%20Journey%20Over%20The%20Lemelson%20Estate.mp4",

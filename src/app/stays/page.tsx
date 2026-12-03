@@ -56,7 +56,7 @@ const amenities = [
   {
     title: "Pool, sauna & spas",
     detail:
-      "Two large outdoor hot tubs, indoor spa, dry cedar sauna, steam shower, and a heated outdoor pool.",
+      "Year-round 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, steam shower, plus a seasonal heated outdoor pool and poolside in-ground jacuzzi (May–September).",
   },
   {
     title: "Gourmet kitchen & dining",
@@ -66,7 +66,7 @@ const amenities = [
   {
     title: "Family & children's spaces",
     detail:
-      "Indoor children's playroom, family and baby gear, and spacious living areas across three levels for all ages.",
+      "Dedicated nursery, lower-level game and recreation room, family and baby gear, and spacious living areas across three levels for all ages.",
   },
   {
     title: "Recreation & grounds",
@@ -96,7 +96,7 @@ const levels = [
   {
     name: "Second floor",
     summary:
-      "Main Primary Suite with private mountain-view balcony, sitting lounge, and marble soaking tub, plus a nursery, executive office, and a private self-contained apartment suite with kitchen, living room, primary bedroom, and twin bedroom.",
+      "Main Primary Suite with private garden balcony, sitting lounge, and marble soaking tub, plus a nursery, executive office, and a private self-contained apartment suite with kitchen, living room, primary bedroom, and twin bedroom.",
     photo: "/gallery/Eden-Site%20Photos/102",
     alt: "Primary king bedroom suite at Eden Estate in Stowe",
   },
@@ -133,7 +133,7 @@ const suiteHighlights = [
   },
   {
     title: "Nursery, Kids & Guest Apartment",
-    detail: "Dedicated nursery, children's playroom, bunk rooms, and a private two-bedroom Guest Apartment.",
+    detail: "Dedicated nursery, bunk rooms, lower-level game room, and a private two-bedroom Guest Apartment.",
     photo: "/gallery/Eden-Site%20Photos/127",
     alt: "Sunlit nursery corner with cream wooden crib and upholstered reading armchair at Eden Estate",
     imgClassName: "h-full w-full object-cover object-[50%_66%] lg:object-[50%_62%]",
@@ -152,15 +152,15 @@ const distances = [
 const stayFactRows = [
   {
     spec: "Capacity & bedrooms",
-    details: "8 bedrooms, 8 full bathrooms across 11,400 sq ft; sleeps up to 20 guests overnight with no minimum guest count.",
+    details: "8 bedrooms, 8 bathrooms across 11,400 sq ft; sleeps up to 20 guests overnight with no minimum guest count.",
   },
   {
     spec: "Sleeping layout",
-    details: "1st floor: second primary suite + 3 guest bedrooms. 2nd floor: main primary suite with mountain balcony, nursery, plus a self-contained apartment suite (kitchen, living room, primary bedroom & twin bedroom).",
+    details: "1st floor: second primary suite + 3 guest bedrooms. 2nd floor: main primary suite with private garden balcony, nursery, plus a self-contained apartment suite (kitchen, living room, primary bedroom & twin bedroom).",
   },
   {
-    spec: "Pool, hot tubs & spa",
-    details: "Heated outdoor pool open seasonally (May–September). Two outdoor hot tubs, indoor spa, dry cedar sauna, and steam shower available year-round.",
+    spec: "Pool & spas",
+    details: "Heated outdoor pool and poolside in-ground jacuzzi open seasonally (May–September). The 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, and steam shower are available year-round.",
   },
   {
     spec: "Direct booking & fees",
@@ -196,9 +196,9 @@ const staysFaqs: FaqItem[] = [
       "The first floor includes the double-height Great Room, formal dining room, chef's kitchen, three-seasons sunroom, music room, a second primary suite, and three additional guest bedrooms. The second floor holds the main primary suite, nursery, executive office, and a private self-contained apartment suite (with its own kitchen, living room, primary bedroom, and twin bedroom), while the lower level has the game room, fitness room, indoor spa, cedar sauna, and steam shower.",
   },
   {
-    question: "When is the heated outdoor pool open, and are the hot tubs available in cooler months?",
+    question: "When is the heated outdoor pool open, and which spas are available in cooler months?",
     answer:
-      "The heated outdoor swimming pool is open seasonally from May through September. The pondside outdoor hot tub, indoor spa, garden spa, dry cedar sauna, and steam shower are available across autumn and winter stays as well.",
+      "The heated outdoor swimming pool and poolside in-ground jacuzzi are open seasonally from May through September. The year-round 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, and steam shower are available across autumn and winter stays as well.",
   },
   {
     question: "Can we bring our dogs on a vacation stay?",
@@ -316,7 +316,7 @@ export default function StaysPage() {
                   <div className="aspect-[4/3] w-full md:aspect-[16/10]">
                     <ResponsivePhoto
                       basePath="/gallery/enhanced/90"
-                      alt="Outdoor hot tub overlooking the spring-fed pond and Worcester Mountains at Eden"
+                      alt="Year-round 102°F Garden Spa overlooking the spring-fed pond and Green Mountains at Eden"
                       sizes="(min-width: 768px) 40vw, 50vw"
                       width={2400}
                       height={1600}
@@ -399,7 +399,7 @@ export default function StaysPage() {
                 Eight suites &amp; family quarters
               </h2>
               <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-                Two primary wings, a custom marble dressing room, a dedicated nursery, a children&apos;s playroom, and a private Guest Apartment—with complete interior privacy and zero interior cameras.
+                Two primary wings, a custom marble dressing room, a dedicated nursery, a lower-level game room, and a private Guest Apartment—with complete interior privacy and zero interior cameras.
               </p>
             </div>
 

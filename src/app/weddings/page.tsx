@@ -54,7 +54,7 @@ const weekendChapters = [
   {
     verb: "Private Chef",
     caption:
-      "Enjoy restaurant-level dining in the comfort of the estate with a private chef experience.",
+      "Optional bespoke catering crafted directly with our in-house private chef—restaurant-level dining tailored to your vision with zero food & beverage minimums.",
     photo: "/images/private-chef-table.jpg",
     alt: "Candlelit wedding reception table with gold candlesticks, fresh florals, and folded linen napkins at Eden: The Lemelson Estate",
     isStaticImage: true,
@@ -63,7 +63,7 @@ const weekendChapters = [
   {
     verb: "Event Coordination",
     caption:
-      "Month-of event management and day-of coordination—guiding planning, contract clarity, logistics, setup, and cleanup.",
+      "Optional month-of event management and day-of coordination—guiding planning, contract clarity, logistics, setup, and cleanup.",
     photo: "/images/wedding-event-coordination.jpg",
     alt: "Bride and groom walking hand-in-hand beside the reflective pond with Eden: The Lemelson Estate and autumn foliage behind them",
     isStaticImage: true,
@@ -105,7 +105,7 @@ const weddingFactRows = [
   },
   {
     spec: "On-site overnight lodging",
-    details: "11,400 sq ft residence with 8 bedrooms and 8 full bathrooms sleeping up to 20 overnight guests—ideal for the couple, family, and wedding party.",
+    details: "11,400 sq ft residence with 8 bedrooms and 8 bathrooms sleeping up to 20 overnight guests—ideal for the couple, family, and wedding party.",
   },
   {
     spec: "Buyout & stay formats",
@@ -117,7 +117,7 @@ const weddingFactRows = [
   },
   {
     spec: "Included estate amenities",
-    details: "Exclusive 28-acre grounds, heated outdoor pool (May–September), two outdoor hot tubs, indoor spa, dry cedar sauna, steam shower, clay tennis court, gym, and dedicated estate concierge.",
+    details: "Exclusive 28-acre grounds, seasonal heated outdoor pool and poolside in-ground jacuzzi (May–September), year-round 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, steam shower, clay tennis court, gym, and dedicated estate concierge.",
   },
   {
     spec: "Pricing & private brochure",

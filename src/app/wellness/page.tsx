@@ -74,7 +74,7 @@ const outdoorWaters = [
   {
     title: "Heated pool & in-ground jacuzzi",
     summary:
-      "Open May through September on a bluestone sun terrace with an independently heated swimming pool, circular in-ground jacuzzi, lounge seating, and views of the Worcester Range.",
+      "Open May through September on a bluestone sun terrace with an independently heated swimming pool, circular in-ground jacuzzi, lounge seating, and views of the Green Mountains.",
     photo: "/gallery/Eden-Site%20Photos/72",
     alt: "Sunset aerial view of Eden's heated swimming pool, circular jacuzzi, and twin spring-fed ponds",
   },

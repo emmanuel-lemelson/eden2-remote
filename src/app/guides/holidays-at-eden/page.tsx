@@ -63,7 +63,7 @@ const estateTraditions = [
   { name: "Stargazing in the 102°F Garden Spa", note: "Year-round" },
   { name: "Sledding & snowshoeing on 28 acres", note: "Right outside" },
   { name: "86-inch cinema & mahogany billiards", note: "Lower level" },
-  { name: "St. Katherine Orthodox Chapel liturgy", note: "Sundays 10 a.m." },
+  { name: "St. Katherine Orthodox Chapel", note: "Scheduled services" },
 ];
 
 const stoweHolidayMagic = [
@@ -88,7 +88,7 @@ const holidayFaqs: FaqItem[] = [
   {
     question: "How many family members can stay together for the holidays?",
     answer:
-      "Eden sleeps up to 20 overnight guests across 8 bedrooms, 8 bathrooms, and 11,400 square feet—including a main-level primary suite for grandparents, a children's playroom and nursery, and a quiet second-floor guest apartment.",
+      "Eden sleeps up to 20 overnight guests across 8 bedrooms, 8 bathrooms, and 11,400 square feet—including a main-level primary suite for grandparents, a dedicated nursery, a lower-level game room, and a quiet second-floor guest apartment.",
   },
   {
     question: "Are the hot tubs, sauna, and fireplaces available all winter?",

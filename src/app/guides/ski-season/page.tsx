@@ -12,14 +12,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 export const metadata: Metadata = {
   title: "Stowe Ski House Rental, 8BR Sleeps 20 | Eden",
   description:
-    "11,400 sq ft, 8-bedroom ski house 5 minutes from Stowe Mountain Resort: radiant floors, hot tubs, cedar sauna, steam shower.",
+    "11,400 sq ft, 8-bedroom ski house 5 minutes from Stowe Mountain Resort: radiant floors, 102°F Garden Spa, indoor spa, cedar sauna.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/ski-season/`,
   },
   openGraph: {
     title: "Stowe Ski House Rental, 8BR Sleeps 20 | Eden",
     description:
-      "8-bedroom, 11,400 sq ft luxury Stowe ski house 5 minutes from Stowe Mountain Resort. Sleeps 20, heated radiant floors, 3 hot tubs, sauna, steam shower & pet-friendly.",
+      "8-bedroom, 11,400 sq ft luxury Stowe ski house 5 minutes from Stowe Mountain Resort. Sleeps 20, heated radiant floors, year-round 102°F Garden Spa, indoor spa, cedar sauna, steam shower & pet-friendly.",
     url: `${PRODUCTION_URL}/guides/ski-season/`,
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Stowe Ski House Rental, 8BR Sleeps 20 | Eden",
     description:
-      "8-bedroom luxury Stowe ski house 5 min from Mount Mansfield lifts. Sleeps 20, heated radiant floors, 3 hot tubs, cedar sauna & zero third-party fees.",
+      "8-bedroom luxury Stowe ski house 5 min from Mount Mansfield lifts. Sleeps 20, heated radiant floors, year-round 102°F Garden Spa, indoor spa, cedar sauna & zero third-party fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -51,8 +51,8 @@ const highlights = [
     detail: "Radiant heated floors and wood-burning fireplaces throughout the residence.",
   },
   {
-    title: "Hot tubs, sauna & steam",
-    detail: "Two large outdoor hot tubs, indoor spa, dry cedar sauna, and steam shower.",
+    title: "Garden Spa, sauna & steam",
+    detail: "Year-round 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, and steam shower.",
   },
   {
     title: "Trails & sleigh rides nearby",
@@ -69,7 +69,7 @@ const skiFaqs: FaqItem[] = [
   {
     question: "What does warming up at the house look like after a full day on the mountain?",
     answer:
-      "The residence features radiant heated floors and wood-burning fireplaces, including the stone hearth in the Great Room, alongside a dry cedar sauna, steam shower, indoor spa, garden spa, and an outdoor hot tub. Downstairs, the game room keeps groups entertained into the evening.",
+      "The residence features radiant heated floors and wood-burning fireplaces, including the stone hearth in the Great Room, alongside a dry cedar sauna, steam shower, indoor travertine whirlpool, and the year-round 102°F pondside Garden Spa. Downstairs, the game room keeps groups entertained into the evening.",
   },
   {
     question: "Can our ski group split up bedrooms cleanly for couples, singles, and kids?",
@@ -108,7 +108,7 @@ export default function StoweSkiHousePage() {
             </ScalingHeroTitle>
 
             <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              Five minutes from Mount Mansfield lifts, Eden offers 11,400 square feet and eight bedrooms for up to 20 guests, with radiant heated floors, wood fires, three spas, and pets welcome.
+              Five minutes from Mount Mansfield lifts, Eden offers 11,400 square feet and eight bedrooms for up to 20 guests, with radiant heated floors, wood fires, a year-round 102°F Garden Spa, indoor spa, cedar sauna, and pets welcome.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">

@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 export const metadata: Metadata = {
   title: "Photo Gallery | Eden 8-Bedroom Estate, Stowe VT",
   description:
-    "Photos of Eden, an 8-bedroom Stowe, Vermont estate: heated pool, cedar sauna, clay tennis court and Worcester Mountain views.",
+    "Photos of Eden, an 8-bedroom Stowe, Vermont estate: heated pool, cedar sauna, clay tennis court and Green Mountain views.",
   alternates: {
     canonical: "https://lemelsonestate.com/gallery/",
   },

@@ -12,14 +12,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 export const metadata: Metadata = {
   title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
   description:
-    "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, kids' playroom, heated pool and clay tennis.",
+    "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, game room, nursery, heated pool and clay tennis.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
   },
   openGraph: {
     title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
     description:
-      "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, kids' playroom, heated pool and clay tennis.",
+      "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, game room, nursery, heated pool and clay tennis.",
     url: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
     description:
-      "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, kids' playroom, heated pool and clay tennis.",
+      "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, game room, nursery, heated pool and clay tennis.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -50,7 +50,7 @@ const familyReasons = [
   {
     title: "Pool & wellness spaces",
     detail:
-      "Heated outdoor pool, outdoor hot tub, indoor spa, garden spa, cedar sauna, and steam shower.",
+      "Seasonal heated outdoor pool and poolside jacuzzi (May–September), year-round 102°F pondside Garden Spa, indoor travertine whirlpool, cedar sauna, and steam shower.",
   },
   {
     title: "Cooking & gathering together",
@@ -60,7 +60,7 @@ const familyReasons = [
   {
     title: "Kids & grandparents",
     detail:
-      "Indoor children's playroom and family gear paired with a quiet second-floor apartment suite and a first-floor primary suite.",
+      "Dedicated nursery, lower-level game room, and family gear paired with a quiet second-floor apartment suite and a first-floor primary suite.",
   },
   {
     title: "Recreation on the grounds",
@@ -88,7 +88,7 @@ const reunionFaqs: FaqItem[] = [
   {
     question: "What keeps kids and teens busy at the estate, and when is the pool open?",
     answer:
-      "The heated outdoor swimming pool is open from May through September. Families also enjoy the indoor children's playroom, family gear, lower-level game room with pool and foosball tables, private clay tennis court, spring-fed trout ponds, hot tubs, and easy five-minute walks into Wiessner Woods.",
+      "The heated outdoor swimming pool and poolside jacuzzi are open from May through September. Families also enjoy the lower-level game room with billiards, foosball, and air hockey, dedicated nursery and family gear, private clay tennis court, spring-fed trout ponds, year-round 102°F Garden Spa, and easy five-minute walks into Wiessner Woods.",
   },
   {
     question: "How do meals work for a group of 15 to 20 without someone cooking the whole trip?",
@@ -103,7 +103,7 @@ const reunionFaqs: FaqItem[] = [
   {
     question: "What indoor entertainment is available on rainy days or after skiing?",
     answer:
-      "The lower-level recreation wing features an 86-inch 4K cinema lounge with Denon surround sound and a stone fireplace, a full-size mahogany billiards table, foosball, air hockey, and board games. Upstairs, families also enjoy a dedicated children's playroom, six 4K Smart TVs, a mahogany grand piano in the Great Room, and whole-estate Sonos audio.",
+      "The lower-level recreation wing features an 86-inch 4K cinema lounge with Denon surround sound and a stone fireplace, a full-size mahogany billiards table, foosball, air hockey, and board games. Upstairs, families also enjoy a dedicated nursery, six 4K Smart TVs, a mahogany grand piano in the Great Room, and whole-estate Sonos audio.",
   },
 ];
 
@@ -119,9 +119,9 @@ const indoorEntertainmentHighlights = [
       "A full-size mahogany billiards table, wooden foosball, air hockey, and classic board games give kids, teens, and adults their own evening hangout.",
   },
   {
-    title: "Playroom, nursery & grand piano",
+    title: "Nursery, family gear & grand piano",
     detail:
-      "An indoor children's playroom stocked with family gear, a dedicated nursery beside the main primary suite, and a mahogany grand piano in the Great Room.",
+      "A dedicated nursery beside the main primary suite stocked with family gear, rec-room keyboards for kids, and a mahogany grand piano in the Great Room.",
   },
 ];
 
@@ -145,10 +145,10 @@ export default function StoweFamilyReunionsPage() {
             </ScalingHeroTitle>
 
             <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              Bring three generations together under one roof across eight bedrooms and 28 acres, with a children&apos;s playroom, private apartment suite, heated pool, clay tennis court, and pets welcome.
+              Bring three generations together under one roof across eight bedrooms and 28 acres, with a lower-level game room, dedicated nursery, private apartment suite, heated pool, clay tennis court, and pets welcome.
             </p>
             <p className="mt-2 text-xs font-medium tracking-[0.04em] text-[#6f5a2e] sm:text-sm md:mx-auto">
-              8 Bedrooms · Sleeps 20 · Cinema &amp; Billiards · Kids&apos; Playroom · Heated Pool
+              8 Bedrooms · Sleeps 20 · Cinema &amp; Billiards · Game Room &amp; Nursery · Heated Pool
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">

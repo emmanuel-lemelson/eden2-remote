@@ -127,7 +127,7 @@ const planningPillars = [
   {
     title: "Peak vs. off-peak seasons in Stowe",
     detail:
-      "Off-peak spans mid-April to mid-May and mid-October to mid-November (ideal for cozy indoor fireplace ceremonies). Peak summer and autumn foliage weekends showcase the Upper Meadow, heated pool (May–September), and Worcester Mountain views.",
+      "Off-peak spans mid-April to mid-May and mid-October to mid-November (ideal for cozy indoor fireplace ceremonies). Peak summer and autumn foliage weekends showcase the Upper Meadow, heated pool (May–September), and Green Mountain views.",
   },
   {
     title: "A weekend retreat for your guests",

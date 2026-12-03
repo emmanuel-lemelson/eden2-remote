@@ -64,7 +64,7 @@ const foliageFaqs: FaqItem[] = [
   {
     question: "Is the outdoor pool still open in October, or what amenities do guests enjoy in crisp fall weather?",
     answer:
-      "The heated outdoor pool closes after September (it operates May through September). In October, groups spend mornings beside the lit stone fireplace in the three-seasons sunroom and evenings in the outdoor hot tub, dry cedar sauna, steam shower, indoor spa, and garden spa.",
+      "The heated outdoor pool and poolside in-ground jacuzzi close after September (they operate May through September). In October, groups spend mornings beside the lit stone fireplace in the three-seasons sunroom and evenings in the year-round 102°F pondside Garden Spa, indoor travertine whirlpool, dry cedar sauna, and steam shower.",
   },
   {
     question: "Can we bring our dogs and arrange autumn dinners or airport transfers for a fall trip?",
