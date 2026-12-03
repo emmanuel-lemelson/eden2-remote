@@ -49,22 +49,22 @@ export default function ChapelPage() {
         ]}
       />
 
-      {/* Hero */}
-      <section className="bg-white pb-8 pt-5 md:pb-16 md:pt-12">
-        <div className="lux-container">
-          <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
+      {/* Hero: Four Seasons photo-first full-bleed on mobile, consistent Explore layout on desktop */}
+      <section className="flex flex-col-reverse bg-white pb-8 pt-0 md:flex-col md:pb-16 md:pt-12">
+        <div className="lux-container pt-6 md:pt-0">
+          <div className="mx-auto max-w-3xl text-left md:text-center">
+            <ScalingHeroTitle className="text-[clamp(1.85rem,4vw,3.75rem)] font-normal leading-[1.1] tracking-[-0.015em] text-[#1f1b17]">
               St. Katherine Orthodox Chapel
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              St. Katherine Orthodox Chapel is a consecrated Greek Orthodox Chapel adjacent to Eden, dedicated to St. Katherine of Alexandria, the patron saint of The Lemelson Estate.
+            <p className="mt-2.5 max-w-[54ch] text-[15px] leading-[1.55] text-[#44403c] md:mx-auto md:mt-4 md:text-balance md:text-lg">
+              A consecrated Greek Orthodox Chapel adjacent to Eden, dedicated to St. Katherine of Alexandria, the patron saint of The Lemelson Estate.
             </p>
           </div>
         </div>
 
-        <div className="lux-container mt-6 md:mt-8">
-          <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden rounded-2xl md:aspect-auto md:h-[58svh] md:min-h-[380px] md:max-h-[600px] md:rounded-3xl">
+        <div className="w-full md:mx-auto md:mt-8 md:max-w-6xl md:px-10">
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-none md:aspect-auto md:h-[58svh] md:min-h-[380px] md:max-h-[600px] md:rounded-3xl">
             <ResponsivePhoto
               basePath="/gallery/enhanced/84"
               alt="St. Katherine Orthodox Chapel exterior adjacent to Eden: The Lemelson Estate"

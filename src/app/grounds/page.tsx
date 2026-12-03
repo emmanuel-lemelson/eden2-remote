@@ -100,22 +100,22 @@ export default function GroundsPage() {
         ]}
       />
 
-      {/* Hero */}
-      <section className="bg-white pb-8 pt-5 md:pb-16 md:pt-12">
-        <div className="lux-container">
-          <div className="mx-auto max-w-3xl text-center">
-            <ScalingHeroTitle className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
+      {/* Hero: Four Seasons photo-first full-bleed on mobile, consistent Explore layout on desktop */}
+      <section className="flex flex-col-reverse bg-white pb-8 pt-0 md:flex-col md:pb-16 md:pt-12">
+        <div className="lux-container pt-6 md:pt-0">
+          <div className="mx-auto max-w-3xl text-left md:text-center">
+            <ScalingHeroTitle className="text-[clamp(1.85rem,4vw,3.75rem)] font-normal leading-[1.1] tracking-[-0.015em] text-[#1f1b17]">
               Gardens &amp; Grounds
             </ScalingHeroTitle>
 
-            <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              Explore 28 private acres of perennial gardens, spring-fed trout ponds, a championship clay tennis court, and forest trails into Wiessner Woods.
+            <p className="mt-2.5 max-w-[54ch] text-[15px] leading-[1.55] text-[#44403c] md:mx-auto md:mt-4 md:text-balance md:text-lg">
+              28 private acres of perennial gardens, spring-fed trout ponds, clay tennis, and Wiessner Woods trails.
             </p>
-            <p className="mx-auto mt-2.5 text-sm font-medium tracking-[0.04em] text-[#6f5a2e]">
-              28 Private Acres · Clay Tennis · Twin Trout Ponds · 5-Min Walk to Wiessner Woods
+            <p className="mt-2 text-xs font-medium tracking-[0.04em] text-[#6f5a2e] sm:text-sm md:mx-auto">
+              28 Acres · Clay Tennis · Trout Ponds · Wiessner Woods
             </p>
 
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
+            <div className="mt-5 flex flex-wrap items-center justify-start gap-x-4 gap-y-2 md:mt-6 md:justify-center md:gap-5">
               <Link
                 href="/contact/"
                 className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
@@ -132,8 +132,8 @@ export default function GroundsPage() {
           </div>
         </div>
 
-        <div className="lux-container mt-5 md:mt-8">
-          <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden rounded-2xl md:aspect-auto md:h-[50svh] md:min-h-[340px] md:max-h-[540px] md:rounded-3xl">
+        <div className="w-full md:mx-auto md:mt-8 md:max-w-6xl md:px-10">
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-none md:aspect-auto md:h-[50svh] md:min-h-[340px] md:max-h-[540px] md:rounded-3xl">
             <ResponsivePhoto
               basePath="/gallery/enhanced/3"
               alt="Sunrise over Mount Mansfield and Eden: The Lemelson Estate's 28 private acres, circular driveway, clay tennis court, and pond"
