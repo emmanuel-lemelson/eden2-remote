@@ -5,6 +5,8 @@
     "directory": "Eden-Site Photos",
     "photos": [
       2,
+      78,
+      68,
       3,
       87,
       1,
@@ -22,9 +24,7 @@
       118,
       119,
       77,
-      120,
-      78,
-      68
+      120
     ],
     "images": [
       {
@@ -32,6 +32,24 @@
         "alt": "Breathtaking high-altitude sunset aerial view of the entire luxury estate. Showcases the main residence with slate roofs, the stone patio with a sparkling rectangular pool, circular hot tub, and lawn seating. A circular spring-fed pond and private tennis court are visible, surrounded by lush lawns and evergreen forests, set against distant mountains under a dramatic pink-orange sunset sky. [Season: Summer] [Lighting: Warm sunset, golden hour] [Content: Aerial view, swimming pool patio, hot tub, pond, tennis court, mountain landscape exterior]",
         "srcset": "/gallery/enhanced/2@400w.webp 400w, /gallery/enhanced/2@800w.webp 800w, /gallery/enhanced/2@1200w.webp 1200w, /gallery/enhanced/2@1600w.webp 1600w, /gallery/enhanced/2@2000w.webp 2000w",
         "avifSrcset": "/gallery/enhanced/2@400w.avif 400w, /gallery/enhanced/2@800w.avif 800w, /gallery/enhanced/2@1200w.avif 1200w, /gallery/enhanced/2@1600w.avif 1600w, /gallery/enhanced/2@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/gallery/enhanced/78@1200w.webp",
+        "alt": "A breathtaking winter night-time view of the estate's rear facade, fully illuminated with warm interior lights that glow through the windows. The courtyard is covered in deep white snow, and a snowy driveway curves towards the house. [Season: Winter] [Lighting: Warm interior lighting contrasting with the cool blue tones of a winter night] [Content: Winter night exterior, illuminated house, snow driveway]",
+        "srcset": "/gallery/enhanced/78@400w.webp 400w, /gallery/enhanced/78@800w.webp 800w, /gallery/enhanced/78@1200w.webp 1200w, /gallery/enhanced/78@1600w.webp 1600w, /gallery/enhanced/78@2000w.webp 2000w",
+        "avifSrcset": "/gallery/enhanced/78@400w.avif 400w, /gallery/enhanced/78@800w.avif 800w, /gallery/enhanced/78@1200w.avif 1200w, /gallery/enhanced/78@1600w.avif 1600w, /gallery/enhanced/78@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/gallery/enhanced/68@1200w.webp",
+        "alt": "Wide winter exterior elevation view of the luxury estate, blanketed in deep white snow under a clear blue sky. Bare trees stand in the snow-covered lawn. [Season: Winter] [Lighting: Bright, crisp winter daylight] [Content: Winter estate exterior, snow covered lawn, blue sky]",
+        "srcset": "/gallery/enhanced/68@400w.webp 400w, /gallery/enhanced/68@800w.webp 800w, /gallery/enhanced/68@1200w.webp 1200w, /gallery/enhanced/68@1600w.webp 1600w, /gallery/enhanced/68@2000w.webp 2000w",
+        "avifSrcset": "/gallery/enhanced/68@400w.avif 400w, /gallery/enhanced/68@800w.avif 800w, /gallery/enhanced/68@1200w.avif 1200w, /gallery/enhanced/68@1600w.avif 1600w, /gallery/enhanced/68@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 2400,
         "height": 1600
@@ -197,24 +215,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1086,
         "height": 1448
-      },
-      {
-        "src": "/gallery/enhanced/78@1200w.webp",
-        "alt": "A breathtaking winter night-time view of the estate's rear facade, fully illuminated with warm interior lights that glow through the windows. The courtyard is covered in deep white snow, and a snowy driveway curves towards the house. [Season: Winter] [Lighting: Warm interior lighting contrasting with the cool blue tones of a winter night] [Content: Winter night exterior, illuminated house, snow driveway]",
-        "srcset": "/gallery/enhanced/78@400w.webp 400w, /gallery/enhanced/78@800w.webp 800w, /gallery/enhanced/78@1200w.webp 1200w, /gallery/enhanced/78@1600w.webp 1600w, /gallery/enhanced/78@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/78@400w.avif 400w, /gallery/enhanced/78@800w.avif 800w, /gallery/enhanced/78@1200w.avif 1200w, /gallery/enhanced/78@1600w.avif 1600w, /gallery/enhanced/78@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
-      },
-      {
-        "src": "/gallery/enhanced/68@1200w.webp",
-        "alt": "Wide winter exterior elevation view of the luxury estate, blanketed in deep white snow under a clear blue sky. Bare trees stand in the snow-covered lawn. [Season: Winter] [Lighting: Bright, crisp winter daylight] [Content: Winter estate exterior, snow covered lawn, blue sky]",
-        "srcset": "/gallery/enhanced/68@400w.webp 400w, /gallery/enhanced/68@800w.webp 800w, /gallery/enhanced/68@1200w.webp 1200w, /gallery/enhanced/68@1600w.webp 1600w, /gallery/enhanced/68@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/68@400w.avif 400w, /gallery/enhanced/68@800w.avif 800w, /gallery/enhanced/68@1200w.avif 1200w, /gallery/enhanced/68@1600w.avif 1600w, /gallery/enhanced/68@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
       }
     ]
   },

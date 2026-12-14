@@ -31,6 +31,8 @@ const gallerySectionConfig = [
     directory: "Eden-Site Photos",
     photos: [
       2,   // High-altitude aerial view of pool and residence at sunset (Cover Shot)
+      78,  // Winter night-time view of rear facade illuminated
+      68,  // Wide winter exterior elevation under clear blue sky
       3,   // High-angle aerial of front entrance approach at dusk
       87,  // Rear twilight view highlighting pool and warm windows
       1,   // Exterior daytime view of grand front entrance (autumn foliage)
@@ -48,9 +50,7 @@ const gallerySectionConfig = [
       118, // Golden-hour close-up of copper giraffe sculptures in bloom
       119, // Ornate cherub rose urns in lush garden terrace
       77,  // Rustic white urn planter with pink roses
-      120, // Stone garden entrance pathway with pink-rose urns and blue double doors
-      78,  // Winter night-time view of rear facade illuminated
-      68   // Wide winter exterior elevation under clear blue sky
+      120  // Stone garden entrance pathway with pink-rose urns and blue double doors
     ],
   },
   {
