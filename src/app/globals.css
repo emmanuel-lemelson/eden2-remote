@@ -378,88 +378,77 @@ select:-webkit-autofill:active {
   transition: background-color 5000s ease-in-out 0s;
 }
 
-/* Full-screen Gallery Lightbox (native <dialog> modal) */
-dialog.gallery-lightbox {
-  width: 100%;
-  height: 100dvh;
-  max-width: none;
-  max-height: none;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  overflow: hidden;
-  opacity: 0;
-  transition-property: opacity, transform, display, overlay;
-  transition-duration: 0.22s;
-  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-  transition-behavior: allow-discrete;
+/* Full-screen Gallery Lightbox (yet-another-react-lightbox theme) */
+.eden-lightbox {
+  --yarl__color_backdrop: #0b0a09;
+  --yarl__color_button: rgba(255, 255, 255, 0.88);
+  --yarl__color_button_active: #ffffff;
+  --yarl__color_button_disabled: rgba(255, 255, 255, 0.25);
+  --yarl__thumbnails_container_background_color: #0b0a09;
+  --yarl__thumbnails_thumbnail_background: #1a1816;
+  --yarl__thumbnails_thumbnail_border_color: rgba(255, 255, 255, 0.14);
+  --yarl__thumbnails_thumbnail_active_border_color: #ffffff;
+  --yarl__thumbnails_vignette_size: 40px;
+  --yarl__counter_filter: none;
+  --yarl__button_filter: none;
+  --yarl__slide_captions_container_background: transparent;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  dialog.gallery-lightbox {
-    transform: scale(0.98);
+.eden-lightbox .yarl__slide {
+  padding: 60px 12px 12px;
+}
+
+@media (min-width: 640px) {
+  .eden-lightbox .yarl__slide {
+    padding: 64px 72px 16px;
   }
 }
 
-dialog.gallery-lightbox:modal {
-  overscroll-behavior: contain;
+.eden-lightbox .yarl__counter {
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.92);
 }
 
-dialog.gallery-lightbox[open]:where(:not([data-closing])) {
+.eden-lightbox .yarl__thumbnails_thumbnail {
+  opacity: 0.45;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.eden-lightbox .yarl__thumbnails_thumbnail:hover,
+.eden-lightbox .yarl__thumbnails_thumbnail_active {
   opacity: 1;
 }
 
-@starting-style {
-  dialog.gallery-lightbox[open]:where(:not([data-closing])) {
-    opacity: 0;
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  dialog.gallery-lightbox[open]:where(:not([data-closing])) {
-    transform: scale(1);
-  }
-
-  @starting-style {
-    dialog.gallery-lightbox[open]:where(:not([data-closing])) {
-      transform: scale(0.98);
-    }
-  }
-}
-
-dialog.gallery-lightbox::backdrop {
+.eden-lightbox-section-pill {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  pointer-events: none;
+  max-width: min(52vw, 320px);
   overflow: hidden;
-  overscroll-behavior: contain;
-  background-color: rgb(11 10 9 / 0);
-  transition-property: background-color, display, overlay;
-  transition-duration: 0.22s;
-  transition-timing-function: ease-out;
-  transition-behavior: allow-discrete;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.85);
+  padding: 5px 14px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
 }
 
-dialog.gallery-lightbox[open]:where(:not([data-closing]))::backdrop {
-  background-color: rgb(11 10 9 / 0.96);
-}
-
-@starting-style {
-  dialog.gallery-lightbox[open]:where(:not([data-closing]))::backdrop {
-    background-color: rgb(11 10 9 / 0);
+@media (max-width: 639px) {
+  .eden-lightbox-section-pill {
+    display: none;
   }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  dialog.gallery-lightbox,
-  dialog.gallery-lightbox::backdrop {
-    transition-duration: 0.1s;
+  .eden-lightbox .yarl__navigation_prev,
+  .eden-lightbox .yarl__navigation_next {
+    display: none;
   }
-}
-
-.lightbox-filmstrip {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-
-.lightbox-filmstrip::-webkit-scrollbar {
-  display: none;
 }
