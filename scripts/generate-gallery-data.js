@@ -35,6 +35,7 @@ const gallerySectionConfig = [
       87,  // Rear twilight view highlighting pool and warm windows
       1,   // Exterior daytime view of grand front entrance (autumn foliage)
       86,  // High-angle view of estate nestled in red/orange autumn foliage
+      131, // High-altitude peak-autumn aerial of estate, pool, two ponds, and tennis court
       113, // Resort-style pool patio with circular hot tub at dusk
       88,  // Pool patio wicker furniture with royal blue cushions
       69,  // Stone pool patio wicker lounge with dark red cushions
@@ -42,6 +43,7 @@ const gallerySectionConfig = [
       58,  // Spring-fed pond with pink/purple wildflowers, estate in background
       108, // Sun-drenched spring-fed pond, boulders, tall grasses
       117, // Wide lakeside reflection of estate in spring-fed pond
+      132, // Autumn spring-fed pond with golden reeds and Green Mountain backdrop
       110, // Landscaped stone steps leading up terraced lawn
       118, // Golden-hour close-up of copper giraffe sculptures in bloom
       119, // Ornate cherub rose urns in lush garden terrace
@@ -134,6 +136,7 @@ const gallerySectionConfig = [
       91,  // Person soaking in winter steaming hot tub looking at golden sun
       92,  // Steaming outdoor hot tub in winter snow landscape
       32,  // Roaring outdoor campfire/fire pit with roasting marshmallows
+      134, // Sunlit golden autumn woodland hiking trail and timber footbridge
       95,  // Traditional horse-drawn red sleigh ride across snow field
       94,  // Four guests cross-country skiing along snow-covered forest path
       61,  // Guest cross-country skiing under warm winter golden hour sunset
@@ -147,6 +150,8 @@ const gallerySectionConfig = [
       21,  // Indoor portrait of bride standing next to console table
       84,  // Rustic wooden chapel in snowy pine forest with sun rays
       63,  // Magical winter night snow-laden pine forest under starry night sky
+      133, // Scenic Stowe countryside pond, pasture, and misty autumn mountains
+      135, // Iconic Stowe village church steeple in peak autumn foliage
       81  // Serene winter landscape, snow stream, classic white church steeple
     ],
   },

@@ -9,6 +9,7 @@
       87,
       1,
       86,
+      131,
       113,
       88,
       69,
@@ -16,6 +17,7 @@
       58,
       108,
       117,
+      132,
       110,
       118,
       119,
@@ -69,6 +71,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1200,
         "height": 1200
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/131@1200w.webp",
+        "alt": "High-altitude autumn aerial view of Eden: The Lemelson Estate surrounded by vivid crimson, gold, and amber Vermont foliage, showcasing the illuminated main residence, circular driveway, heated pool patio, two spring-fed ponds, and private tennis court. [Season: Autumn] [Lighting: Golden hour afternoon light] [Content: Autumn aerial view, estate grounds, swimming pool, two ponds, tennis court, fall foliage]",
+        "srcset": "/gallery/Eden-Site%20Photos/131@400w.webp 400w, /gallery/Eden-Site%20Photos/131@800w.webp 800w, /gallery/Eden-Site%20Photos/131@1200w.webp 1200w, /gallery/Eden-Site%20Photos/131@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/131@400w.avif 400w, /gallery/Eden-Site%20Photos/131@800w.avif 800w, /gallery/Eden-Site%20Photos/131@1200w.avif 1200w, /gallery/Eden-Site%20Photos/131@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1484,
+        "height": 1060
       },
       {
         "src": "/gallery/Eden-Site%20Photos/113@1200w.webp",
@@ -129,6 +140,15 @@
         "alt": "Wide lakeside view of Eden: The Lemelson Estate reflected in the calm spring-fed pond, framed by lush summer trees, manicured lawns, and a bright blue sky with soft clouds. [Season: Summer] [Lighting: Bright daylight] [Content: Estate exterior, pond reflection, summer lawn, gardens]",
         "srcset": "/gallery/Eden-Site%20Photos/117@400w.webp 400w, /gallery/Eden-Site%20Photos/117@800w.webp 800w, /gallery/Eden-Site%20Photos/117@1200w.webp 1200w, /gallery/Eden-Site%20Photos/117@1600w.webp 1600w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/117@400w.avif 400w, /gallery/Eden-Site%20Photos/117@800w.avif 800w, /gallery/Eden-Site%20Photos/117@1200w.avif 1200w, /gallery/Eden-Site%20Photos/117@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/132@1200w.webp",
+        "alt": "Crisp autumn view across the estate's spring-fed pond framed by golden reeds, manicured green lawn, peak fall foliage, and the Green Mountains beneath wispy blue skies. [Season: Autumn] [Lighting: Crisp bright daylight] [Content: Autumn pond, ornamental reeds, fall foliage, Green Mountain vista]",
+        "srcset": "/gallery/Eden-Site%20Photos/132@400w.webp 400w, /gallery/Eden-Site%20Photos/132@800w.webp 800w, /gallery/Eden-Site%20Photos/132@1200w.webp 1200w, /gallery/Eden-Site%20Photos/132@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/132@400w.avif 400w, /gallery/Eden-Site%20Photos/132@800w.avif 800w, /gallery/Eden-Site%20Photos/132@1200w.avif 1200w, /gallery/Eden-Site%20Photos/132@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1448,
         "height": 1086
@@ -658,6 +678,7 @@
       91,
       92,
       32,
+      134,
       95,
       94,
       61,
@@ -671,6 +692,8 @@
       21,
       84,
       63,
+      133,
+      135,
       81
     ],
     "images": [
@@ -754,6 +777,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1254,
         "height": 1254
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/134@1200w.webp",
+        "alt": "Sunlit Vermont woodland hiking trail winding past mossy tree trunks, fallen autumn leaves, and a rustic timber footbridge beneath dappled golden sunbeams. [Season: Autumn] [Lighting: Warm dappled forest sunlight] [Content: Woodland trail, autumn hiking, footbridge, Vermont forest]",
+        "srcset": "/gallery/Eden-Site%20Photos/134@400w.webp 400w, /gallery/Eden-Site%20Photos/134@800w.webp 800w, /gallery/Eden-Site%20Photos/134@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/134@400w.avif 400w, /gallery/Eden-Site%20Photos/134@800w.avif 800w, /gallery/Eden-Site%20Photos/134@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/95@1200w.webp",
@@ -871,6 +903,24 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1264,
         "height": 848
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/133@1200w.webp",
+        "alt": "Scenic Stowe countryside pasture and tranquil pond with morning valley mist rising along the autumn-colored Green Mountain ridge under clear blue skies. [Season: Autumn] [Lighting: Bright crisp morning daylight] [Content: Vermont countryside, valley mist, autumn foliage, mountain vista]",
+        "srcset": "/gallery/Eden-Site%20Photos/133@400w.webp 400w, /gallery/Eden-Site%20Photos/133@800w.webp 800w, /gallery/Eden-Site%20Photos/133@1200w.webp 1200w, /gallery/Eden-Site%20Photos/133@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/133@400w.avif 400w, /gallery/Eden-Site%20Photos/133@800w.avif 800w, /gallery/Eden-Site%20Photos/133@1200w.avif 1200w, /gallery/Eden-Site%20Photos/133@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/135@1200w.webp",
+        "alt": "Iconic Stowe village white church steeple rising above brilliant red, orange, and gold peak-foliage hillsides beneath a crisp blue autumn sky. [Season: Autumn] [Lighting: Bright crisp daylight] [Content: Stowe village, church steeple, peak autumn foliage, Vermont landscape]",
+        "srcset": "/gallery/Eden-Site%20Photos/135@400w.webp 400w, /gallery/Eden-Site%20Photos/135@800w.webp 800w, /gallery/Eden-Site%20Photos/135@1200w.webp 1200w, /gallery/Eden-Site%20Photos/135@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/135@400w.avif 400w, /gallery/Eden-Site%20Photos/135@800w.avif 800w, /gallery/Eden-Site%20Photos/135@1200w.avif 1200w, /gallery/Eden-Site%20Photos/135@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/81@1200w.webp",
