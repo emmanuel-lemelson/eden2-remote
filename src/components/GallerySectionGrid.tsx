@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import type { ReactNode } from "react";
 import { GalleryImage } from "@/components/GalleryImage";
+import { GalleryLightbox, type LightboxPhoto } from "@/components/GalleryLightbox";
 import type { GallerySection } from "@/types/gallery";
 
 /**
@@ -164,9 +165,11 @@ function balanceColumns(ratios: number[], count: number): ColumnLayout {
 function BalancedMasonry({
   section,
   sectionStartIndex,
+  onSelectPhoto,
 }: {
   section: GallerySection;
   sectionStartIndex: number;
+  onSelectPhoto: (index: number) => void;
 }) {
   const columnCount = useColumnCount();
   const ratios = useMemo(
@@ -190,9 +193,12 @@ function BalancedMasonry({
             const tileRatio = ratios[i] * column.scale;
 
             return (
-              <div
+              <button
                 key={`${section.title}-${image.src}`}
-                className="group relative overflow-hidden rounded-xl bg-[rgba(248,243,234,0.85)] sm:rounded-2xl"
+                type="button"
+                onClick={() => onSelectPhoto(absoluteIndex)}
+                aria-label={`View full photo ${i + 1} of ${section.images.length} in ${section.title}`}
+                className="group relative block w-full cursor-zoom-in overflow-hidden rounded-xl border-0 bg-[rgba(248,243,234,0.85)] p-0 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 sm:rounded-2xl"
                 style={{ aspectRatio: `1 / ${tileRatio}`, flexGrow: tileRatio }}
               >
                 <GalleryImage
@@ -204,10 +210,10 @@ function BalancedMasonry({
                   height={image.height}
                   sizes="(min-width: 1024px) 360px, 50vw"
                   index={absoluteIndex}
-                  className="pointer-events-none absolute inset-0 !h-full"
+                  className="pointer-events-none absolute inset-0 !h-full transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
-                <div className="pointer-events-none absolute inset-0 z-10 bg-black/0 transition-colors duration-300 group-hover:bg-black/5" />
-              </div>
+                <div className="pointer-events-none absolute inset-0 z-10 bg-black/0 transition-colors duration-300 group-hover:bg-black/10" />
+              </button>
             );
           })}
         </div>
@@ -237,6 +243,23 @@ function BalancedMasonry({
 }
 
 export function GallerySectionGrid({ sections }: Props) {
+  const [activePhotoIndex, setActivePhotoIndex] = useState<number | null>(null);
+
+  const allPhotos = useMemo<LightboxPhoto[]>(
+    () =>
+      sections.flatMap((section) =>
+        section.images.map((img) => ({
+          ...img,
+          sectionTitle: section.title,
+          resolvedAlt:
+            img.alt && img.alt !== "Eden Estate gallery image"
+              ? img.alt
+              : `${section.title} at Eden Estate`,
+        })),
+      ),
+    [sections],
+  );
+
   // Dynamic layout renderer based on image counts to ensure visual balance
   function renderSectionPhotos(section: GallerySection, sectionStartIndex: number) {
     const images = section.images;
@@ -255,8 +278,11 @@ export function GallerySectionGrid({ sections }: Props) {
 
       return (
         <div className="w-full flex justify-center">
-          <div
-            className="group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300 w-full"
+          <button
+            type="button"
+            onClick={() => setActivePhotoIndex(absoluteIndex)}
+            aria-label={`View full photo in ${section.title}`}
+            className="group relative block cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 w-full"
             style={{ maxWidth: isPortrait ? "420px" : "1000px" }}
           >
             <div className={aspectClass}>
@@ -269,12 +295,12 @@ export function GallerySectionGrid({ sections }: Props) {
                 height={img.height}
                 sizes={isPortrait ? "(min-width: 768px) 33vw, 100vw" : "(min-width: 1024px) 70vw, 100vw"}
                 index={absoluteIndex}
-                className="absolute inset-0 h-full w-full object-cover"
+                className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
               />
             </div>
-            <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+            <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
             <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-          </div>
+          </button>
         </div>
       );
     }
@@ -298,10 +324,13 @@ export function GallerySectionGrid({ sections }: Props) {
             {[
               { img: img1, abs: abs1, alt: alt1 },
               { img: img2, abs: abs2, alt: alt2 },
-            ].map(({ img, abs, alt }) => (
-              <div
+            ].map(({ img, abs, alt }, idx) => (
+              <button
                 key={img.src}
-                className="group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300"
+                type="button"
+                onClick={() => setActivePhotoIndex(abs)}
+                aria-label={`View full photo ${idx + 1} of 2 in ${section.title}`}
+                className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
               >
                 <div className="relative aspect-[3/4] w-full overflow-hidden">
                   <GalleryImage
@@ -313,12 +342,12 @@ export function GallerySectionGrid({ sections }: Props) {
                     height={img.height}
                     sizes="(min-width: 768px) 33vw, 50vw"
                     index={abs}
-                    className="absolute inset-0 h-full w-full object-cover"
+                    className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                   />
                 </div>
-                <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+                <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
                 <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-              </div>
+              </button>
             ))}
           </div>
         );
@@ -329,10 +358,13 @@ export function GallerySectionGrid({ sections }: Props) {
             {[
               { img: img1, abs: abs1, alt: alt1 },
               { img: img2, abs: abs2, alt: alt2 },
-            ].map(({ img, abs, alt }) => (
-              <div
+            ].map(({ img, abs, alt }, idx) => (
+              <button
                 key={img.src}
-                className="group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300"
+                type="button"
+                onClick={() => setActivePhotoIndex(abs)}
+                aria-label={`View full photo ${idx + 1} of 2 in ${section.title}`}
+                className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
               >
                 <div className="relative aspect-[3/2] w-full overflow-hidden">
                   <GalleryImage
@@ -344,22 +376,27 @@ export function GallerySectionGrid({ sections }: Props) {
                     height={img.height}
                     sizes="(min-width: 768px) 40vw, 100vw"
                     index={abs}
-                    className="absolute inset-0 h-full w-full object-cover"
+                    className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                   />
                 </div>
-                <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+                <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
                 <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-              </div>
+              </button>
             ))}
           </div>
         );
       } else {
         // Mixed (1 Landscape, 1 Portrait): Asymmetric alignment with identical boundary heights
+        const landscapeAbs = isPort1 ? abs2 : abs1;
+        const portraitAbs = isPort1 ? abs1 : abs2;
         return (
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6 max-w-5xl mx-auto">
             {/* Landscape photo (takes 3/5 width) */}
-            <div
-              className="md:col-span-3 group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300 h-[320px] sm:h-[400px] md:h-[460px]"
+            <button
+              type="button"
+              onClick={() => setActivePhotoIndex(landscapeAbs)}
+              aria-label={`View full landscape photo in ${section.title}`}
+              className="md:col-span-3 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[320px] sm:h-[400px] md:h-[460px]"
             >
               <div className="relative h-full w-full overflow-hidden">
                 <GalleryImage
@@ -370,16 +407,19 @@ export function GallerySectionGrid({ sections }: Props) {
                   width={isPort1 ? img2.width : img1.width}
                   height={isPort1 ? img2.height : img1.height}
                   sizes="(min-width: 768px) 50vw, 100vw"
-                  index={isPort1 ? abs2 : abs1}
-                  className="absolute inset-0 h-full w-full object-cover"
+                  index={landscapeAbs}
+                  className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
               </div>
-              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
               <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-            </div>
+            </button>
             {/* Portrait photo (takes 2/5 width) */}
-            <div
-              className="md:col-span-2 group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300 h-[320px] sm:h-[400px] md:h-[460px]"
+            <button
+              type="button"
+              onClick={() => setActivePhotoIndex(portraitAbs)}
+              aria-label={`View full portrait photo in ${section.title}`}
+              className="md:col-span-2 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[320px] sm:h-[400px] md:h-[460px]"
             >
               <div className="relative h-full w-full overflow-hidden">
                 <GalleryImage
@@ -390,13 +430,13 @@ export function GallerySectionGrid({ sections }: Props) {
                   width={isPort1 ? img1.width : img2.width}
                   height={isPort1 ? img1.height : img2.height}
                   sizes="(min-width: 768px) 35vw, 100vw"
-                  index={isPort1 ? abs1 : abs2}
-                  className="absolute inset-0 h-full w-full object-cover"
+                  index={portraitAbs}
+                  className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
               </div>
-              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
               <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-            </div>
+            </button>
           </div>
         );
       }
@@ -413,9 +453,12 @@ export function GallerySectionGrid({ sections }: Props) {
             {images.map((img, idx) => {
               const absoluteIndex = sectionStartIndex + idx;
               return (
-                <div
+                <button
                   key={img.src}
-                  className="group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300"
+                  type="button"
+                  onClick={() => setActivePhotoIndex(absoluteIndex)}
+                  aria-label={`View full photo ${idx + 1} of 3 in ${section.title}`}
+                  className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
                 >
                   <div className="relative aspect-[3/4] w-full overflow-hidden">
                     <GalleryImage
@@ -427,12 +470,12 @@ export function GallerySectionGrid({ sections }: Props) {
                       height={img.height}
                       sizes="(min-width: 768px) 30vw, 100vw"
                       index={absoluteIndex}
-                      className="absolute inset-0 h-full w-full object-cover"
+                      className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                     />
                   </div>
-                  <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+                  <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
                   <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-                </div>
+                </button>
               );
             })}
           </div>
@@ -462,8 +505,11 @@ export function GallerySectionGrid({ sections }: Props) {
         return (
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto items-stretch">
             {/* Left featured large horizontal banner */}
-            <div
-              className="md:col-span-8 group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300 h-[320px] sm:h-[450px] md:h-[500px]"
+            <button
+              type="button"
+              onClick={() => setActivePhotoIndex(featuredAbs)}
+              aria-label={`View full featured photo in ${section.title}`}
+              className="md:col-span-8 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[320px] sm:h-[450px] md:h-[500px]"
             >
               <div className="relative h-full w-full overflow-hidden">
                 <GalleryImage
@@ -475,21 +521,24 @@ export function GallerySectionGrid({ sections }: Props) {
                   height={featuredImage.height}
                   sizes="(min-width: 1024px) 50vw, (min-width: 768px) 66vw, 100vw"
                   index={featuredAbs}
-                  className="absolute inset-0 h-full w-full object-cover"
+                  className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                 />
               </div>
-              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+              <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
               <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/25 via-transparent to-black/5 opacity-35" />
-            </div>
+            </button>
 
             {/* Right stacked dual column */}
             <div className="md:col-span-4 flex flex-col justify-between gap-6 md:h-[500px]">
               {remainingImages.map((img, idx) => {
                 const absoluteIndex = remainingAbs[idx];
                 return (
-                  <div
+                  <button
                     key={img.src}
-                    className="flex-1 group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300 h-[200px] md:h-[238px]"
+                    type="button"
+                    onClick={() => setActivePhotoIndex(absoluteIndex)}
+                    aria-label={`View full photo ${idx + 2} of 3 in ${section.title}`}
+                    className="flex-1 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[200px] md:h-[238px]"
                   >
                     <div className="relative h-full w-full overflow-hidden">
                       <GalleryImage
@@ -501,12 +550,12 @@ export function GallerySectionGrid({ sections }: Props) {
                         height={img.height}
                         sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 100vw"
                         index={absoluteIndex}
-                        className="absolute inset-0 h-full w-full object-cover"
+                        className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                       />
                     </div>
-                    <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+                    <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
                     <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-                  </div>
+                  </button>
                 );
               })}
             </div>
@@ -539,8 +588,11 @@ export function GallerySectionGrid({ sections }: Props) {
       return (
         <div className="space-y-6 max-w-6xl mx-auto">
           {/* Top wide horizontal collage hero */}
-          <div
-            className="group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300"
+          <button
+            type="button"
+            onClick={() => setActivePhotoIndex(featuredAbs)}
+            aria-label={`View full featured photo in ${section.title}`}
+            className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
           >
             <div className="relative aspect-[16/9] md:aspect-[16/8] w-full overflow-hidden">
               <GalleryImage
@@ -552,21 +604,24 @@ export function GallerySectionGrid({ sections }: Props) {
                 height={featuredImage.height}
                 sizes="(min-width: 1024px) 70vw, 100vw"
                 index={featuredAbs}
-                className="absolute inset-0 h-full w-full object-cover"
+                className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
               />
             </div>
-            <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+            <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
             <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/25 via-transparent to-black/5 opacity-35" />
-          </div>
+          </button>
 
           {/* Bottom aligned triple grid row */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {remainingImages.map((img, idx) => {
               const absoluteIndex = remainingAbs[idx];
               return (
-                <div
+                <button
                   key={img.src}
-                  className="group relative overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] shadow-sm transition-all duration-300"
+                  type="button"
+                  onClick={() => setActivePhotoIndex(absoluteIndex)}
+                  aria-label={`View full photo ${idx + 2} of 4 in ${section.title}`}
+                  className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
                 >
                   <div className="relative aspect-[3/2] w-full overflow-hidden">
                     <GalleryImage
@@ -578,12 +633,12 @@ export function GallerySectionGrid({ sections }: Props) {
                       height={img.height}
                       sizes="(min-width: 768px) 30vw, 100vw"
                       index={absoluteIndex}
-                      className="absolute inset-0 h-full w-full object-cover"
+                      className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                     />
                   </div>
-                  <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/5 z-10 pointer-events-none" />
+                  <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/10 z-10 pointer-events-none" />
                   <span className="pointer-events-none absolute inset-0 z-[1] bg-gradient-to-t from-black/20 via-transparent to-black/5 opacity-30" />
-                </div>
+                </button>
               );
             })}
           </div>
@@ -592,33 +647,48 @@ export function GallerySectionGrid({ sections }: Props) {
     }
 
     // 5+ Photos: balanced equal-height columns
-    return <BalancedMasonry section={section} sectionStartIndex={sectionStartIndex} />;
+    return (
+      <BalancedMasonry
+        section={section}
+        sectionStartIndex={sectionStartIndex}
+        onSelectPhoto={setActivePhotoIndex}
+      />
+    );
   }
 
   let runningImageIndex = 0;
 
   return (
-    <div className="lux-container space-y-12 md:space-y-16">
-      {sections.map((section) => {
-        const sectionStartIndex = runningImageIndex;
-        runningImageIndex += section.images.length;
+    <>
+      <div className="lux-container space-y-12 md:space-y-16">
+        {sections.map((section) => {
+          const sectionStartIndex = runningImageIndex;
+          runningImageIndex += section.images.length;
 
-        return (
-          <article key={section.title} className="space-y-8">
-            {/* Editorial Header info for Section */}
-            <div className="border-b border-stone-200/80 pb-4 mb-6">
-              <h3 className="text-2xl font-serif tracking-tight text-stone-900 font-medium">
-                {section.title}
-              </h3>
-            </div>
+          return (
+            <article key={section.title} className="space-y-8">
+              {/* Editorial Header info for Section */}
+              <div className="border-b border-stone-200/80 pb-4 mb-6">
+                <h3 className="text-2xl font-serif tracking-tight text-stone-900 font-medium">
+                  {section.title}
+                </h3>
+              </div>
 
-            {/* Render conditional photos layout */}
-            <FadeInWrapper>
-              {renderSectionPhotos(section, sectionStartIndex)}
-            </FadeInWrapper>
-          </article>
-        );
-      })}
-    </div>
+              {/* Render conditional photos layout */}
+              <FadeInWrapper>
+                {renderSectionPhotos(section, sectionStartIndex)}
+              </FadeInWrapper>
+            </article>
+          );
+        })}
+      </div>
+
+      <GalleryLightbox
+        photos={allPhotos}
+        activeIndex={activePhotoIndex}
+        onChangeIndex={setActivePhotoIndex}
+        onClose={() => setActivePhotoIndex(null)}
+      />
+    </>
   );
 }
