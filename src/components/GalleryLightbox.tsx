@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import Lightbox, { type SlideImage } from "yet-another-react-lightbox";
 import Counter from "yet-another-react-lightbox/plugins/counter";
 import Thumbnails from "yet-another-react-lightbox/plugins/thumbnails";
+import Zoom from "yet-another-react-lightbox/plugins/zoom";
 import "yet-another-react-lightbox/styles.css";
 import "yet-another-react-lightbox/plugins/counter.css";
 import "yet-another-react-lightbox/plugins/thumbnails.css";
@@ -100,7 +101,7 @@ export function GalleryLightbox({
       close={onClose}
       index={activeIndex ?? 0}
       slides={slides}
-      plugins={[Thumbnails, Counter]}
+      plugins={[Zoom, Thumbnails, Counter]}
       on={{
         view: ({ index }) => {
           if (activeIndex !== null && index !== activeIndex) {
@@ -119,6 +120,13 @@ export function GalleryLightbox({
         closeOnPullDown: true,
         closeOnEscape: true,
         aria: true,
+      }}
+      zoom={{
+        maxZoomPixelRatio: 2,
+        zoomInMultiplier: 2,
+        doubleClickMaxStops: 2,
+        scrollToZoom: false,
+        pinchZoomV4: true,
       }}
       thumbnails={{
         position: "bottom",
@@ -141,6 +149,7 @@ export function GalleryLightbox({
         },
       }}
       render={{
+        buttonZoom: () => null,
         controls: () =>
           currentSection ? (
             <div className="eden-lightbox-section-pill" aria-live="polite">
