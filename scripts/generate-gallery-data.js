@@ -30,22 +30,27 @@ const gallerySectionConfig = [
     description: "Aerial views, private tennis court, spring-fed ponds, manicured gardens, and the swimming pool.",
     directory: "Eden-Site Photos",
     photos: [
-      2,   // High-altitude aerial view of pool and residence at sunset (Cover Shot)
+      // Hero Row (Winter-First + Signature Aerial):
       78,  // Winter night-time view of rear facade illuminated
       68,  // Wide winter exterior elevation under clear blue sky
-      3,   // High-angle aerial of front entrance approach at dusk
-      87,  // Rear twilight view highlighting pool and warm windows
-      1,   // Exterior daytime view of grand front entrance (autumn foliage)
+      2,   // High-altitude aerial view of pool and residence at sunset (Cover Shot)
+      // Autumn Showcase Band:
       86,  // High-angle view of estate nestled in red/orange autumn foliage
       131, // High-altitude peak-autumn aerial of estate, pool, two ponds, and tennis court
+      1,   // Exterior daytime view of grand front entrance (autumn foliage)
+      // Twilight & Resort Pool/Tennis Amenities:
+      3,   // High-angle aerial of front entrance approach at dusk
+      87,  // Rear twilight view highlighting pool and warm windows
       113, // Resort-style pool patio with circular hot tub at dusk
       88,  // Pool patio wicker furniture with royal blue cushions
       69,  // Stone pool patio wicker lounge with dark red cushions
       111, // Outdoor dining table next to private tennis court
+      // Spring-Fed Ponds (Summer -> Autumn):
       58,  // Spring-fed pond with pink/purple wildflowers, estate in background
-      108, // Sun-drenched spring-fed pond, boulders, tall grasses
       117, // Wide lakeside reflection of estate in spring-fed pond
+      108, // Sun-drenched spring-fed pond, boulders, tall grasses
       132, // Autumn spring-fed pond with golden reeds and Green Mountain backdrop
+      // Manicured Gardens & Sculptures Finale:
       110, // Landscaped stone steps leading up terraced lawn
       118, // Golden-hour close-up of copper giraffe sculptures in bloom
       119, // Ornate cherub rose urns in lush garden terrace
@@ -58,21 +63,25 @@ const gallerySectionConfig = [
     description: "The Great Room, stone fireplaces, sunroom, and library workspaces.",
     directory: "Eden-Site Photos",
     photos: [
+      // Hero Row (3 distinct Great Room architectural perspectives):
       98,  // Great Room panoramic showing soaring double-height ceilings, timber trusses, Chesterfield sofas (Cover)
-      99,  // Great Room showing sofas, staircase, loft walkway
       121, // Grand Great Room with balcony, staircase, Chesterfield sofas & fireplace
       4,   // Great Room looking down from loft walkway onto conversation area
-      101, // Great Room conversation seating next to grand piano and tall windows
+      // Winter Hearth, Christmas Tree & Grand Piano:
       122, // Straight-on fireside seating in Great Room with stone fireplace
-      10,  // Upper-level loft landing with dark wrought-iron chandelier
-      19,  // Silver-threaded damask sofa detail against classic white wainscoting
-      15,  // Macro detail shot of gold-leaf and silver hand-carved woodwork
-      9,   // Wood-carved stag sculpture on starburst inlaid table
+      11,  // Christmas tree glowing with warm lights next to snowy forest window
+      101, // Great Room conversation seating next to grand piano and tall windows
+      // Sunroom, Library & Loft:
       31,  // Sunroom wicker seating showing stone fireplace and lit fire
       30,  // Sunroom featuring custom wicker furniture, stone-tiled floor
       57,  // Spacious home office/library with wooden desk, stained-glass lamp
       16,  // Warm, cozy study/media room and library bookshelves
-      11   // Christmas tree glowing with warm lights next to snowy forest window
+      10,  // Upper-level loft landing with dark wrought-iron chandelier
+      99,  // Great Room showing sofas, staircase, loft walkway
+      // Craftsmanship & Decor Vignettes Finale:
+      9,   // Wood-carved stag sculpture on starburst inlaid table
+      19,  // Silver-threaded damask sofa detail against classic white wainscoting
+      15   // Macro detail shot of gold-leaf and silver hand-carved woodwork
     ],
   },
   {
@@ -80,13 +89,15 @@ const gallerySectionConfig = [
     description: "Gourmet chef's kitchen, prep kitchen, formal dining room, and breakfast nooks.",
     directory: "Eden-Site Photos",
     photos: [
+      // Hero Row (Gourmet Kitchen -> Formal Dining):
       22,  // Gourmet kitchen wide view with vaulted ceilings, island (Cover)
       24,  // Gourmet kitchen highlighting custom white cabinets, built-in ovens
       28,  // Formal Great Dining Room set for a dinner party, crystal chandelier
+      // Additional Dining & Breakfast Nooks -> Detail:
       125, // Traditional dining room with sculptural antler chandelier by bay windows
-      13,  // Dining table close-up with red wine and leather nailhead chairs
+      29,  // Breakfast nook bay windows under high octagonal wood-paneled ceiling
       17,  // Casual dining nook in bay alcove looking at spring blossoms
-      29   // Breakfast nook bay windows under high octagonal wood-paneled ceiling
+      13   // Dining table close-up with red wine and leather nailhead chairs
     ],
   },
   {
@@ -94,16 +105,19 @@ const gallerySectionConfig = [
     description: "The master suite, guest bedrooms, bunk rooms, and cozy reading alcoves.",
     directory: "Eden-Site Photos",
     photos: [
+      // Hero Row (Top 3 Suites):
       102, // Palatial Master Suite with king bed and private deck exit (Cover)
       126, // Sunlit French-inspired Master Suite bed and glass doors to deck
-      33,  // Sunlit window seat alcove in a guest bedroom (reading nook)
-      36,  // Spacious custom walk-in dressing room/closet with marble island
       37,  // Spacious guest bedroom with king bed and streaming sunbeams
+      // Guest & Family Bedrooms + Dressing Room:
       42,  // Double queen bedroom with premium white linens and wood console
       38,  // Whimsical yellow bedroom with white metal canopy four-poster queen bed
-      127, // Cozy sunlit nursery reading nook with armchair and crib
       39,  // Charming guest bedroom with twin beds and patterned quilts
       41,  // Children's bedroom with white twin bunk bed plus twin bed
+      36,  // Spacious custom walk-in dressing room/closet with marble island
+      // Cozy Nooks & Welcome Detail Finale:
+      33,  // Sunlit window seat alcove in a guest bedroom (reading nook)
+      127, // Cozy sunlit nursery reading nook with armchair and crib
       35   // Bed detail showing pillows and Mount Mansfield chocolates welcome gift
     ],
   },
@@ -112,14 +126,16 @@ const gallerySectionConfig = [
     description: "Cedar sauna, master soaking tub, en-suite bathrooms, and powder rooms.",
     directory: "Eden-Site Photos",
     photos: [
+      // Hero Row (Top 3 Signature Wellness/Spa Features):
       103, // Ensuite master bath soaking tub under sunset window (Cover)
-      105, // Master Bathroom double vanity with marble counter
       70,  // Cedar sauna close-up with warm wood and sauna accessories
+      105, // Master Bathroom double vanity with marble counter
+      // Indoor Spa, Amenities & Guest Baths:
       106, // Indoor spa area showing white soaking tub with lit candles
       53,  // Wooden spa console table with rolled towels and water bottles
       49,  // Modern bathroom double vanity with green glass vessel sinks
-      56,  // Powder room with dark wood vanity, white marble top
-      55   // Powder room with deep reddish-pink walls, antique vanity
+      55,  // Powder room with deep reddish-pink walls, antique vanity
+      56   // Powder room with dark wood vanity, white marble top
     ],
   },
   {
@@ -127,32 +143,36 @@ const gallerySectionConfig = [
     description: "Billiards game room, home gym, cross-country skiing, horse-drawn sleigh rides, and weddings.",
     directory: "Eden-Site Photos",
     photos: [
-      93,  // Downstairs family room wide view showing pool table (Cover)
+      // Chapter 1: Winter Stowe & Outdoor Experiences:
+      114, // Stowe Mountain Resort Winter Gondola with Skiers
+      92,  // Steaming outdoor hot tub in winter snow landscape
+      95,  // Traditional horse-drawn red sleigh ride across snow field
+      91,  // Person soaking in winter steaming hot tub looking at golden sun
+      61,  // Guest cross-country skiing under warm winter golden hour sunset
+      94,  // Four guests cross-country skiing along snow-covered forest path
+      62,  // Parent pulling two kids on a sled down a snowy slope
+      32,  // Roaring outdoor campfire/fire pit with roasting marshmallows
+      // Chapter 2: Private Estate Recreation & Summer Hot Tub:
       130, // Lower-level billiards and media lounge framed behind pool table
+      93,  // Downstairs family room wide view showing pool table
       18,  // Downstairs family and recreation room with lit fireplace
       71,  // Recreation room with wooden foosball table
       96,  // Professional home gym/fitness center fully equipped
       90,  // Bubbling outdoor hot tub steaming in summer next to pond
-      91,  // Person soaking in winter steaming hot tub looking at golden sun
-      92,  // Steaming outdoor hot tub in winter snow landscape
-      32,  // Roaring outdoor campfire/fire pit with roasting marshmallows
+      // Chapter 3: Stowe Nature, Chapel & Village Across Seasons:
       134, // Sunlit golden autumn woodland hiking trail and timber footbridge
-      95,  // Traditional horse-drawn red sleigh ride across snow field
-      94,  // Four guests cross-country skiing along snow-covered forest path
-      61,  // Guest cross-country skiing under warm winter golden hour sunset
-      62,  // Parent pulling two kids on a sled down a snowy slope
-      114, // Stowe Mountain Resort Winter Gondola with Skiers
+      135, // Iconic Stowe village church steeple in peak autumn foliage
+      81,  // Serene winter landscape, snow stream, classic white church steeple
+      133, // Scenic Stowe countryside pond, pasture, and misty autumn mountains
+      84,  // Rustic wooden chapel in snowy pine forest with sun rays
+      63,  // Magical winter night snow-laden pine forest under starry night sky
+      // Chapter 4: Private Estate Weddings Finale:
       83,  // Bride and groom embracing in snow courtyard of estate
       82,  // Winter bride in white wedding gown and white fur wrap
       14,  // Indoor portrait of bride and groom on grand wooden staircase
       115, // Solo bride in lace wedding gown with cathedral veil on grand staircase
       116, // Back view of bride in ivory open-back gown descending grand curved staircase
-      21,  // Indoor portrait of bride standing next to console table
-      84,  // Rustic wooden chapel in snowy pine forest with sun rays
-      63,  // Magical winter night snow-laden pine forest under starry night sky
-      133, // Scenic Stowe countryside pond, pasture, and misty autumn mountains
-      135, // Iconic Stowe village church steeple in peak autumn foliage
-      81  // Serene winter landscape, snow stream, classic white church steeple
+      21   // Indoor portrait of bride standing next to console table
     ],
   },
 ];

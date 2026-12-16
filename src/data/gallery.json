@@ -4,21 +4,21 @@
     "description": "Aerial views, private tennis court, spring-fed ponds, manicured gardens, and the swimming pool.",
     "directory": "Eden-Site Photos",
     "photos": [
-      2,
       78,
       68,
-      3,
-      87,
-      1,
+      2,
       86,
       131,
+      1,
+      3,
+      87,
       113,
       88,
       69,
       111,
       58,
-      108,
       117,
+      108,
       132,
       110,
       118,
@@ -27,15 +27,6 @@
       120
     ],
     "images": [
-      {
-        "src": "/gallery/enhanced/2@1200w.webp",
-        "alt": "Breathtaking high-altitude sunset aerial view of the entire luxury estate. Showcases the main residence with slate roofs, the stone patio with a sparkling rectangular pool, circular hot tub, and lawn seating. A circular spring-fed pond and private tennis court are visible, surrounded by lush lawns and evergreen forests, set against distant mountains under a dramatic pink-orange sunset sky. [Season: Summer] [Lighting: Warm sunset, golden hour] [Content: Aerial view, swimming pool patio, hot tub, pond, tennis court, mountain landscape exterior]",
-        "srcset": "/gallery/enhanced/2@400w.webp 400w, /gallery/enhanced/2@800w.webp 800w, /gallery/enhanced/2@1200w.webp 1200w, /gallery/enhanced/2@1600w.webp 1600w, /gallery/enhanced/2@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/2@400w.avif 400w, /gallery/enhanced/2@800w.avif 800w, /gallery/enhanced/2@1200w.avif 1200w, /gallery/enhanced/2@1600w.avif 1600w, /gallery/enhanced/2@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
-      },
       {
         "src": "/gallery/enhanced/78@1200w.webp",
         "alt": "A breathtaking winter night-time view of the estate's rear facade, fully illuminated with warm interior lights that glow through the windows. The courtyard is covered in deep white snow, and a snowy driveway curves towards the house. [Season: Winter] [Lighting: Warm interior lighting contrasting with the cool blue tones of a winter night] [Content: Winter night exterior, illuminated house, snow driveway]",
@@ -55,31 +46,13 @@
         "height": 1600
       },
       {
-        "src": "/gallery/enhanced/3@1200w.webp",
-        "alt": "High-angle aerial view of the estate's front approach at dusk. Shows the circular gravel driveway with a central landscaped roundabout containing a mature tree, the front facade of the light-beige house with circular window accents, and a tennis court in the background, set against soft yellow-orange twilight mountains and green forests. [Season: Summer] [Lighting: Warm twilight, golden hour] [Content: Aerial view, front entrance, circular driveway, tennis court, landscape exterior]",
-        "srcset": "/gallery/enhanced/3@400w.webp 400w, /gallery/enhanced/3@800w.webp 800w, /gallery/enhanced/3@1200w.webp 1200w, /gallery/enhanced/3@1600w.webp 1600w, /gallery/enhanced/3@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/3@400w.avif 400w, /gallery/enhanced/3@800w.avif 800w, /gallery/enhanced/3@1200w.avif 1200w, /gallery/enhanced/3@1600w.avif 1600w, /gallery/enhanced/3@2000w.avif 2000w",
+        "src": "/gallery/enhanced/2@1200w.webp",
+        "alt": "Breathtaking high-altitude sunset aerial view of the entire luxury estate. Showcases the main residence with slate roofs, the stone patio with a sparkling rectangular pool, circular hot tub, and lawn seating. A circular spring-fed pond and private tennis court are visible, surrounded by lush lawns and evergreen forests, set against distant mountains under a dramatic pink-orange sunset sky. [Season: Summer] [Lighting: Warm sunset, golden hour] [Content: Aerial view, swimming pool patio, hot tub, pond, tennis court, mountain landscape exterior]",
+        "srcset": "/gallery/enhanced/2@400w.webp 400w, /gallery/enhanced/2@800w.webp 800w, /gallery/enhanced/2@1200w.webp 1200w, /gallery/enhanced/2@1600w.webp 1600w, /gallery/enhanced/2@2000w.webp 2000w",
+        "avifSrcset": "/gallery/enhanced/2@400w.avif 400w, /gallery/enhanced/2@800w.avif 800w, /gallery/enhanced/2@1200w.avif 1200w, /gallery/enhanced/2@1600w.avif 1600w, /gallery/enhanced/2@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 2400,
         "height": 1600
-      },
-      {
-        "src": "/gallery/enhanced/87@1200w.webp",
-        "alt": "Dusk/twilight view of the rear of the estate house, highlighting the glowing warm windows. In the foreground is a stone-paved patio with blue lounge chairs next to a swimming pool, surrounded by green lawns and trees. [Season: Summer] [Lighting: Warm twilight / dusk] [Content: Backyard elevation, swimming pool, stone patio, twilight exterior]",
-        "srcset": "/gallery/enhanced/87@400w.webp 400w, /gallery/enhanced/87@800w.webp 800w, /gallery/enhanced/87@1200w.webp 1200w, /gallery/enhanced/87@1600w.webp 1600w, /gallery/enhanced/87@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/87@400w.avif 400w, /gallery/enhanced/87@800w.avif 800w, /gallery/enhanced/87@1200w.avif 1200w, /gallery/enhanced/87@1600w.avif 1600w, /gallery/enhanced/87@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/1@1200w.webp",
-        "alt": "Exterior daytime view of the estate's grand front entrance. Features stone columns, robust timber framing, a round architectural window, and a unique circular copper-domed wing. Bright autumn foliage with yellow-orange leaves frames the house under a clear, bright blue sky with sharp daylight casting distinct shadows. [Season: Autumn] [Lighting: Bright, direct daylight] [Content: Front elevation, circular driveway, landscaping, stone masonry, architectural exterior]",
-        "srcset": "/gallery/Eden-Site%20Photos/1@400w.webp 400w, /gallery/Eden-Site%20Photos/1@800w.webp 800w, /gallery/Eden-Site%20Photos/1@1200w.webp 1200w, /gallery/Eden-Site%20Photos/1@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/1@400w.avif 400w, /gallery/Eden-Site%20Photos/1@800w.avif 800w, /gallery/Eden-Site%20Photos/1@1200w.avif 1200w, /gallery/Eden-Site%20Photos/1@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1448,
-        "height": 1086
       },
       {
         "src": "/gallery/enhanced/86@1200w.webp",
@@ -98,6 +71,33 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1484,
         "height": 1060
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/1@1200w.webp",
+        "alt": "Exterior daytime view of the estate's grand front entrance. Features stone columns, robust timber framing, a round architectural window, and a unique circular copper-domed wing. Bright autumn foliage with yellow-orange leaves frames the house under a clear, bright blue sky with sharp daylight casting distinct shadows. [Season: Autumn] [Lighting: Bright, direct daylight] [Content: Front elevation, circular driveway, landscaping, stone masonry, architectural exterior]",
+        "srcset": "/gallery/Eden-Site%20Photos/1@400w.webp 400w, /gallery/Eden-Site%20Photos/1@800w.webp 800w, /gallery/Eden-Site%20Photos/1@1200w.webp 1200w, /gallery/Eden-Site%20Photos/1@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/1@400w.avif 400w, /gallery/Eden-Site%20Photos/1@800w.avif 800w, /gallery/Eden-Site%20Photos/1@1200w.avif 1200w, /gallery/Eden-Site%20Photos/1@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "/gallery/enhanced/3@1200w.webp",
+        "alt": "High-angle aerial view of the estate's front approach at dusk. Shows the circular gravel driveway with a central landscaped roundabout containing a mature tree, the front facade of the light-beige house with circular window accents, and a tennis court in the background, set against soft yellow-orange twilight mountains and green forests. [Season: Summer] [Lighting: Warm twilight, golden hour] [Content: Aerial view, front entrance, circular driveway, tennis court, landscape exterior]",
+        "srcset": "/gallery/enhanced/3@400w.webp 400w, /gallery/enhanced/3@800w.webp 800w, /gallery/enhanced/3@1200w.webp 1200w, /gallery/enhanced/3@1600w.webp 1600w, /gallery/enhanced/3@2000w.webp 2000w",
+        "avifSrcset": "/gallery/enhanced/3@400w.avif 400w, /gallery/enhanced/3@800w.avif 800w, /gallery/enhanced/3@1200w.avif 1200w, /gallery/enhanced/3@1600w.avif 1600w, /gallery/enhanced/3@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 2400,
+        "height": 1600
+      },
+      {
+        "src": "/gallery/enhanced/87@1200w.webp",
+        "alt": "Dusk/twilight view of the rear of the estate house, highlighting the glowing warm windows. In the foreground is a stone-paved patio with blue lounge chairs next to a swimming pool, surrounded by green lawns and trees. [Season: Summer] [Lighting: Warm twilight / dusk] [Content: Backyard elevation, swimming pool, stone patio, twilight exterior]",
+        "srcset": "/gallery/enhanced/87@400w.webp 400w, /gallery/enhanced/87@800w.webp 800w, /gallery/enhanced/87@1200w.webp 1200w, /gallery/enhanced/87@1600w.webp 1600w, /gallery/enhanced/87@2000w.webp 2000w",
+        "avifSrcset": "/gallery/enhanced/87@400w.avif 400w, /gallery/enhanced/87@800w.avif 800w, /gallery/enhanced/87@1200w.avif 1200w, /gallery/enhanced/87@1600w.avif 1600w, /gallery/enhanced/87@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 2400,
+        "height": 1600
       },
       {
         "src": "/gallery/Eden-Site%20Photos/113@1200w.webp",
@@ -145,15 +145,6 @@
         "height": 1024
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/108@1200w.webp",
-        "alt": "A gorgeous, sun-drenched view of the spring-fed pond bordered by large natural boulders, tall green ornamental grass, and a green lawn. A green tennis court fence is visible in the background under bright sunshine. [Season: Summer] [Lighting: Bright, warm summer afternoon daylight] [Content: Pond landscape, boulders, ornamental grass, tennis court background]",
-        "srcset": "/gallery/Eden-Site%20Photos/108@400w.webp 400w, /gallery/Eden-Site%20Photos/108@800w.webp 800w, /gallery/Eden-Site%20Photos/108@1200w.webp 1200w, /gallery/Eden-Site%20Photos/108@1600w.webp 1600w, /gallery/Eden-Site%20Photos/108@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/108@400w.avif 400w, /gallery/Eden-Site%20Photos/108@800w.avif 800w, /gallery/Eden-Site%20Photos/108@1200w.avif 1200w, /gallery/Eden-Site%20Photos/108@1600w.avif 1600w, /gallery/Eden-Site%20Photos/108@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1920
-      },
-      {
         "src": "/gallery/Eden-Site%20Photos/117@1200w.webp",
         "alt": "Wide lakeside view of Eden: The Lemelson Estate reflected in the calm spring-fed pond, framed by lush summer trees, manicured lawns, and a bright blue sky with soft clouds. [Season: Summer] [Lighting: Bright daylight] [Content: Estate exterior, pond reflection, summer lawn, gardens]",
         "srcset": "/gallery/Eden-Site%20Photos/117@400w.webp 400w, /gallery/Eden-Site%20Photos/117@800w.webp 800w, /gallery/Eden-Site%20Photos/117@1200w.webp 1200w, /gallery/Eden-Site%20Photos/117@1600w.webp 1600w",
@@ -161,6 +152,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1448,
         "height": 1086
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/108@1200w.webp",
+        "alt": "A gorgeous, sun-drenched view of the spring-fed pond bordered by large natural boulders, tall green ornamental grass, and a green lawn. A green tennis court fence is visible in the background under bright sunshine. [Season: Summer] [Lighting: Bright, warm summer afternoon daylight] [Content: Pond landscape, boulders, ornamental grass, tennis court background]",
+        "srcset": "/gallery/Eden-Site%20Photos/108@400w.webp 400w, /gallery/Eden-Site%20Photos/108@800w.webp 800w, /gallery/Eden-Site%20Photos/108@1200w.webp 1200w, /gallery/Eden-Site%20Photos/108@1600w.webp 1600w, /gallery/Eden-Site%20Photos/108@2000w.webp 2000w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/108@400w.avif 400w, /gallery/Eden-Site%20Photos/108@800w.avif 800w, /gallery/Eden-Site%20Photos/108@1200w.avif 1200w, /gallery/Eden-Site%20Photos/108@1600w.avif 1600w, /gallery/Eden-Site%20Photos/108@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 2560,
+        "height": 1920
       },
       {
         "src": "/gallery/Eden-Site%20Photos/132@1200w.webp",
@@ -224,20 +224,20 @@
     "directory": "Eden-Site Photos",
     "photos": [
       98,
-      99,
       121,
       4,
-      101,
       122,
-      10,
-      19,
-      15,
-      9,
+      11,
+      101,
       31,
       30,
       57,
       16,
-      11
+      10,
+      99,
+      9,
+      19,
+      15
     ],
     "images": [
       {
@@ -245,15 +245,6 @@
         "alt": "Panoramic, wide-angle interior view of the magnificent Great Room. Features soaring double-height ceilings, massive structural timber trusses, polished hardwood floors, two dark brown Chesterfield leather sofas, and a large red-patterned Persian rug. A mahogany grand piano sits in the corner, and a massive stone fireplace stands on the right. Large banks of windows look out on green lawns. [Season: Summer] [Lighting: Bright, natural daylight streaming in] [Content: Great room interior, timber trusses, Chesterfield sofas, grand piano, stone fireplace]",
         "srcset": "/gallery/Eden-Site%20Photos/98@400w.webp 400w, /gallery/Eden-Site%20Photos/98@800w.webp 800w, /gallery/Eden-Site%20Photos/98@1200w.webp 1200w, /gallery/Eden-Site%20Photos/98@1600w.webp 1600w, /gallery/Eden-Site%20Photos/98@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/98@400w.avif 400w, /gallery/Eden-Site%20Photos/98@800w.avif 800w, /gallery/Eden-Site%20Photos/98@1200w.avif 1200w, /gallery/Eden-Site%20Photos/98@1600w.avif 1600w, /gallery/Eden-Site%20Photos/98@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1704
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/99@1200w.webp",
-        "alt": "Another panoramic view of the Great Room from a slightly different angle, showing the two Chesterfield sofas, a heavy wooden coffee table with a stone inlay, a staircase and upper-level loft walkway in the background, and a formal dining table visible in the distance. [Season: Summer] [Lighting: Bright, natural daylight and warm ambient light] [Content: Great room interior, Chesterfield sofas, loft walkway, wooden stairs]",
-        "srcset": "/gallery/Eden-Site%20Photos/99@400w.webp 400w, /gallery/Eden-Site%20Photos/99@800w.webp 800w, /gallery/Eden-Site%20Photos/99@1200w.webp 1200w, /gallery/Eden-Site%20Photos/99@1600w.webp 1600w, /gallery/Eden-Site%20Photos/99@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/99@400w.avif 400w, /gallery/Eden-Site%20Photos/99@800w.avif 800w, /gallery/Eden-Site%20Photos/99@1200w.avif 1200w, /gallery/Eden-Site%20Photos/99@1600w.avif 1600w, /gallery/Eden-Site%20Photos/99@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 2560,
         "height": 1704
@@ -277,15 +268,6 @@
         "height": 1600
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/101@1200w.webp",
-        "alt": "Close-up of the sunlit east-facing conversation seating area in the Great Room. Features two plush beige armchairs sitting next to a mahogany grand piano in front of a bank of large, tall double-hung windows looking out onto lush green lawns and trees. [Season: Summer] [Lighting: Bright, warm afternoon daylight] [Content: Great room seating, beige armchairs, grand piano, window view]",
-        "srcset": "/gallery/Eden-Site%20Photos/101@400w.webp 400w, /gallery/Eden-Site%20Photos/101@800w.webp 800w, /gallery/Eden-Site%20Photos/101@1200w.webp 1200w, /gallery/Eden-Site%20Photos/101@1600w.webp 1600w, /gallery/Eden-Site%20Photos/101@2000w.webp 2000w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/101@400w.avif 400w, /gallery/Eden-Site%20Photos/101@800w.avif 800w, /gallery/Eden-Site%20Photos/101@1200w.avif 1200w, /gallery/Eden-Site%20Photos/101@1600w.avif 1600w, /gallery/Eden-Site%20Photos/101@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1708
-      },
-      {
         "src": "/gallery/Eden-Site%20Photos/122@1200w.webp",
         "alt": "Inviting fireside seating area in the Great Room centered on the massive stone fireplace with a crackling wood fire, framed by custom dark wood paneling, glowing wall sconces, plush armchairs, and a carved wooden coffee table. [Season: Indoor] [Lighting: Warm firelight and ambient sconces] [Content: Stone fireplace, wood paneling, fireside armchairs, Great Room]",
         "srcset": "/gallery/Eden-Site%20Photos/122@400w.webp 400w, /gallery/Eden-Site%20Photos/122@800w.webp 800w, /gallery/Eden-Site%20Photos/122@1200w.webp 1200w",
@@ -295,40 +277,22 @@
         "height": 1200
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/10@1200w.webp",
-        "alt": "Wide-angle interior view of the upper-level loft landing. Features an ornate dark wrought-iron chandelier with small lampshades hanging from a dark blue-grey ceiling, casting decorative shadows. Below it sits a dark wood octagonal table with scrolled legs on a floral-patterned carpet. White balustrades overlook the lower level, and windows look out on green summer trees. [Season: Summer] [Lighting: Combined warm chandelier and natural daylight] [Content: Loft landing, hallway, chandelier, antique table, stairs overview]",
-        "srcset": "/gallery/Eden-Site%20Photos/10@400w.webp 400w, /gallery/Eden-Site%20Photos/10@800w.webp 800w, /gallery/Eden-Site%20Photos/10@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/10@400w.avif 400w, /gallery/Eden-Site%20Photos/10@800w.avif 800w, /gallery/Eden-Site%20Photos/10@1200w.avif 1200w",
+        "src": "/gallery/enhanced/11@1200w.webp",
+        "alt": "Festive indoor view of a tall, elegantly decorated Christmas tree glowing with warm golden lights and adorned with red and gold ornaments and a star topper. Located in a high-ceilinged room next to large windows overlooking a snowy winter forest outside. Features classic drapes and dark wood built-in bookshelves. [Season: Winter, Christmas] [Lighting: Warm, glittering tree lights contrasting with cool winter daylight] [Content: Christmas tree, holiday decor, window view, living room interior]",
+        "srcset": "/gallery/enhanced/11@400w.webp 400w, /gallery/enhanced/11@800w.webp 800w, /gallery/enhanced/11@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/11@400w.avif 400w, /gallery/enhanced/11@800w.avif 800w, /gallery/enhanced/11@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 801
+        "width": 1024,
+        "height": 1024
       },
       {
-        "src": "/gallery/enhanced/19@1200w.webp",
-        "alt": "Close-up detail of a silver-threaded damask upholstered sofa with decorative pillows, set against classic light beige walls with white wainscoting and crown molding. A silver candlestick stands on a side console next to the sofa. [Season: Indoor] [Lighting: Diffused, soft indoor light] [Content: Sofa close-up, wall paneling, elegant home decor]",
-        "srcset": "/gallery/enhanced/19@400w.webp 400w, /gallery/enhanced/19@800w.webp 800w, /gallery/enhanced/19@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/19@400w.avif 400w, /gallery/enhanced/19@800w.avif 800w, /gallery/enhanced/19@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/101@1200w.webp",
+        "alt": "Close-up of the sunlit east-facing conversation seating area in the Great Room. Features two plush beige armchairs sitting next to a mahogany grand piano in front of a bank of large, tall double-hung windows looking out onto lush green lawns and trees. [Season: Summer] [Lighting: Bright, warm afternoon daylight] [Content: Great room seating, beige armchairs, grand piano, window view]",
+        "srcset": "/gallery/Eden-Site%20Photos/101@400w.webp 400w, /gallery/Eden-Site%20Photos/101@800w.webp 800w, /gallery/Eden-Site%20Photos/101@1200w.webp 1200w, /gallery/Eden-Site%20Photos/101@1600w.webp 1600w, /gallery/Eden-Site%20Photos/101@2000w.webp 2000w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/101@400w.avif 400w, /gallery/Eden-Site%20Photos/101@800w.avif 800w, /gallery/Eden-Site%20Photos/101@1200w.avif 1200w, /gallery/Eden-Site%20Photos/101@1600w.avif 1600w, /gallery/Eden-Site%20Photos/101@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
-      },
-      {
-        "src": "/gallery/enhanced/15@1200w.webp",
-        "alt": "Macro detail shot of the highly ornate, gold-leaf and silver hand-carved decorative woodwork on a furniture crown or mantelpiece. Highlights a classic hand-carved female bust face medallion in the center surrounded by detailed floral and scroll filigree. [Season: Indoor] [Lighting: Low-key lighting, emphasizing metallic texture and high-relief carving] [Content: Wood carving, ornate detail, craftsmanship, antique furniture]",
-        "srcset": "/gallery/enhanced/15@400w.webp 400w, /gallery/enhanced/15@800w.webp 800w, /gallery/enhanced/15@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/15@400w.avif 400w, /gallery/enhanced/15@800w.avif 800w, /gallery/enhanced/15@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/9@1200w.webp",
-        "alt": "Close-up detail shot of an elegant wood-carved stag sculpture with gold-painted antlers, resting on a highly polished round wooden table featuring a geometric starburst inlay. The background shows a soft, warm out-of-focus view of the Great Room's stone fireplace, wood paneling, and glowing wall sconces. [Season: Autumn/Winter] [Lighting: Warm, focused indoor lighting] [Content: Sculpture close-up, wood table detail, fireplace background, decor]",
-        "srcset": "/gallery/Eden-Site%20Photos/9@400w.webp 400w, /gallery/Eden-Site%20Photos/9@800w.webp 800w, /gallery/Eden-Site%20Photos/9@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/9@400w.avif 400w, /gallery/Eden-Site%20Photos/9@800w.avif 800w, /gallery/Eden-Site%20Photos/9@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
+        "width": 2560,
+        "height": 1708
       },
       {
         "src": "/gallery/enhanced/31@1200w.webp",
@@ -367,13 +331,49 @@
         "height": 1239
       },
       {
-        "src": "/gallery/enhanced/11@1200w.webp",
-        "alt": "Festive indoor view of a tall, elegantly decorated Christmas tree glowing with warm golden lights and adorned with red and gold ornaments and a star topper. Located in a high-ceilinged room next to large windows overlooking a snowy winter forest outside. Features classic drapes and dark wood built-in bookshelves. [Season: Winter, Christmas] [Lighting: Warm, glittering tree lights contrasting with cool winter daylight] [Content: Christmas tree, holiday decor, window view, living room interior]",
-        "srcset": "/gallery/enhanced/11@400w.webp 400w, /gallery/enhanced/11@800w.webp 800w, /gallery/enhanced/11@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/11@400w.avif 400w, /gallery/enhanced/11@800w.avif 800w, /gallery/enhanced/11@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/10@1200w.webp",
+        "alt": "Wide-angle interior view of the upper-level loft landing. Features an ornate dark wrought-iron chandelier with small lampshades hanging from a dark blue-grey ceiling, casting decorative shadows. Below it sits a dark wood octagonal table with scrolled legs on a floral-patterned carpet. White balustrades overlook the lower level, and windows look out on green summer trees. [Season: Summer] [Lighting: Combined warm chandelier and natural daylight] [Content: Loft landing, hallway, chandelier, antique table, stairs overview]",
+        "srcset": "/gallery/Eden-Site%20Photos/10@400w.webp 400w, /gallery/Eden-Site%20Photos/10@800w.webp 800w, /gallery/Eden-Site%20Photos/10@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/10@400w.avif 400w, /gallery/Eden-Site%20Photos/10@800w.avif 800w, /gallery/Eden-Site%20Photos/10@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1200,
+        "height": 801
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/99@1200w.webp",
+        "alt": "Another panoramic view of the Great Room from a slightly different angle, showing the two Chesterfield sofas, a heavy wooden coffee table with a stone inlay, a staircase and upper-level loft walkway in the background, and a formal dining table visible in the distance. [Season: Summer] [Lighting: Bright, natural daylight and warm ambient light] [Content: Great room interior, Chesterfield sofas, loft walkway, wooden stairs]",
+        "srcset": "/gallery/Eden-Site%20Photos/99@400w.webp 400w, /gallery/Eden-Site%20Photos/99@800w.webp 800w, /gallery/Eden-Site%20Photos/99@1200w.webp 1200w, /gallery/Eden-Site%20Photos/99@1600w.webp 1600w, /gallery/Eden-Site%20Photos/99@2000w.webp 2000w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/99@400w.avif 400w, /gallery/Eden-Site%20Photos/99@800w.avif 800w, /gallery/Eden-Site%20Photos/99@1200w.avif 1200w, /gallery/Eden-Site%20Photos/99@1600w.avif 1600w, /gallery/Eden-Site%20Photos/99@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 2560,
+        "height": 1704
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/9@1200w.webp",
+        "alt": "Close-up detail shot of an elegant wood-carved stag sculpture with gold-painted antlers, resting on a highly polished round wooden table featuring a geometric starburst inlay. The background shows a soft, warm out-of-focus view of the Great Room's stone fireplace, wood paneling, and glowing wall sconces. [Season: Autumn/Winter] [Lighting: Warm, focused indoor lighting] [Content: Sculpture close-up, wood table detail, fireplace background, decor]",
+        "srcset": "/gallery/Eden-Site%20Photos/9@400w.webp 400w, /gallery/Eden-Site%20Photos/9@800w.webp 800w, /gallery/Eden-Site%20Photos/9@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/9@400w.avif 400w, /gallery/Eden-Site%20Photos/9@800w.avif 800w, /gallery/Eden-Site%20Photos/9@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "/gallery/enhanced/19@1200w.webp",
+        "alt": "Close-up detail of a silver-threaded damask upholstered sofa with decorative pillows, set against classic light beige walls with white wainscoting and crown molding. A silver candlestick stands on a side console next to the sofa. [Season: Indoor] [Lighting: Diffused, soft indoor light] [Content: Sofa close-up, wall paneling, elegant home decor]",
+        "srcset": "/gallery/enhanced/19@400w.webp 400w, /gallery/enhanced/19@800w.webp 800w, /gallery/enhanced/19@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/19@400w.avif 400w, /gallery/enhanced/19@800w.avif 800w, /gallery/enhanced/19@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "/gallery/enhanced/15@1200w.webp",
+        "alt": "Macro detail shot of the highly ornate, gold-leaf and silver hand-carved decorative woodwork on a furniture crown or mantelpiece. Highlights a classic hand-carved female bust face medallion in the center surrounded by detailed floral and scroll filigree. [Season: Indoor] [Lighting: Low-key lighting, emphasizing metallic texture and high-relief carving] [Content: Wood carving, ornate detail, craftsmanship, antique furniture]",
+        "srcset": "/gallery/enhanced/15@400w.webp 400w, /gallery/enhanced/15@800w.webp 800w, /gallery/enhanced/15@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/15@400w.avif 400w, /gallery/enhanced/15@800w.avif 800w, /gallery/enhanced/15@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
       }
     ]
   },
@@ -386,9 +386,9 @@
       24,
       28,
       125,
-      13,
+      29,
       17,
-      29
+      13
     ],
     "images": [
       {
@@ -428,13 +428,13 @@
         "height": 1448
       },
       {
-        "src": "/gallery/enhanced/13@1200w.webp",
-        "alt": "Close-up detail of a formal dining or conference table. Shows a long polished dark wood table set with a bottle of red wine and two crystal wine glasses, surrounded by high-backed classic chairs upholstered in premium antique sage green textured leather with brass nailhead trim. [Season: Autumn/Winter] [Lighting: Soft, warm ambient dining light] [Content: Dining table close-up, leather chairs, wine glasses, formal dining interior]",
-        "srcset": "/gallery/enhanced/13@400w.webp 400w, /gallery/enhanced/13@800w.webp 800w, /gallery/enhanced/13@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/13@400w.avif 400w, /gallery/enhanced/13@800w.avif 800w, /gallery/enhanced/13@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/29@1200w.webp",
+        "alt": "Casual dining or sunroom nook set inside a multi-window bay alcove under a high octagonal wood-paneled ceiling with a detailed chandelier. Looking out to vibrant green summer foliage. [Season: Summer] [Lighting: Soft, diffused daylight] [Content: Breakfast nook, bay windows, wood ceiling, garden view]",
+        "srcset": "/gallery/Eden-Site%20Photos/29@400w.webp 400w, /gallery/Eden-Site%20Photos/29@800w.webp 800w, /gallery/Eden-Site%20Photos/29@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/29@400w.avif 400w, /gallery/Eden-Site%20Photos/29@800w.avif 800w, /gallery/Eden-Site%20Photos/29@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
+        "width": 1024,
+        "height": 1536
       },
       {
         "src": "/gallery/enhanced/17@1200w.webp",
@@ -446,13 +446,13 @@
         "height": 1024
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/29@1200w.webp",
-        "alt": "Casual dining or sunroom nook set inside a multi-window bay alcove under a high octagonal wood-paneled ceiling with a detailed chandelier. Looking out to vibrant green summer foliage. [Season: Summer] [Lighting: Soft, diffused daylight] [Content: Breakfast nook, bay windows, wood ceiling, garden view]",
-        "srcset": "/gallery/Eden-Site%20Photos/29@400w.webp 400w, /gallery/Eden-Site%20Photos/29@800w.webp 800w, /gallery/Eden-Site%20Photos/29@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/29@400w.avif 400w, /gallery/Eden-Site%20Photos/29@800w.avif 800w, /gallery/Eden-Site%20Photos/29@1200w.avif 1200w",
+        "src": "/gallery/enhanced/13@1200w.webp",
+        "alt": "Close-up detail of a formal dining or conference table. Shows a long polished dark wood table set with a bottle of red wine and two crystal wine glasses, surrounded by high-backed classic chairs upholstered in premium antique sage green textured leather with brass nailhead trim. [Season: Autumn/Winter] [Lighting: Soft, warm ambient dining light] [Content: Dining table close-up, leather chairs, wine glasses, formal dining interior]",
+        "srcset": "/gallery/enhanced/13@400w.webp 400w, /gallery/enhanced/13@800w.webp 800w, /gallery/enhanced/13@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/13@400w.avif 400w, /gallery/enhanced/13@800w.avif 800w, /gallery/enhanced/13@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1536
+        "width": 1086,
+        "height": 1448
       }
     ]
   },
@@ -463,14 +463,14 @@
     "photos": [
       102,
       126,
-      33,
-      36,
       37,
       42,
       38,
-      127,
       39,
       41,
+      36,
+      33,
+      127,
       35
     ],
     "images": [
@@ -491,24 +491,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1086,
         "height": 1448
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/33@1200w.webp",
-        "alt": "A sunlit window seat alcove in a guest bedroom. Features a blue cushion on the built-in bench, white trim paneling, and two wall sconces on either side. The window looks out onto green summer trees. [Season: Summer] [Lighting: Bright, soft daylight] [Content: Window seat, bedroom alcove, wall sconces, reading nook]",
-        "srcset": "/gallery/Eden-Site%20Photos/33@400w.webp 400w, /gallery/Eden-Site%20Photos/33@800w.webp 800w, /gallery/Eden-Site%20Photos/33@1200w.webp 1200w, /gallery/Eden-Site%20Photos/33@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/33@400w.avif 400w, /gallery/Eden-Site%20Photos/33@800w.avif 800w, /gallery/Eden-Site%20Photos/33@1200w.avif 1200w, /gallery/Eden-Site%20Photos/33@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1536,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/36@1200w.webp",
-        "alt": "Spacious custom walk-in dressing room or closet. Features a large central marble-topped island with drawers, a mirrored ceiling light fixture, custom wood drawers, shelves, and built-in hanging wardrobes. [Season: Indoor] [Lighting: Bright, pristine white light] [Content: Walk-in closet, dressing island, custom wardrobes, storage room]",
-        "srcset": "/gallery/Eden-Site%20Photos/36@400w.webp 400w, /gallery/Eden-Site%20Photos/36@800w.webp 800w, /gallery/Eden-Site%20Photos/36@1200w.webp 1200w, /gallery/Eden-Site%20Photos/36@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/36@400w.avif 400w, /gallery/Eden-Site%20Photos/36@800w.avif 800w, /gallery/Eden-Site%20Photos/36@1200w.avif 1200w, /gallery/Eden-Site%20Photos/36@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1536,
-        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/37@1200w.webp",
@@ -538,15 +520,6 @@
         "height": 1024
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/127@1200w.webp",
-        "alt": "Warm, sunlit nursery reading corner inside a guest suite featuring a plush upholstered armchair, a classic wooden crib, and bright garden-facing windows. [Season: Indoor] [Lighting: Soft natural daylight] [Content: Nursery corner, reading chair, crib, family-friendly bedroom]",
-        "srcset": "/gallery/Eden-Site%20Photos/127@400w.webp 400w, /gallery/Eden-Site%20Photos/127@800w.webp 800w, /gallery/Eden-Site%20Photos/127@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/127@400w.avif 400w, /gallery/Eden-Site%20Photos/127@800w.avif 800w, /gallery/Eden-Site%20Photos/127@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
-      },
-      {
         "src": "/gallery/Eden-Site%20Photos/39@1200w.webp",
         "alt": "Charming guest bedroom with two twin beds featuring dark wood headboards and patterned gold/brown quilts. A ceiling fan, white walls, and a large three-pane window look out onto green grass. [Season: Summer] [Lighting: Bright, airy daylight] [Content: Twin bedroom, two beds, ceiling fan, garden view]",
         "srcset": "/gallery/Eden-Site%20Photos/39@400w.webp 400w, /gallery/Eden-Site%20Photos/39@800w.webp 800w, /gallery/Eden-Site%20Photos/39@1200w.webp 1200w, /gallery/Eden-Site%20Photos/39@1600w.webp 1600w",
@@ -565,6 +538,33 @@
         "height": 1024
       },
       {
+        "src": "/gallery/Eden-Site%20Photos/36@1200w.webp",
+        "alt": "Spacious custom walk-in dressing room or closet. Features a large central marble-topped island with drawers, a mirrored ceiling light fixture, custom wood drawers, shelves, and built-in hanging wardrobes. [Season: Indoor] [Lighting: Bright, pristine white light] [Content: Walk-in closet, dressing island, custom wardrobes, storage room]",
+        "srcset": "/gallery/Eden-Site%20Photos/36@400w.webp 400w, /gallery/Eden-Site%20Photos/36@800w.webp 800w, /gallery/Eden-Site%20Photos/36@1200w.webp 1200w, /gallery/Eden-Site%20Photos/36@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/36@400w.avif 400w, /gallery/Eden-Site%20Photos/36@800w.avif 800w, /gallery/Eden-Site%20Photos/36@1200w.avif 1200w, /gallery/Eden-Site%20Photos/36@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/33@1200w.webp",
+        "alt": "A sunlit window seat alcove in a guest bedroom. Features a blue cushion on the built-in bench, white trim paneling, and two wall sconces on either side. The window looks out onto green summer trees. [Season: Summer] [Lighting: Bright, soft daylight] [Content: Window seat, bedroom alcove, wall sconces, reading nook]",
+        "srcset": "/gallery/Eden-Site%20Photos/33@400w.webp 400w, /gallery/Eden-Site%20Photos/33@800w.webp 800w, /gallery/Eden-Site%20Photos/33@1200w.webp 1200w, /gallery/Eden-Site%20Photos/33@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/33@400w.avif 400w, /gallery/Eden-Site%20Photos/33@800w.avif 800w, /gallery/Eden-Site%20Photos/33@1200w.avif 1200w, /gallery/Eden-Site%20Photos/33@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/127@1200w.webp",
+        "alt": "Warm, sunlit nursery reading corner inside a guest suite featuring a plush upholstered armchair, a classic wooden crib, and bright garden-facing windows. [Season: Indoor] [Lighting: Soft natural daylight] [Content: Nursery corner, reading chair, crib, family-friendly bedroom]",
+        "srcset": "/gallery/Eden-Site%20Photos/127@400w.webp 400w, /gallery/Eden-Site%20Photos/127@800w.webp 800w, /gallery/Eden-Site%20Photos/127@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/127@400w.avif 400w, /gallery/Eden-Site%20Photos/127@800w.avif 800w, /gallery/Eden-Site%20Photos/127@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1086,
+        "height": 1448
+      },
+      {
         "src": "/gallery/Eden-Site%20Photos/35@1200w.webp",
         "alt": "Close-up detail of a guest bed showing premium light-patterned pillows and a small box of 'MOUNT MANSFIELD CHOCOLATES' wrapped in a bow sitting on the duvet. [Season: Winter/Autumn] [Lighting: Warm, soft-focus macro lighting] [Content: Bed detail, pillows, welcome gift chocolates]",
         "srcset": "/gallery/Eden-Site%20Photos/35@400w.webp 400w, /gallery/Eden-Site%20Photos/35@800w.webp 800w, /gallery/Eden-Site%20Photos/35@1200w.webp 1200w",
@@ -581,13 +581,13 @@
     "directory": "Eden-Site Photos",
     "photos": [
       103,
-      105,
       70,
+      105,
       106,
       53,
       49,
-      56,
-      55
+      55,
+      56
     ],
     "images": [
       {
@@ -600,15 +600,6 @@
         "height": 1704
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/105@1200w.webp",
-        "alt": "Master bathroom vanity showing custom white cabinets, a dark wood floor, a double marble vanity countertop with undermount sinks, gold faucets, and large mirrored alcoves under soft vanity lights. [Season: Indoor] [Lighting: Warm, clean vanity lighting] [Content: Double vanity, white cabinets, marble counter, bathroom mirrors]",
-        "srcset": "/gallery/Eden-Site%20Photos/105@400w.webp 400w, /gallery/Eden-Site%20Photos/105@800w.webp 800w, /gallery/Eden-Site%20Photos/105@1200w.webp 1200w, /gallery/Eden-Site%20Photos/105@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/105@400w.avif 400w, /gallery/Eden-Site%20Photos/105@800w.avif 800w, /gallery/Eden-Site%20Photos/105@1200w.avif 1200w, /gallery/Eden-Site%20Photos/105@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1536,
-        "height": 1024
-      },
-      {
         "src": "/gallery/enhanced/70@1200w.webp",
         "alt": "Close-up inside a dry cedar sauna. Shows rich, warm cedar wood paneled walls, a stack of grey spa towels resting on a wooden bench next to a wooden sauna bucket and water ladle. [Season: Indoor] [Lighting: Warm, soft ambient light] [Content: Cedar sauna, towels, wooden bucket, sauna ladle, wellness spa]",
         "srcset": "/gallery/enhanced/70@400w.webp 400w, /gallery/enhanced/70@800w.webp 800w, /gallery/enhanced/70@1200w.webp 1200w",
@@ -616,6 +607,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1086,
         "height": 1448
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/105@1200w.webp",
+        "alt": "Master bathroom vanity showing custom white cabinets, a dark wood floor, a double marble vanity countertop with undermount sinks, gold faucets, and large mirrored alcoves under soft vanity lights. [Season: Indoor] [Lighting: Warm, clean vanity lighting] [Content: Double vanity, white cabinets, marble counter, bathroom mirrors]",
+        "srcset": "/gallery/Eden-Site%20Photos/105@400w.webp 400w, /gallery/Eden-Site%20Photos/105@800w.webp 800w, /gallery/Eden-Site%20Photos/105@1200w.webp 1200w, /gallery/Eden-Site%20Photos/105@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/105@400w.avif 400w, /gallery/Eden-Site%20Photos/105@800w.avif 800w, /gallery/Eden-Site%20Photos/105@1200w.avif 1200w, /gallery/Eden-Site%20Photos/105@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/106@1200w.webp",
@@ -645,19 +645,19 @@
         "height": 1024
       },
       {
-        "src": "/gallery/enhanced/56@1200w.webp",
-        "alt": "Secondary powder room showing a dark wood vanity with a white marble top and a white sink with chrome fixtures. Two large decorative black-and-silver urns/vases sit on the counter next to a folded towel. [Season: Indoor] [Lighting: Warm interior lighting] [Content: Powder room, marble counter, dark wood vanity, decorative urns]",
-        "srcset": "/gallery/enhanced/56@400w.webp 400w, /gallery/enhanced/56@800w.webp 800w, /gallery/enhanced/56@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/56@400w.avif 400w, /gallery/enhanced/56@800w.avif 800w, /gallery/enhanced/56@1200w.avif 1200w",
+        "src": "/gallery/enhanced/55@1200w.webp",
+        "alt": "Half bath or powder room featuring deep reddish-pink walls, a white window with a lace curtain, an ornate dark-framed mirror, a classic wooden vanity with an undermount sink, and a wall sconce. [Season: Indoor] [Lighting: Warm, dim ambient light] [Content: Powder room, red walls, lace curtain, antique vanity, mirror]",
+        "srcset": "/gallery/enhanced/55@400w.webp 400w, /gallery/enhanced/55@800w.webp 800w, /gallery/enhanced/55@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/55@400w.avif 400w, /gallery/enhanced/55@800w.avif 800w, /gallery/enhanced/55@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1086,
         "height": 1448
       },
       {
-        "src": "/gallery/enhanced/55@1200w.webp",
-        "alt": "Half bath or powder room featuring deep reddish-pink walls, a white window with a lace curtain, an ornate dark-framed mirror, a classic wooden vanity with an undermount sink, and a wall sconce. [Season: Indoor] [Lighting: Warm, dim ambient light] [Content: Powder room, red walls, lace curtain, antique vanity, mirror]",
-        "srcset": "/gallery/enhanced/55@400w.webp 400w, /gallery/enhanced/55@800w.webp 800w, /gallery/enhanced/55@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/55@400w.avif 400w, /gallery/enhanced/55@800w.avif 800w, /gallery/enhanced/55@1200w.avif 1200w",
+        "src": "/gallery/enhanced/56@1200w.webp",
+        "alt": "Secondary powder room showing a dark wood vanity with a white marble top and a white sink with chrome fixtures. Two large decorative black-and-silver urns/vases sit on the counter next to a folded towel. [Season: Indoor] [Lighting: Warm interior lighting] [Content: Powder room, marble counter, dark wood vanity, decorative urns]",
+        "srcset": "/gallery/enhanced/56@400w.webp 400w, /gallery/enhanced/56@800w.webp 800w, /gallery/enhanced/56@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/56@400w.avif 400w, /gallery/enhanced/56@800w.avif 800w, /gallery/enhanced/56@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1086,
         "height": 1448
@@ -669,42 +669,105 @@
     "description": "Billiards game room, home gym, cross-country skiing, horse-drawn sleigh rides, and weddings.",
     "directory": "Eden-Site Photos",
     "photos": [
-      93,
+      114,
+      92,
+      95,
+      91,
+      61,
+      94,
+      62,
+      32,
       130,
+      93,
       18,
       71,
       96,
       90,
-      91,
-      92,
-      32,
       134,
-      95,
-      94,
-      61,
-      62,
-      114,
+      135,
+      81,
+      133,
+      84,
+      63,
       83,
       82,
       14,
       115,
       116,
-      21,
-      84,
-      63,
-      133,
-      135,
-      81
+      21
     ],
     "images": [
       {
-        "src": "/gallery/Eden-Site%20Photos/93@1200w.webp",
-        "alt": "A wide view of a spacious downstairs family/recreation room showing two large brown leather sofas, wood and stone side tables, a carpeted floor, and a billiards pool table visible in the background on the left. Sliding glass doors lead outside. [Season: Indoor] [Lighting: Soft, warm recessed ceiling lights] [Content: Recreation room, leather sofas, pool table, downstairs living]",
-        "srcset": "/gallery/Eden-Site%20Photos/93@400w.webp 400w, /gallery/Eden-Site%20Photos/93@800w.webp 800w, /gallery/Eden-Site%20Photos/93@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/93@400w.avif 400w, /gallery/Eden-Site%20Photos/93@800w.avif 800w, /gallery/Eden-Site%20Photos/93@1200w.avif 1200w",
+        "src": "/gallery/Eden-Site%20Photos/114@1200w.webp",
+        "alt": "Stowe Mountain Resort Gondola transporting skiers up the snow-covered slopes during winter. Captures a beautiful active winter recreation day with bright sunshine and magnificent views of the snow-dusted peak in the background. [Season: Winter] [Lighting: Bright, direct winter daylight] [Content: Stowe Mountain Resort, gondola lift, skiers, ski slopes, winter sports]",
+        "srcset": "/gallery/Eden-Site%20Photos/114@400w.webp 400w, /gallery/Eden-Site%20Photos/114@800w.webp 800w, /gallery/Eden-Site%20Photos/114@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/114@400w.avif 400w, /gallery/Eden-Site%20Photos/114@800w.avif 800w, /gallery/Eden-Site%20Photos/114@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/enhanced/92@1200w.webp",
+        "alt": "An outdoor spa hot tub steaming heavily in the middle of a winter landscape covered in thick white snow. Tall pine trees stand in the background under a soft winter sky. [Season: Winter] [Lighting: Soft, cool winter daylight] [Content: Steaming hot tub, snow covered ground, winter landscape, pine trees]",
+        "srcset": "/gallery/enhanced/92@400w.webp 400w, /gallery/enhanced/92@800w.webp 800w, /gallery/enhanced/92@1200w.webp 1200w, /gallery/enhanced/92@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/92@400w.avif 400w, /gallery/enhanced/92@800w.avif 800w, /gallery/enhanced/92@1200w.avif 1200w, /gallery/enhanced/92@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/95@1200w.webp",
+        "alt": "A beautiful winter horse-drawn sleigh ride scene. A single horse pulls a traditional red sleigh with two guests and a driver dressed in winter clothes, moving across a wide snow-covered field under a clear blue sky. In the background are snow-covered hills. [Season: Winter] [Lighting: Bright, direct winter daylight] [Content: Horse-drawn sleigh, red sleigh, snow field, winter activity]",
+        "srcset": "/gallery/Eden-Site%20Photos/95@400w.webp 400w, /gallery/Eden-Site%20Photos/95@800w.webp 800w, /gallery/Eden-Site%20Photos/95@1200w.webp 1200w, /gallery/Eden-Site%20Photos/95@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/95@400w.avif 400w, /gallery/Eden-Site%20Photos/95@800w.avif 800w, /gallery/Eden-Site%20Photos/95@1200w.avif 1200w, /gallery/Eden-Site%20Photos/95@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1264,
+        "height": 848
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/91@1200w.webp",
+        "alt": "Close-up detail from behind a person soaking in an outdoor hot tub/spa, looking out over the water. Steam rises from the bubbling water under a warm golden winter sun. [Season: Winter] [Lighting: Warm, glowing back-lit winter sunlight] [Content: Soaking in hot tub, rising steam, winter sun, relaxation]",
+        "srcset": "/gallery/Eden-Site%20Photos/91@400w.webp 400w, /gallery/Eden-Site%20Photos/91@800w.webp 800w, /gallery/Eden-Site%20Photos/91@1200w.webp 1200w, /gallery/Eden-Site%20Photos/91@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/91@400w.avif 400w, /gallery/Eden-Site%20Photos/91@800w.avif 800w, /gallery/Eden-Site%20Photos/91@1200w.avif 1200w, /gallery/Eden-Site%20Photos/91@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1264,
+        "height": 848
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/61@1200w.webp",
+        "alt": "A guest cross-country skiing across a wide, flat snow-covered field under a warm, glowing winter golden hour sunset. A dense pine forest borders the snowy field. [Season: Winter] [Lighting: Low-angled, warm golden sunset light] [Content: Cross-country skiing, snow field, winter sunset, forest path]",
+        "srcset": "/gallery/Eden-Site%20Photos/61@400w.webp 400w, /gallery/Eden-Site%20Photos/61@800w.webp 800w, /gallery/Eden-Site%20Photos/61@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/61@400w.avif 400w, /gallery/Eden-Site%20Photos/61@800w.avif 800w, /gallery/Eden-Site%20Photos/61@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/94@1200w.webp",
+        "alt": "A joyful action photo of four guests (two adults, two kids) in colorful winter gear, raising their hands in excitement while cross-country skiing along a snow-covered forest path. [Season: Winter] [Lighting: Soft, diffused winter daylight] [Content: Cross-country skiing, winter forest, family activity, outdoor recreation]",
+        "srcset": "/gallery/Eden-Site%20Photos/94@400w.webp 400w, /gallery/Eden-Site%20Photos/94@800w.webp 800w, /gallery/Eden-Site%20Photos/94@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/94@400w.avif 400w, /gallery/Eden-Site%20Photos/94@800w.avif 800w, /gallery/Eden-Site%20Photos/94@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1200,
         "height": 800
+      },
+      {
+        "src": "/gallery/enhanced/62@1200w.webp",
+        "alt": "Joyful winter scene of a parent pulling two young children on a sled down a snowy slope under a soft, golden winter sky. [Season: Winter] [Lighting: Soft winter twilight/sunset] [Content: Sledding, snow hill, family activity, winter fun]",
+        "srcset": "/gallery/enhanced/62@400w.webp 400w, /gallery/enhanced/62@800w.webp 800w, /gallery/enhanced/62@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/62@400w.avif 400w, /gallery/enhanced/62@800w.avif 800w, /gallery/enhanced/62@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/enhanced/32@1200w.webp",
+        "alt": "Close-up of an outdoor fire pit or fireplace with roaring orange flames. In the foreground, white marshmallows are seen on wooden sticks ready for roasting. [Season: Winter/Autumn] [Lighting: Warm, intense firelight at night or twilight] [Content: Fire pit, roasting marshmallows, campfire flames]",
+        "srcset": "/gallery/enhanced/32@400w.webp 400w, /gallery/enhanced/32@800w.webp 800w, /gallery/enhanced/32@1200w.webp 1200w, /gallery/enhanced/32@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/32@400w.avif 400w, /gallery/enhanced/32@800w.avif 800w, /gallery/enhanced/32@1200w.avif 1200w, /gallery/enhanced/32@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1254,
+        "height": 1254
       },
       {
         "src": "/gallery/Eden-Site%20Photos/130@1200w.webp",
@@ -714,6 +777,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1448,
         "height": 1086
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/93@1200w.webp",
+        "alt": "A wide view of a spacious downstairs family/recreation room showing two large brown leather sofas, wood and stone side tables, a carpeted floor, and a billiards pool table visible in the background on the left. Sliding glass doors lead outside. [Season: Indoor] [Lighting: Soft, warm recessed ceiling lights] [Content: Recreation room, leather sofas, pool table, downstairs living]",
+        "srcset": "/gallery/Eden-Site%20Photos/93@400w.webp 400w, /gallery/Eden-Site%20Photos/93@800w.webp 800w, /gallery/Eden-Site%20Photos/93@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/93@400w.avif 400w, /gallery/Eden-Site%20Photos/93@800w.avif 800w, /gallery/Eden-Site%20Photos/93@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1200,
+        "height": 800
       },
       {
         "src": "/gallery/Eden-Site%20Photos/18@1200w.webp",
@@ -752,33 +824,6 @@
         "height": 1448
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/91@1200w.webp",
-        "alt": "Close-up detail from behind a person soaking in an outdoor hot tub/spa, looking out over the water. Steam rises from the bubbling water under a warm golden winter sun. [Season: Winter] [Lighting: Warm, glowing back-lit winter sunlight] [Content: Soaking in hot tub, rising steam, winter sun, relaxation]",
-        "srcset": "/gallery/Eden-Site%20Photos/91@400w.webp 400w, /gallery/Eden-Site%20Photos/91@800w.webp 800w, /gallery/Eden-Site%20Photos/91@1200w.webp 1200w, /gallery/Eden-Site%20Photos/91@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/91@400w.avif 400w, /gallery/Eden-Site%20Photos/91@800w.avif 800w, /gallery/Eden-Site%20Photos/91@1200w.avif 1200w, /gallery/Eden-Site%20Photos/91@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
-      },
-      {
-        "src": "/gallery/enhanced/92@1200w.webp",
-        "alt": "An outdoor spa hot tub steaming heavily in the middle of a winter landscape covered in thick white snow. Tall pine trees stand in the background under a soft winter sky. [Season: Winter] [Lighting: Soft, cool winter daylight] [Content: Steaming hot tub, snow covered ground, winter landscape, pine trees]",
-        "srcset": "/gallery/enhanced/92@400w.webp 400w, /gallery/enhanced/92@800w.webp 800w, /gallery/enhanced/92@1200w.webp 1200w, /gallery/enhanced/92@1600w.webp 1600w",
-        "avifSrcset": "/gallery/enhanced/92@400w.avif 400w, /gallery/enhanced/92@800w.avif 800w, /gallery/enhanced/92@1200w.avif 1200w, /gallery/enhanced/92@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1448,
-        "height": 1086
-      },
-      {
-        "src": "/gallery/enhanced/32@1200w.webp",
-        "alt": "Close-up of an outdoor fire pit or fireplace with roaring orange flames. In the foreground, white marshmallows are seen on wooden sticks ready for roasting. [Season: Winter/Autumn] [Lighting: Warm, intense firelight at night or twilight] [Content: Fire pit, roasting marshmallows, campfire flames]",
-        "srcset": "/gallery/enhanced/32@400w.webp 400w, /gallery/enhanced/32@800w.webp 800w, /gallery/enhanced/32@1200w.webp 1200w, /gallery/enhanced/32@1600w.webp 1600w",
-        "avifSrcset": "/gallery/enhanced/32@400w.avif 400w, /gallery/enhanced/32@800w.avif 800w, /gallery/enhanced/32@1200w.avif 1200w, /gallery/enhanced/32@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1254,
-        "height": 1254
-      },
-      {
         "src": "/gallery/Eden-Site%20Photos/134@1200w.webp",
         "alt": "Sunlit Vermont woodland hiking trail winding past mossy tree trunks, fallen autumn leaves, and a rustic timber footbridge beneath dappled golden sunbeams. [Season: Autumn] [Lighting: Warm dappled forest sunlight] [Content: Woodland trail, autumn hiking, footbridge, Vermont forest]",
         "srcset": "/gallery/Eden-Site%20Photos/134@400w.webp 400w, /gallery/Eden-Site%20Photos/134@800w.webp 800w, /gallery/Eden-Site%20Photos/134@1200w.webp 1200w",
@@ -788,49 +833,49 @@
         "height": 1448
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/95@1200w.webp",
-        "alt": "A beautiful winter horse-drawn sleigh ride scene. A single horse pulls a traditional red sleigh with two guests and a driver dressed in winter clothes, moving across a wide snow-covered field under a clear blue sky. In the background are snow-covered hills. [Season: Winter] [Lighting: Bright, direct winter daylight] [Content: Horse-drawn sleigh, red sleigh, snow field, winter activity]",
-        "srcset": "/gallery/Eden-Site%20Photos/95@400w.webp 400w, /gallery/Eden-Site%20Photos/95@800w.webp 800w, /gallery/Eden-Site%20Photos/95@1200w.webp 1200w, /gallery/Eden-Site%20Photos/95@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/95@400w.avif 400w, /gallery/Eden-Site%20Photos/95@800w.avif 800w, /gallery/Eden-Site%20Photos/95@1200w.avif 1200w, /gallery/Eden-Site%20Photos/95@1600w.avif 1600w",
+        "src": "/gallery/Eden-Site%20Photos/135@1200w.webp",
+        "alt": "Iconic Stowe village white church steeple rising above brilliant red, orange, and gold peak-foliage hillsides beneath a crisp blue autumn sky. [Season: Autumn] [Lighting: Bright crisp daylight] [Content: Stowe village, church steeple, peak autumn foliage, Vermont landscape]",
+        "srcset": "/gallery/Eden-Site%20Photos/135@400w.webp 400w, /gallery/Eden-Site%20Photos/135@800w.webp 800w, /gallery/Eden-Site%20Photos/135@1200w.webp 1200w, /gallery/Eden-Site%20Photos/135@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/135@400w.avif 400w, /gallery/Eden-Site%20Photos/135@800w.avif 800w, /gallery/Eden-Site%20Photos/135@1200w.avif 1200w, /gallery/Eden-Site%20Photos/135@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/81@1200w.webp",
+        "alt": "Panoramic winter landscape showing a winding, frozen river or stream in a snow-covered valley. A classic white church steeple and village buildings are nestled in the snow-covered forest. In the background are majestic mountains dusted in snow. [Season: Winter] [Lighting: Cool winter daylight] [Content: Winter village, snowy river, church steeple, mountain range]",
+        "srcset": "/gallery/Eden-Site%20Photos/81@400w.webp 400w, /gallery/Eden-Site%20Photos/81@800w.webp 800w, /gallery/Eden-Site%20Photos/81@1200w.webp 1200w, /gallery/Eden-Site%20Photos/81@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/81@400w.avif 400w, /gallery/Eden-Site%20Photos/81@800w.avif 800w, /gallery/Eden-Site%20Photos/81@1200w.avif 1200w, /gallery/Eden-Site%20Photos/81@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/133@1200w.webp",
+        "alt": "Scenic Stowe countryside pasture and tranquil pond with morning valley mist rising along the autumn-colored Green Mountain ridge under clear blue skies. [Season: Autumn] [Lighting: Bright crisp morning daylight] [Content: Vermont countryside, valley mist, autumn foliage, mountain vista]",
+        "srcset": "/gallery/Eden-Site%20Photos/133@400w.webp 400w, /gallery/Eden-Site%20Photos/133@800w.webp 800w, /gallery/Eden-Site%20Photos/133@1200w.webp 1200w, /gallery/Eden-Site%20Photos/133@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/133@400w.avif 400w, /gallery/Eden-Site%20Photos/133@800w.avif 800w, /gallery/Eden-Site%20Photos/133@1200w.avif 1200w, /gallery/Eden-Site%20Photos/133@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1448,
+        "height": 1086
+      },
+      {
+        "src": "/gallery/enhanced/84@1200w.webp",
+        "alt": "A picturesque, rustic wooden chapel or small guest cottage with a stone foundation and a small cupola roof, standing in a snowy pine forest. Sun rays filter through the trees in the background. [Season: Winter] [Lighting: Bright, back-lit winter sunlight] [Content: Wooden chapel, snow forest, rustic cabin, winter sunbeams]",
+        "srcset": "/gallery/enhanced/84@400w.webp 400w, /gallery/enhanced/84@800w.webp 800w, /gallery/enhanced/84@1200w.webp 1200w",
+        "avifSrcset": "/gallery/enhanced/84@400w.avif 400w, /gallery/enhanced/84@800w.avif 800w, /gallery/enhanced/84@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/63@1200w.webp",
+        "alt": "Serene night-time winter landscape showing snow-laden pine trees under a magnificent starry night sky filled with millions of glittering stars. [Season: Winter] [Lighting: Starry night, dark blue tones] [Content: Starry night sky, snow forest, winter night, pine trees]",
+        "srcset": "/gallery/Eden-Site%20Photos/63@400w.webp 400w, /gallery/Eden-Site%20Photos/63@800w.webp 800w, /gallery/Eden-Site%20Photos/63@1200w.webp 1200w, /gallery/Eden-Site%20Photos/63@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/63@400w.avif 400w, /gallery/Eden-Site%20Photos/63@800w.avif 800w, /gallery/Eden-Site%20Photos/63@1200w.avif 1200w, /gallery/Eden-Site%20Photos/63@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1264,
         "height": 848
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/94@1200w.webp",
-        "alt": "A joyful action photo of four guests (two adults, two kids) in colorful winter gear, raising their hands in excitement while cross-country skiing along a snow-covered forest path. [Season: Winter] [Lighting: Soft, diffused winter daylight] [Content: Cross-country skiing, winter forest, family activity, outdoor recreation]",
-        "srcset": "/gallery/Eden-Site%20Photos/94@400w.webp 400w, /gallery/Eden-Site%20Photos/94@800w.webp 800w, /gallery/Eden-Site%20Photos/94@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/94@400w.avif 400w, /gallery/Eden-Site%20Photos/94@800w.avif 800w, /gallery/Eden-Site%20Photos/94@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 800
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/61@1200w.webp",
-        "alt": "A guest cross-country skiing across a wide, flat snow-covered field under a warm, glowing winter golden hour sunset. A dense pine forest borders the snowy field. [Season: Winter] [Lighting: Low-angled, warm golden sunset light] [Content: Cross-country skiing, snow field, winter sunset, forest path]",
-        "srcset": "/gallery/Eden-Site%20Photos/61@400w.webp 400w, /gallery/Eden-Site%20Photos/61@800w.webp 800w, /gallery/Eden-Site%20Photos/61@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/61@400w.avif 400w, /gallery/Eden-Site%20Photos/61@800w.avif 800w, /gallery/Eden-Site%20Photos/61@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1200,
-        "height": 900
-      },
-      {
-        "src": "/gallery/enhanced/62@1200w.webp",
-        "alt": "Joyful winter scene of a parent pulling two young children on a sled down a snowy slope under a soft, golden winter sky. [Season: Winter] [Lighting: Soft winter twilight/sunset] [Content: Sledding, snow hill, family activity, winter fun]",
-        "srcset": "/gallery/enhanced/62@400w.webp 400w, /gallery/enhanced/62@800w.webp 800w, /gallery/enhanced/62@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/62@400w.avif 400w, /gallery/enhanced/62@800w.avif 800w, /gallery/enhanced/62@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/114@1200w.webp",
-        "alt": "Stowe Mountain Resort Gondola transporting skiers up the snow-covered slopes during winter. Captures a beautiful active winter recreation day with bright sunshine and magnificent views of the snow-dusted peak in the background. [Season: Winter] [Lighting: Bright, direct winter daylight] [Content: Stowe Mountain Resort, gondola lift, skiers, ski slopes, winter sports]",
-        "srcset": "/gallery/Eden-Site%20Photos/114@400w.webp 400w, /gallery/Eden-Site%20Photos/114@800w.webp 800w, /gallery/Eden-Site%20Photos/114@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/114@400w.avif 400w, /gallery/Eden-Site%20Photos/114@800w.avif 800w, /gallery/Eden-Site%20Photos/114@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/83@1200w.webp",
@@ -884,51 +929,6 @@
         "avifSrcset": "/gallery/Eden-Site%20Photos/21@400w.avif 400w, /gallery/Eden-Site%20Photos/21@800w.avif 800w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 768,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/enhanced/84@1200w.webp",
-        "alt": "A picturesque, rustic wooden chapel or small guest cottage with a stone foundation and a small cupola roof, standing in a snowy pine forest. Sun rays filter through the trees in the background. [Season: Winter] [Lighting: Bright, back-lit winter sunlight] [Content: Wooden chapel, snow forest, rustic cabin, winter sunbeams]",
-        "srcset": "/gallery/enhanced/84@400w.webp 400w, /gallery/enhanced/84@800w.webp 800w, /gallery/enhanced/84@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/84@400w.avif 400w, /gallery/enhanced/84@800w.avif 800w, /gallery/enhanced/84@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/63@1200w.webp",
-        "alt": "Serene night-time winter landscape showing snow-laden pine trees under a magnificent starry night sky filled with millions of glittering stars. [Season: Winter] [Lighting: Starry night, dark blue tones] [Content: Starry night sky, snow forest, winter night, pine trees]",
-        "srcset": "/gallery/Eden-Site%20Photos/63@400w.webp 400w, /gallery/Eden-Site%20Photos/63@800w.webp 800w, /gallery/Eden-Site%20Photos/63@1200w.webp 1200w, /gallery/Eden-Site%20Photos/63@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/63@400w.avif 400w, /gallery/Eden-Site%20Photos/63@800w.avif 800w, /gallery/Eden-Site%20Photos/63@1200w.avif 1200w, /gallery/Eden-Site%20Photos/63@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1264,
-        "height": 848
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/133@1200w.webp",
-        "alt": "Scenic Stowe countryside pasture and tranquil pond with morning valley mist rising along the autumn-colored Green Mountain ridge under clear blue skies. [Season: Autumn] [Lighting: Bright crisp morning daylight] [Content: Vermont countryside, valley mist, autumn foliage, mountain vista]",
-        "srcset": "/gallery/Eden-Site%20Photos/133@400w.webp 400w, /gallery/Eden-Site%20Photos/133@800w.webp 800w, /gallery/Eden-Site%20Photos/133@1200w.webp 1200w, /gallery/Eden-Site%20Photos/133@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/133@400w.avif 400w, /gallery/Eden-Site%20Photos/133@800w.avif 800w, /gallery/Eden-Site%20Photos/133@1200w.avif 1200w, /gallery/Eden-Site%20Photos/133@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1448,
-        "height": 1086
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/135@1200w.webp",
-        "alt": "Iconic Stowe village white church steeple rising above brilliant red, orange, and gold peak-foliage hillsides beneath a crisp blue autumn sky. [Season: Autumn] [Lighting: Bright crisp daylight] [Content: Stowe village, church steeple, peak autumn foliage, Vermont landscape]",
-        "srcset": "/gallery/Eden-Site%20Photos/135@400w.webp 400w, /gallery/Eden-Site%20Photos/135@800w.webp 800w, /gallery/Eden-Site%20Photos/135@1200w.webp 1200w, /gallery/Eden-Site%20Photos/135@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/135@400w.avif 400w, /gallery/Eden-Site%20Photos/135@800w.avif 800w, /gallery/Eden-Site%20Photos/135@1200w.avif 1200w, /gallery/Eden-Site%20Photos/135@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1536,
-        "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/81@1200w.webp",
-        "alt": "Panoramic winter landscape showing a winding, frozen river or stream in a snow-covered valley. A classic white church steeple and village buildings are nestled in the snow-covered forest. In the background are majestic mountains dusted in snow. [Season: Winter] [Lighting: Cool winter daylight] [Content: Winter village, snowy river, church steeple, mountain range]",
-        "srcset": "/gallery/Eden-Site%20Photos/81@400w.webp 400w, /gallery/Eden-Site%20Photos/81@800w.webp 800w, /gallery/Eden-Site%20Photos/81@1200w.webp 1200w, /gallery/Eden-Site%20Photos/81@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/81@400w.avif 400w, /gallery/Eden-Site%20Photos/81@800w.avif 800w, /gallery/Eden-Site%20Photos/81@1200w.avif 1200w, /gallery/Eden-Site%20Photos/81@1600w.avif 1600w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1536,
         "height": 1024
       }
     ]

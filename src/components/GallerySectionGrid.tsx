@@ -100,32 +100,61 @@ function scoreColumns(ratios: number[], cols: number[][]) {
 }
 
 /**
+ * Measures how far each photo drifts vertically from its curated index position,
+ * preventing later photos from jumping up into the top rows during column balancing.
+ */
+function orderPenalty(ratios: number[], cols: number[][]) {
+  const n = ratios.length;
+  if (n <= 1) return 0;
+  let totalDrift = 0;
+  for (const c of cols) {
+    const sorted = [...c].sort((a, b) => a - b);
+    const totalH = columnHeight(ratios, sorted) || 1;
+    let y = 0;
+    for (let k = 0; k < sorted.length; k++) {
+      const idx = sorted[k];
+      const h = ratios[idx];
+      const yFrac = (y + h * 0.5) / totalH;
+      const expectedFrac = (idx + 0.5) / n;
+      totalDrift += Math.abs(yFrac - expectedFrac);
+      y += h + GAP_RATIO;
+    }
+  }
+  return totalDrift / n;
+}
+
+/**
  * Splits photos into `count` columns whose heights match as closely as possible,
  * so each section ends on one clean line instead of ragged masonry holes.
- * Greedy shortest-column fill, then move/swap refinement. Within a column the
- * curated order is kept. Deterministic, so server and client agree.
+ * Pins the top hero row (indices 0..count-1) left-to-right across columns and
+ * preserves curated vertical chapters during move/swap refinement.
+ * Deterministic, so server and client agree.
  */
 function balanceColumns(ratios: number[], count: number): ColumnLayout {
   let cols: number[][] = Array.from({ length: count }, () => []);
   const heights = new Array(count).fill(0);
   ratios.forEach((r, i) => {
-    const k = heights.indexOf(Math.min(...heights));
+    const k = i < count ? i : heights.indexOf(Math.min(...heights));
     cols[k].push(i);
     heights[k] += r + GAP_RATIO;
   });
 
-  let best = scoreColumns(ratios, cols).worst;
+  const objective = (c: number[][]) =>
+    scoreColumns(ratios, c).worst + 0.25 * orderPenalty(ratios, c);
+
+  let best = objective(cols);
   for (let pass = 0; pass < 50; pass++) {
     let improved = false;
     for (let a = 0; a < count && !improved; a++) {
       for (let b = 0; b < count && !improved; b++) {
         if (a === b) continue;
         for (const i of cols[a]) {
+          if (i < count) continue; // Keep top hero row pinned
           if (cols[a].length > 1) {
             const moved = cols.map((c) => [...c]);
             moved[a] = moved[a].filter((x) => x !== i);
             moved[b].push(i);
-            const score = scoreColumns(ratios, moved).worst;
+            const score = objective(moved);
             if (score < best - 1e-9) {
               cols = moved;
               best = score;
@@ -134,10 +163,11 @@ function balanceColumns(ratios: number[], count: number): ColumnLayout {
             }
           }
           for (const j of cols[b]) {
+            if (j < count) continue; // Keep top hero row pinned
             const swapped = cols.map((c) => [...c]);
             swapped[a] = swapped[a].map((x) => (x === i ? j : x));
             swapped[b] = swapped[b].map((x) => (x === j ? i : x));
-            const score = scoreColumns(ratios, swapped).worst;
+            const score = objective(swapped);
             if (score < best - 1e-9) {
               cols = swapped;
               best = score;
