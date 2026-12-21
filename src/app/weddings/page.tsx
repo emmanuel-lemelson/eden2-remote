@@ -47,6 +47,10 @@ const weekendChapters = [
     caption:
       "Meet Tiffany, your private-estate concierge with 15+ years orchestrating seamless, unforgettable celebrations.",
     photo: "/images/tiffany-concierge.jpg",
+    avifSrcSet:
+      "/images/tiffany-concierge@400w.avif 400w, /images/tiffany-concierge@800w.avif 800w, /images/tiffany-concierge@1200w.avif 1200w",
+    webpSrcSet:
+      "/images/tiffany-concierge@400w.webp 400w, /images/tiffany-concierge@800w.webp 800w, /images/tiffany-concierge@1200w.webp 1200w",
     alt: "Tiffany M., private estate concierge at Eden: The Lemelson Estate",
     isStaticImage: true,
     imageClassName: "object-top",
@@ -65,6 +69,10 @@ const weekendChapters = [
     caption:
       "Optional month-of event management and day-of coordination—guiding planning, contract clarity, logistics, setup, and cleanup.",
     photo: "/images/wedding-event-coordination.jpg",
+    avifSrcSet:
+      "/images/wedding-event-coordination@400w.avif 400w, /images/wedding-event-coordination@800w.avif 800w, /images/wedding-event-coordination@1200w.avif 1200w",
+    webpSrcSet:
+      "/images/wedding-event-coordination@400w.webp 400w, /images/wedding-event-coordination@800w.webp 800w, /images/wedding-event-coordination@1200w.webp 1200w",
     alt: "Bride and groom walking hand-in-hand beside the reflective pond with Eden: The Lemelson Estate and autumn foliage behind them",
     isStaticImage: true,
     imageClassName: "object-center",
@@ -77,6 +85,10 @@ const coupleStories = [
       "The estate is immaculate and luxurious, with every amenity (and more) that one would expect in such a fine setting... Eden is an ideal spot for weddings, family reunions, or just an amazing place to stay and soak up the beauty of Vermont in pampered luxury!",
     credit: "John A. · September 2024",
     photo: "/images/wedding-bride-pond.jpg?v=2",
+    avifSrcSet:
+      "/images/wedding-bride-pond@400w.avif?v=2 400w, /images/wedding-bride-pond@800w.avif?v=2 800w",
+    webpSrcSet:
+      "/images/wedding-bride-pond@400w.webp?v=2 400w, /images/wedding-bride-pond@800w.webp?v=2 800w",
     alt: "Bride walking down stone steps in an ivory long-sleeve gown overlooking the reflective pond at Eden: The Lemelson Estate",
     isStaticImage: true,
   },
@@ -280,13 +292,29 @@ export default function WeddingsPage() {
                 <div className="overflow-hidden rounded-2xl">
                   <div className="aspect-[4/5] w-full">
                     {story.isStaticImage ? (
-                      <img
-                        src={story.photo}
-                        alt={story.alt}
-                        width={896}
-                        height={1120}
-                        className="block h-full w-full object-cover object-center"
-                      />
+                      <picture>
+                        {story.avifSrcSet ? (
+                          <source
+                            type="image/avif"
+                            srcSet={story.avifSrcSet}
+                            sizes="(min-width: 768px) 32vw, 100vw"
+                          />
+                        ) : null}
+                        {story.webpSrcSet ? (
+                          <source
+                            type="image/webp"
+                            srcSet={story.webpSrcSet}
+                            sizes="(min-width: 768px) 32vw, 100vw"
+                          />
+                        ) : null}
+                        <img
+                          src={story.photo}
+                          alt={story.alt}
+                          width={896}
+                          height={1120}
+                          className="block h-full w-full object-cover object-center"
+                        />
+                      </picture>
                     ) : (
                       <ResponsivePhoto
                         basePath={story.photo}
@@ -327,13 +355,29 @@ export default function WeddingsPage() {
                 <div className="overflow-hidden rounded-2xl">
                   <div className="aspect-[4/3] w-full">
                     {chapter.isStaticImage ? (
-                      <img
-                        src={chapter.photo}
-                        alt={chapter.alt}
-                        width={1200}
-                        height={900}
-                        className={`h-full w-full object-cover ${chapter.imageClassName}`}
-                      />
+                      <picture>
+                        {chapter.avifSrcSet ? (
+                          <source
+                            type="image/avif"
+                            srcSet={chapter.avifSrcSet}
+                            sizes="(min-width: 768px) 33vw, 100vw"
+                          />
+                        ) : null}
+                        {chapter.webpSrcSet ? (
+                          <source
+                            type="image/webp"
+                            srcSet={chapter.webpSrcSet}
+                            sizes="(min-width: 768px) 33vw, 100vw"
+                          />
+                        ) : null}
+                        <img
+                          src={chapter.photo}
+                          alt={chapter.alt}
+                          width={1200}
+                          height={900}
+                          className={`h-full w-full object-cover ${chapter.imageClassName}`}
+                        />
+                      </picture>
                     ) : (
                       <ResponsivePhoto
                         basePath={chapter.photo}

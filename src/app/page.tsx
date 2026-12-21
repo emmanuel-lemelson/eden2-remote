@@ -225,7 +225,7 @@ export default function Home() {
                     className="relative flex h-full w-full flex-col items-center justify-center gap-4 bg-cover bg-center"
                     style={{
                       backgroundImage:
-                        "url('/gallery/enhanced/2.avif')",
+                        "url('/gallery/enhanced/2@1200w.webp')",
                     }}
                   >
                     <div className="absolute inset-0 bg-black/45" />
@@ -282,7 +282,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-white animate-fade-up fade-delay-1">
+      <section className="py-10 md:py-14 bg-white">
         <div className="lux-container space-y-8 md:space-y-10">
           <div className="space-y-2">
             <h2 className="text-3xl font-normal tracking-tight text-stone-900 md:text-4xl">
@@ -311,7 +311,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-[#f8f3ea]/70 animate-fade-up fade-delay-1">
+      <section className="py-10 md:py-14 bg-[#f8f3ea]/70">
         <div className="lux-container space-y-8">
           <SectionHeading
             title="Luxury stays, weddings, executive retreats"
@@ -372,7 +372,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-white animate-fade-up fade-delay-2">
+      <section className="py-10 md:py-14 bg-white">
         <div className="lux-container space-y-8">
           <SectionHeading
             eyebrow="Gallery"
@@ -452,7 +452,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)] animate-fade-up">
+      <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)]">
         <div className="lux-container flex flex-col items-center gap-6">
           <div className="flex flex-col items-center gap-3 text-center max-w-3xl">
             <h2 className="text-3xl font-normal text-stone-900 md:text-4xl">What Our Guests Say</h2>
@@ -490,7 +490,7 @@ export default function Home() {
         className="!py-10 md:!py-14"
       />
 
-      <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)] animate-fade-up fade-delay-2">
+      <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)]">
         <div className="lux-container overflow-hidden rounded-3xl border border-white/70 bg-white/90 p-8 text-center shadow-[0_24px_48px_-32px_rgba(58,45,20,0.18)] md:p-12">
           <h2 className="text-3xl font-normal text-stone-900 md:text-4xl">
             Reserve Eden for your next gathering.

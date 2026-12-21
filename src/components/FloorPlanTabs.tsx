@@ -118,12 +118,24 @@ export function FloorPlanTabs() {
 
       <div className="grid gap-5 lg:grid-cols-12 lg:items-stretch">
         <div className="flex items-center justify-center rounded-2xl border border-[#e7dfd1] bg-white p-4 sm:p-6 lg:col-span-7">
-          <img
-            src={active.image}
-            alt={active.alt}
-            loading="lazy"
-            className="h-auto max-h-[420px] w-full object-contain"
-          />
+          <picture className="w-full">
+            <source
+              type="image/avif"
+              srcSet={`${active.image.replace(/\.png$/i, "")}@800w.avif 800w, ${active.image.replace(/\.png$/i, "")}@1200w.avif 1200w`}
+              sizes="(min-width: 1024px) 58vw, 100vw"
+            />
+            <source
+              type="image/webp"
+              srcSet={`${active.image.replace(/\.png$/i, "")}@800w.webp 800w, ${active.image.replace(/\.png$/i, "")}@1200w.webp 1200w`}
+              sizes="(min-width: 1024px) 58vw, 100vw"
+            />
+            <img
+              src={active.image}
+              alt={active.alt}
+              loading="lazy"
+              className="h-auto max-h-[420px] w-full object-contain"
+            />
+          </picture>
         </div>
 
         <div className="flex flex-col justify-center space-y-4 rounded-2xl bg-[#f8f3ea] p-6 sm:p-8 lg:col-span-5">

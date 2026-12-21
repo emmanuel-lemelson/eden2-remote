@@ -66,13 +66,25 @@ export function WeddingBentoShowcase() {
           className={`relative w-full overflow-hidden rounded-2xl sm:rounded-3xl ${space.spanClass}`}
         >
           {space.isStaticImage ? (
-            <img
-              src={space.photo}
-              alt={space.alt}
-              width={1376}
-              height={768}
-              className={`h-full w-full object-cover md:absolute md:inset-0 ${space.imageClassName ?? ""}`}
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/images/weddings-tent-banner@400w.avif?v=3 400w, /images/weddings-tent-banner@800w.avif?v=3 800w, /images/weddings-tent-banner@1200w.avif?v=3 1200w"
+                sizes={space.sizes}
+              />
+              <source
+                type="image/webp"
+                srcSet="/images/weddings-tent-banner@400w.webp?v=3 400w, /images/weddings-tent-banner@800w.webp?v=3 800w, /images/weddings-tent-banner@1200w.webp?v=3 1200w"
+                sizes={space.sizes}
+              />
+              <img
+                src={space.photo}
+                alt={space.alt}
+                width={1376}
+                height={768}
+                className={`h-full w-full object-cover md:absolute md:inset-0 ${space.imageClassName ?? ""}`}
+              />
+            </picture>
           ) : (
             <ResponsivePhoto
               basePath={space.photo}

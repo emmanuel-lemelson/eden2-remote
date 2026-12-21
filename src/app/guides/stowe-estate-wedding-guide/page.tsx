@@ -247,14 +247,26 @@ export default function StoweEstateWeddingGuidePage() {
 
         <div className="lux-container mt-5 md:mt-8">
           <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl md:aspect-auto md:h-[46svh] md:min-h-[300px] md:max-h-[500px] md:rounded-3xl">
-            <img
-              src="/images/weddings-tent-banner.jpg?v=3"
-              alt="Illuminated white sailcloth wedding reception tent at twilight on the grounds of Eden: The Lemelson Estate in Stowe, Vermont"
-              width={2048}
-              height={1143}
-              fetchPriority="high"
-              className="h-full w-full object-cover object-center"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcSet="/images/weddings-tent-banner@400w.avif?v=3 400w, /images/weddings-tent-banner@800w.avif?v=3 800w, /images/weddings-tent-banner@1200w.avif?v=3 1200w"
+                sizes="(min-width: 1152px) 1152px, 100vw"
+              />
+              <source
+                type="image/webp"
+                srcSet="/images/weddings-tent-banner@400w.webp?v=3 400w, /images/weddings-tent-banner@800w.webp?v=3 800w, /images/weddings-tent-banner@1200w.webp?v=3 1200w"
+                sizes="(min-width: 1152px) 1152px, 100vw"
+              />
+              <img
+                src="/images/weddings-tent-banner.jpg?v=3"
+                alt="Illuminated white sailcloth wedding reception tent at twilight on the grounds of Eden: The Lemelson Estate in Stowe, Vermont"
+                width={2048}
+                height={1143}
+                fetchPriority="high"
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
           </div>
         </div>
       </section>

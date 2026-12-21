@@ -82,7 +82,7 @@ export default function RootLayout({
         <div className="flex min-h-screen flex-col">
           <Header />
           <main className="flex-1 space-y-0">
-            <div className="animate-fade-up fade-delay-1">{children}</div>
+            {children}
           </main>
           <Footer />
         </div>

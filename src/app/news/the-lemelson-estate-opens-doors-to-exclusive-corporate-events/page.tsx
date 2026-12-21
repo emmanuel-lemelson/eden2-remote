@@ -50,10 +50,10 @@ export default function CorporateEventsArticle() {
     datePublished: articlePublished,
     dateModified: articlePublished,
     image: [
-      "https://lemelsonestate.com/newsletter%201/DJI_0005.jpg",
-      "https://lemelsonestate.com/newsletter%201/IMG_0954.jpg",
-      "https://lemelsonestate.com/newsletter%201/Screenshot%202025-11-07%20at%206.14.59%E2%80%AFPM.png",
-      "https://lemelsonestate.com/newsletter%201/Screenshot%202025-11-07%20at%206.15.19%E2%80%AFPM.png",
+      "https://lemelsonestate.com/newsletter%201/DJI_0005@1200w.webp",
+      "https://lemelsonestate.com/newsletter%201/IMG_0954@1200w.webp",
+      "https://lemelsonestate.com/newsletter%201/Screenshot-2025-11-07-61459PM@1200w.webp",
+      "https://lemelsonestate.com/newsletter%201/Screenshot-2025-11-07-61519PM@1200w.webp",
     ],
     mainEntityOfPage:
       "https://lemelsonestate.com/news/the-lemelson-estate-opens-doors-to-exclusive-corporate-events/",

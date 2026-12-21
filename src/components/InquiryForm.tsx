@@ -16,7 +16,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     flexibleDates: false,
     flexibleLength: "1 Week",
     customDuration: "",
-    flexibleMonth: "Summer 2026",
+    flexibleMonth: "Anytime",
     guests: "",
     eventType: "Vacation",
     requirements: "",
@@ -155,7 +155,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               flexibleDates: false,
               flexibleLength: "1 Week",
               customDuration: "",
-              flexibleMonth: "Summer 2026",
+              flexibleMonth: "Anytime",
               guests: "",
               eventType: "Vacation",
               requirements: "",
@@ -349,11 +349,11 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                       className={`${inputClass} appearance-none pr-10`}
                     >
                       <option value="Anytime">Anytime / Flexible</option>
-                      <option value="Summer 2026">Summer 2026 (June – Aug)</option>
-                      <option value="Autumn 2026">Autumn 2026 (Sept – Nov)</option>
-                      <option value="Winter 2026">Winter 2026 (Dec – Feb)</option>
+                      <option value="Winter 2026–2027">Winter 2026–2027 (Dec – Feb)</option>
                       <option value="Spring 2027">Spring 2027 (Mar – May)</option>
                       <option value="Summer 2027">Summer 2027 (June – Aug)</option>
+                      <option value="Autumn 2027">Autumn 2027 (Sept – Nov)</option>
+                      <option value="Winter 2027–2028">Winter 2027–2028 (Dec – Feb)</option>
                     </select>
                     <span
                       aria-hidden="true"

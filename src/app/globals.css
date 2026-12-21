@@ -97,33 +97,6 @@ a {
   background: linear-gradient(90deg, var(--color-gold), var(--color-gold-dark));
 }
 
-@keyframes fade-up {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 24px, 0);
-  }
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-.animate-fade-up {
-  animation: fade-up 0.9s ease forwards;
-}
-
-.fade-delay-1 {
-  animation-delay: 0.15s;
-}
-
-.fade-delay-2 {
-  animation-delay: 0.3s;
-}
-
-.fade-delay-3 {
-  animation-delay: 0.45s;
-}
-
 @keyframes testimonial-loading {
   from {
     transform: translateZ(0) scaleX(0);
