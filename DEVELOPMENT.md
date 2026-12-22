@@ -66,6 +66,12 @@ Next.js custom headers in `next.config.ts` do not apply when using `output: "exp
 
 ---
 
+## 🌦️ Weather Strip
+
+[StoweWeather.tsx](src/components/StoweWeather.tsx) is a slim card on the home page with the live seven-day National Weather Service forecast ([stowe-weather.ts](src/lib/stowe-weather.ts)). It needs no API key; the browser asks `api.weather.gov` directly, so `connect-src` in `public/_headers` must allow it.
+
+---
+
 ## 🖼️ Gallery & Media Pipeline
 
 The project features a high-performance, optimized gallery with customized image rendering and Airbnb/VRBO-ready DSLR aesthetics.

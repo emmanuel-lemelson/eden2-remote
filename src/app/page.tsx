@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { AutoPlayVideo } from "@/components/AutoPlayVideo";
+import { StoweWeather } from "@/components/StoweWeather";
 import { WhereToFindUs } from "@/components/WhereToFindUs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
 import { ResponsivePhoto } from "@/components/ResponsivePhoto";
@@ -483,6 +484,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <StoweWeather />
 
       <FaqSection
         title="Questions About Eden in Stowe"
