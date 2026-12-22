@@ -30,7 +30,7 @@ function justify(photos: ChapterPhoto[], target: number): ChapterPhoto[][] {
     best[end] = { cost: Infinity, from: 0 };
     for (let from = end - 1; from >= 0; from--) {
       const total = sumRatios(photos.slice(from, end));
-      const cost = best[from].cost + (target / total - 1) ** 2;
+      const cost = best[from].cost + Math.log(total / target) ** 2;
       if (cost < best[end].cost) best[end] = { cost, from };
       if (total > target * 2) break;
     }

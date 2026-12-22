@@ -23,7 +23,7 @@ const CHAPTERS: ChapterConfig[] = [
     intro: "The house, gardens and pond on 28 private acres.",
     link: { label: "Explore the grounds", href: "/grounds/" },
     seasonal: true,
-    seasonOrder: { winter: [150, 137, 136, 68, 138, 78], autumn: [86, 152, 1, 131, 132] },
+    seasonOrder: { winter: [150, 137, 136, 68, 138, 78], autumn: [86, 131, 152, 1, 132] },
     // A walk around the estate: each line is one subject.
     // Winter opens for the season. Around the end of March, move that first line to
     // just above the last one, so the terrace at dusk leads.
