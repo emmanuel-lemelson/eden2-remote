@@ -19,7 +19,7 @@ export type GallerySeason = "summer" | "autumn" | "winter";
 
 export type ChapterPhoto = GalleryImageItem & {
   id: number;
-  /** Short, human caption shown in the lightbox. */
+  /** Short name for screen readers and analytics; not shown on the page. */
   caption: string;
   season?: GallerySeason;
 };

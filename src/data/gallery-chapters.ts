@@ -10,7 +10,7 @@ import type {
 /**
  * Editorial layer for /gallery. gallery.json (generated) stays the photo
  * inventory; this file decides which chapter each photo belongs to, its order,
- * and the short caption shown in the lightbox.
+ * and its short name for screen readers and analytics.
  *
  * Most credible, highest-resolution photographs come first.
  */
