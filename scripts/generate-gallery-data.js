@@ -30,16 +30,23 @@ const gallerySectionConfig = [
     description: "Aerial views, private tennis court, spring-fed ponds, manicured gardens, and the swimming pool.",
     directory: "Eden-Site Photos",
     photos: [
-      // Hero Row (Winter-First + Signature Aerial):
-      78,  // Winter night-time view of rear facade illuminated
-      68,  // Wide winter exterior elevation under clear blue sky
-      2,   // High-altitude aerial view of pool and residence at sunset (Cover Shot)
-      // Autumn Showcase Band:
-      86,  // High-angle view of estate nestled in red/orange autumn foliage
+      // Hero Row (Winter-First + Signature 3-Season Aerials):
+      136, // Golden-hour winter aerial panorama of estate and mountain valley (Winter Hero)
+      150, // Winter wonderland daytime front entrance matching homepage video poster
+      78,  // Winter twilight front elevation with frost-dusted pines & rose-gold sky
+      68,  // Winter exterior elevation with horse sculpture, sunset alpenglow & glowing windows
+      // Winter Arrival, Pond & Holiday Glow:
+      137, // Winter mirror-reflection view of estate across calm pond at sunrise
+      138, // Full-moon winter twilight over rear lawn with warm amber glowing windows
+      // 3-Season Aerials & Golden-Hour Hero:
+      2,   // High-altitude aerial view of pool and residence at sunset (Summer Cover Shot)
+      140, // 14.2MP sweeping aerial proving 28 private acres beneath Mt. Mansfield ski trails
+      86,  // Widescreen autumn sunset view revealing Mt. Mansfield and vibrant foliage
       131, // High-altitude peak-autumn aerial of estate, pool, two ponds, and tennis court
       1,   // Exterior daytime view of grand front entrance (autumn foliage)
+      141, // Vertical golden-hour turret, stone chimney, and pond reflection
       // Twilight & Resort Pool/Tennis Amenities:
-      3,   // High-angle aerial of front entrance approach at dusk
+      3,   // Front valley aerial revealing Mt. Mansfield ski trails beyond the manor
       87,  // Rear twilight view highlighting pool and warm windows
       113, // Resort-style pool patio with circular hot tub at dusk
       88,  // Pool patio wicker furniture with royal blue cushions
@@ -67,14 +74,16 @@ const gallerySectionConfig = [
       98,  // Great Room panoramic showing soaring double-height ceilings, timber trusses, Chesterfield sofas (Cover)
       121, // Grand Great Room with balcony, staircase, Chesterfield sofas & fireplace
       4,   // Great Room looking down from loft walkway onto conversation area
-      // Winter Hearth, Christmas Tree & Grand Piano:
+      // Winter Hearth, Mountain Vista, Christmas Tree & Grand Piano:
       122, // Straight-on fireside seating in Great Room with stone fireplace
+      143, // Palladian arched window framing snowy Mt. Mansfield ski trails from inside the residence
       11,  // Christmas tree glowing with warm lights next to snowy forest window
       101, // Great Room conversation seating next to grand piano and tall windows
-      // Sunroom, Library & Loft:
+      // Sunroom, Parlor, Library & Loft:
       31,  // Sunroom wicker seating showing stone fireplace and lit fire
       30,  // Sunroom featuring custom wicker furniture, stone-tiled floor
-      57,  // Spacious home office/library with wooden desk, stained-glass lamp
+      144, // Refined cream sitting parlor with wet bar and gallery view
+      57,  // Wider 14.2MP executive study facing the round Palladian window
       16,  // Warm, cozy study/media room and library bookshelves
       10,  // Upper-level loft landing with dark wrought-iron chandelier
       99,  // Great Room showing sofas, staircase, loft walkway
@@ -150,7 +159,6 @@ const gallerySectionConfig = [
       91,  // Person soaking in winter steaming hot tub looking at golden sun
       61,  // Guest cross-country skiing under warm winter golden hour sunset
       94,  // Four guests cross-country skiing along snow-covered forest path
-      62,  // Parent pulling two kids on a sled down a snowy slope
       32,  // Roaring outdoor campfire/fire pit with roasting marshmallows
       // Chapter 2: Private Estate Recreation & Summer Hot Tub:
       130, // Lower-level billiards and media lounge framed behind pool table
@@ -167,6 +175,8 @@ const gallerySectionConfig = [
       84,  // Rustic wooden chapel in snowy pine forest with sun rays
       63,  // Magical winter night snow-laden pine forest under starry night sky
       // Chapter 4: Private Estate Weddings Finale:
+      145, // Golden-hour estate wedding portrait beside the reflective pond
+      146, // Autumn bride descending stone steps overlooking the reflective pond
       83,  // Bride and groom embracing in snow courtyard of estate
       82,  // Winter bride in white wedding gown and white fur wrap
       14,  // Indoor portrait of bride and groom on grand wooden staircase

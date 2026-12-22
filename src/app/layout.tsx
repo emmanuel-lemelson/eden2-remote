@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { PostHogProvider } from "@/components/PostHogProvider";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -79,6 +80,7 @@ export default function RootLayout({
         className={`${playfair.variable} ${inter.variable} bg-stone-100 text-stone-900 antialiased`}
         suppressHydrationWarning={true}
       >
+        <PostHogProvider />
         <div className="flex min-h-screen flex-col">
           <Header />
           <main className="flex-1 space-y-0">

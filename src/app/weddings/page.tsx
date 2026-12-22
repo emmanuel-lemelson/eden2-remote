@@ -68,11 +68,11 @@ const weekendChapters = [
     verb: "Event Coordination",
     caption:
       "Optional month-of event management and day-of coordination—guiding planning, contract clarity, logistics, setup, and cleanup.",
-    photo: "/images/wedding-event-coordination.jpg",
+    photo: "/images/wedding-event-coordination.jpg?v=3",
     avifSrcSet:
-      "/images/wedding-event-coordination@400w.avif 400w, /images/wedding-event-coordination@800w.avif 800w, /images/wedding-event-coordination@1200w.avif 1200w",
+      "/images/wedding-event-coordination@400w.avif?v=3 400w, /images/wedding-event-coordination@800w.avif?v=3 800w, /images/wedding-event-coordination@1200w.avif?v=3 1200w",
     webpSrcSet:
-      "/images/wedding-event-coordination@400w.webp 400w, /images/wedding-event-coordination@800w.webp 800w, /images/wedding-event-coordination@1200w.webp 1200w",
+      "/images/wedding-event-coordination@400w.webp?v=3 400w, /images/wedding-event-coordination@800w.webp?v=3 800w, /images/wedding-event-coordination@1200w.webp?v=3 1200w",
     alt: "Bride and groom walking hand-in-hand beside the reflective pond with Eden: The Lemelson Estate and autumn foliage behind them",
     isStaticImage: true,
     imageClassName: "object-center",
@@ -84,11 +84,11 @@ const coupleStories = [
     quote:
       "The estate is immaculate and luxurious, with every amenity (and more) that one would expect in such a fine setting... Eden is an ideal spot for weddings, family reunions, or just an amazing place to stay and soak up the beauty of Vermont in pampered luxury!",
     credit: "John A. · September 2024",
-    photo: "/images/wedding-bride-pond.jpg?v=2",
+    photo: "/images/wedding-bride-pond.jpg?v=3",
     avifSrcSet:
-      "/images/wedding-bride-pond@400w.avif?v=2 400w, /images/wedding-bride-pond@800w.avif?v=2 800w",
+      "/images/wedding-bride-pond@400w.avif?v=3 400w, /images/wedding-bride-pond@800w.avif?v=3 800w",
     webpSrcSet:
-      "/images/wedding-bride-pond@400w.webp?v=2 400w, /images/wedding-bride-pond@800w.webp?v=2 800w",
+      "/images/wedding-bride-pond@400w.webp?v=3 400w, /images/wedding-bride-pond@800w.webp?v=3 800w",
     alt: "Bride walking down stone steps in an ivory long-sleeve gown overlooking the reflective pond at Eden: The Lemelson Estate",
     isStaticImage: true,
   },

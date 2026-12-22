@@ -33,8 +33,21 @@ The application is a **Next.js Static Export (SSG)** deployed to **Cloudflare Pa
 3. **Deploy to Cloudflare Pages via Wrangler**:
    Deploy the compiled `.next-prod/` directory directly to Cloudflare Pages:
    ```bash
-   npx wrangler pages deploy .next-prod --project-name=eden-preview --branch=main
+   CLOUDFLARE_ACCOUNT_ID=912d9bd64db7dac3aa0d53e4de0f67c3 npx wrangler pages deploy .next-prod --project-name=eden-preview --branch=main
    ```
+
+---
+
+## 📊 Analytics (PostHog + Cloudflare Pages Proxy)
+
+The site uses **PostHog** (US Cloud, Project ID `835525`) with a first-party reverse proxy so analytics and session replays stay resilient against ad blockers.
+
+* **Environment variables**: Local configuration lives in `.env.local` (gitignored):
+  * `NEXT_PUBLIC_POSTHOG_KEY` — public write-only PostHog project token (`phc_...`)
+  * `NEXT_PUBLIC_POSTHOG_UI_HOST` — `https://us.posthog.com`
+* **Cloudflare Pages Function proxy**: [functions/ingest/[[path]].js](file:///Users/emmanuel/Developer/eden2/functions/ingest/%5B%5Bpath%5D%5D.js) lives at the repo root (bundled automatically by Wrangler during `wrangler pages deploy .next-prod`). It routes `/ingest/static/*` and `/ingest/array/*` to `us-assets.i.posthog.com` and all other `/ingest/*` traffic to `us.i.posthog.com`, strips cookies, and forwards `cf-connecting-ip` as `x-forwarded-for`.
+* **CSP & Heatmap Viewer**: [public/_headers](file:///Users/emmanuel/Developer/eden2/public/_headers) allows `'self'` plus `https://us.posthog.com`, `https://us-assets.i.posthog.com`, and `https://us.i.posthog.com` for the PostHog Toolbar and in-app Heatmap iframe (`frame-ancestors 'self' https://us.posthog.com`).
+* **Deployment note**: Multiple Cloudflare accounts are authenticated in Wrangler, so always pass `CLOUDFLARE_ACCOUNT_ID=912d9bd64db7dac3aa0d53e4de0f67c3` for non-interactive deploys.
 
 ---
 

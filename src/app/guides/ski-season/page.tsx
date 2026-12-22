@@ -207,6 +207,31 @@ export default function StoweSkiHousePage() {
               </div>
             </div>
           </RevealBlock>
+
+          <RevealBlock delayMs={80}>
+            <div className="grid gap-4 md:grid-cols-12 md:items-stretch">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl md:col-span-7 md:aspect-auto md:min-h-[340px]">
+                <ResponsivePhoto
+                  basePath="/gallery/Eden-Site%20Photos/143"
+                  alt="Snowy Mount Mansfield ski trails seen through an arched window inside Eden: The Lemelson Estate"
+                  sizes="(min-width: 768px) 58vw, 100vw"
+                  width={1448}
+                  height={1086}
+                  className="h-full w-full object-cover md:absolute md:inset-0"
+                />
+              </div>
+              <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl md:col-span-5 md:aspect-auto md:min-h-[340px]">
+                <ResponsivePhoto
+                  basePath="/gallery/Eden-Site%20Photos/149"
+                  alt="Mount Mansfield under winter clouds above the forest near Eden Estate"
+                  sizes="(min-width: 768px) 40vw, 100vw"
+                  width={1086}
+                  height={1448}
+                  className="h-full w-full object-cover object-center md:absolute md:inset-0"
+                />
+              </div>
+            </div>
+          </RevealBlock>
         </div>
       </section>
 

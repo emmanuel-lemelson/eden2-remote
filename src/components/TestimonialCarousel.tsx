@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { captureEvent } from "@/lib/analytics";
 
 function getPlatformUrl(platform: string): string {
   const norm = platform.toLowerCase().trim();
@@ -37,6 +38,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        data-analytics-context="review_badge"
         className={`${baseClass} ${className}`}
         aria-label="View verified listing on Airbnb"
       >
@@ -64,6 +66,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        data-analytics-context="review_badge"
         className={`${baseClass} ${className}`}
         aria-label="View verified listing on Vrbo"
       >
@@ -81,6 +84,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        data-analytics-context="review_badge"
         className={`${baseClass} ${className}`}
         aria-label="View verified listing on The Knot"
       >
@@ -108,6 +112,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        data-analytics-context="review_badge"
         className={`${baseClass} ${className}`}
         aria-label="View verified listing on WeddingWire"
       >
@@ -125,6 +130,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        data-analytics-context="review_badge"
         className={`${baseClass} ${className}`}
         aria-label="View verified page on Facebook"
       >
@@ -143,6 +149,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        data-analytics-context="review_badge"
         className={`${baseClass} ${className}`}
         aria-label="View verified listing on Zola"
       >
@@ -159,6 +166,7 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
       href={url}
       target="_blank"
       rel="noopener noreferrer"
+      data-analytics-context="review_badge"
       className={`${baseClass} text-stone-700 ${className}`}
       aria-label={`View verified listing on ${platform}`}
     >
@@ -241,11 +249,25 @@ export function TestimonialCarousel({
   });
 
   const handlePrev = () => {
-    setPage((prev) => (prev - 1 + totalPages) % totalPages);
+    const nextPage = (safePage - 1 + totalPages) % totalPages;
+    setPage(nextPage);
+    captureEvent("testimonial_carousel_navigated", {
+      direction: "prev",
+      page_index: nextPage,
+      total_pages: totalPages,
+      page_path: window.location.pathname,
+    });
   };
 
   const handleNext = () => {
-    setPage((prev) => (prev + 1) % totalPages);
+    const nextPage = (safePage + 1) % totalPages;
+    setPage(nextPage);
+    captureEvent("testimonial_carousel_navigated", {
+      direction: "next",
+      page_index: nextPage,
+      total_pages: totalPages,
+      page_path: window.location.pathname,
+    });
   };
 
   return (
@@ -316,7 +338,15 @@ export function TestimonialCarousel({
                 <button
                   key={`review-page-${idx}`}
                   type="button"
-                  onClick={() => setPage(idx)}
+                  onClick={() => {
+                    setPage(idx);
+                    captureEvent("testimonial_carousel_navigated", {
+                      direction: "dot",
+                      page_index: idx,
+                      total_pages: totalPages,
+                      page_path: window.location.pathname,
+                    });
+                  }}
                   aria-label={`Show review group ${idx + 1}`}
                   className={`h-2 rounded-full transition-all duration-200 ${
                     isActive ? "w-6 bg-stone-900" : "w-2 bg-stone-400/60 hover:bg-stone-600"

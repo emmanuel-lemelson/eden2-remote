@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { captureEvent } from "@/lib/analytics";
 
 interface FloorSpec {
   id: string;
@@ -102,7 +103,16 @@ export function FloorPlanTabs() {
                 type="button"
                 role="tab"
                 aria-selected={isSelected}
-                onClick={() => setActiveId(floor.id)}
+                onClick={() => {
+                  if (floor.id !== active.id) {
+                    captureEvent("floor_plan_tab_selected", {
+                      floor_id: floor.id,
+                      floor_label: floor.label,
+                      page_path: window.location.pathname,
+                    });
+                  }
+                  setActiveId(floor.id);
+                }}
                 className={`cursor-pointer whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition duration-200 ${
                   isSelected
                     ? "bg-[#111111] text-white"

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { captureEvent } from "@/lib/analytics";
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -129,7 +130,14 @@ export function Header() {
           <button
             type="button"
             aria-label="Open navigation menu"
-            onClick={() => setIsMenuOpen((prev) => !prev)}
+            onClick={() => {
+              const nextOpen = !isMenuOpen;
+              setIsMenuOpen(nextOpen);
+              captureEvent("mobile_menu_toggled", {
+                open: nextOpen,
+                page_path: window.location.pathname,
+              });
+            }}
             className="flex h-12 w-12 items-center justify-center text-stone-800 transition duration-200 hover:text-stone-950 active:scale-95"
           >
             <span className="sr-only">Toggle menu</span>
@@ -229,10 +237,21 @@ export function Header() {
               onClick={() => {
                 if (isExperiencesOpen && isHoverPreviewRef.current) {
                   isHoverPreviewRef.current = false;
+                  captureEvent("nav_explore_opened", {
+                    trigger: "desktop_click",
+                    page_path: window.location.pathname,
+                  });
                   return;
                 }
                 isHoverPreviewRef.current = false;
-                setIsExperiencesOpen((prev) => !prev);
+                const nextOpen = !isExperiencesOpen;
+                setIsExperiencesOpen(nextOpen);
+                if (nextOpen) {
+                  captureEvent("nav_explore_opened", {
+                    trigger: "desktop_click",
+                    page_path: window.location.pathname,
+                  });
+                }
               }}
               className={`group relative inline-flex cursor-pointer items-center gap-1.5 whitespace-nowrap pb-1 transition-colors duration-200 ${
                 isExperiencesActive || isExperiencesOpen
@@ -463,7 +482,16 @@ export function Header() {
               <button
                 type="button"
                 aria-expanded={isMobileExperiencesOpen}
-                onClick={() => setIsMobileExperiencesOpen((prev) => !prev)}
+                onClick={() => {
+                  const nextOpen = !isMobileExperiencesOpen;
+                  setIsMobileExperiencesOpen(nextOpen);
+                  if (nextOpen) {
+                    captureEvent("nav_explore_opened", {
+                      trigger: "mobile_toggle",
+                      page_path: window.location.pathname,
+                    });
+                  }
+                }}
                 className="inline-flex cursor-pointer items-center gap-2 py-2 text-left text-2xl font-semibold tracking-tight leading-snug"
               >
                 <span

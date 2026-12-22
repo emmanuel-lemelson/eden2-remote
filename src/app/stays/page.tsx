@@ -135,8 +135,29 @@ const suiteHighlights = [
     title: "Nursery, Kids & Guest Apartment",
     detail: "Dedicated nursery, bunk rooms, lower-level game room, and a private two-bedroom Guest Apartment.",
     photo: "/gallery/Eden-Site%20Photos/127",
-    alt: "Sunlit nursery corner with cream wooden crib and upholstered reading armchair at Eden Estate",
-    imgClassName: "h-full w-full object-cover object-[50%_66%] lg:object-[50%_62%]",
+    alt: "Sunlit family guest suite with a bed, wooden crib, reading armchair, and bright windows at Eden Estate",
+    imgClassName: "h-full w-full object-cover object-center",
+  },
+];
+
+const additionalInteriorHighlights = [
+  {
+    title: "Sitting Parlor & Wet Bar",
+    detail: "White cabinets, built-in wet bar, and sofa seating opening into the gallery hallway.",
+    photo: "/gallery/Eden-Site%20Photos/144",
+    alt: "Cream sitting parlor with a wet bar, white cabinetry, sofa, and doorway to the gallery hallway at Eden Estate",
+  },
+  {
+    title: "Vaulted Guest Bedroom",
+    detail: "High ceiling, arched windows, and white shutters looking out onto the grounds.",
+    photo: "/gallery/Eden-Site%20Photos/147",
+    alt: "Vaulted guest bedroom with arched windows and white shutters at Eden Estate",
+  },
+  {
+    title: "Sage Marble Whirlpool Bath",
+    detail: "En-suite bath with a whirlpool soaking tub and glass walk-in shower.",
+    photo: "/gallery/Eden-Site%20Photos/148",
+    alt: "Sage marble en-suite bathroom with a whirlpool tub and walk-in shower at Eden Estate",
   },
 ];
 
@@ -419,6 +440,27 @@ export default function StaysPage() {
                   <div className="p-4 sm:p-5">
                     <h3 className="text-lg font-medium text-[#1f1b17]">{suite.title}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-[#44403c]">{suite.detail}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-3">
+              {additionalInteriorHighlights.map((item) => (
+                <div key={item.title} className="overflow-hidden rounded-2xl bg-[#f8f3ea]">
+                  <div className="aspect-[4/3] w-full overflow-hidden">
+                    <ResponsivePhoto
+                      basePath={item.photo}
+                      alt={item.alt}
+                      sizes="(min-width: 640px) 32vw, 100vw"
+                      width={1200}
+                      height={900}
+                      className="h-full w-full object-cover object-center"
+                    />
+                  </div>
+                  <div className="p-4 sm:p-5">
+                    <h3 className="text-lg font-medium text-[#1f1b17]">{item.title}</h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-[#44403c]">{item.detail}</p>
                   </div>
                 </div>
               ))}

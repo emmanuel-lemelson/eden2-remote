@@ -53,7 +53,7 @@ const experienceCards = [
     description: "Discreet leadership offsites.",
     href: "/retreats/",
     cta: "Explore Corporate Retreats",
-    photo: "/gallery/Eden-Site%20Photos/99",
+    photo: "/gallery/Eden-Site%20Photos/98",
     alt: "Sunlit Great Room with leather Chesterfield sofas, dining area, and arched mountain windows at Eden Estate",
     imgClass: "h-full w-full object-cover object-center transition duration-700 ease-out group-hover:scale-[1.03]",
   },
@@ -215,9 +215,10 @@ export default function Home() {
                   <AutoPlayVideo
                     className="h-full w-full object-cover"
                     src={heroVideoUrl}
-                    poster="/images/home-hero-poster@1280w.webp"
-                    posterAvifSrcSet="/images/home-hero-poster@480w.avif 480w, /images/home-hero-poster@800w.avif 800w, /images/home-hero-poster@1280w.avif 1280w"
-                    posterSrcSet="/images/home-hero-poster@480w.webp 480w, /images/home-hero-poster@800w.webp 800w, /images/home-hero-poster@1280w.webp 1280w"
+                    // Seasonal poster: autumn originals are preserved at /images/home-hero-poster@*.{avif,webp}
+                    poster="/images/home-hero-poster-winter@1280w.webp"
+                    posterAvifSrcSet="/images/home-hero-poster-winter@480w.avif 480w, /images/home-hero-poster-winter@800w.avif 800w, /images/home-hero-poster-winter@1280w.avif 1280w"
+                    posterSrcSet="/images/home-hero-poster-winter@480w.webp 480w, /images/home-hero-poster-winter@800w.webp 800w, /images/home-hero-poster-winter@1280w.webp 1280w"
                     posterSizes="(min-width: 1152px) 1152px, 100vw"
                   />
                 ) : (

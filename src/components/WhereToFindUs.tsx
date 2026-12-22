@@ -96,7 +96,10 @@ export function WhereToFindUs({
   containerClassName = ""
    }: WhereToFindUsProps) {
   return (
-    <div className={`flex flex-col items-center gap-6 text-center text-stone-900 md:gap-8 ${className}`}>
+    <div
+      data-analytics-context="where_to_find_us"
+      className={`flex flex-col items-center gap-6 text-center text-stone-900 md:gap-8 ${className}`}
+    >
       <h2 className="![font-family:var(--font-body)] text-sm font-semibold uppercase tracking-[0.16em] text-stone-700 text-balance sm:text-base">
         {title}
       </h2>

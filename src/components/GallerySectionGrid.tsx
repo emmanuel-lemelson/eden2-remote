@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "reac
 import type { ReactNode } from "react";
 import { GalleryImage } from "@/components/GalleryImage";
 import { GalleryLightbox, type LightboxPhoto } from "@/components/GalleryLightbox";
+import { captureEvent } from "@/lib/analytics";
 import type { GallerySection } from "@/types/gallery";
 
 /**
@@ -274,6 +275,7 @@ function BalancedMasonry({
 
 export function GallerySectionGrid({ sections }: Props) {
   const [activePhotoIndex, setActivePhotoIndex] = useState<number | null>(null);
+  const viewedCountRef = useRef(0);
 
   const allPhotos = useMemo<LightboxPhoto[]>(
     () =>
@@ -289,6 +291,34 @@ export function GallerySectionGrid({ sections }: Props) {
       ),
     [sections],
   );
+
+  const openPhoto = (index: number) => {
+    setActivePhotoIndex(index);
+    viewedCountRef.current = 1;
+    const photo = allPhotos[index];
+    if (photo) {
+      captureEvent("gallery_photo_opened", {
+        section_title: photo.sectionTitle,
+        photo_index: index,
+        photo_alt: photo.resolvedAlt,
+        total_photos: allPhotos.length,
+      });
+    }
+  };
+
+  const handleLightboxIndexChange = (index: number) => {
+    setActivePhotoIndex(index);
+    viewedCountRef.current += 1;
+    const photo = allPhotos[index];
+    if (photo) {
+      captureEvent("gallery_lightbox_navigated", {
+        section_title: photo.sectionTitle,
+        photo_index: index,
+        photo_alt: photo.resolvedAlt,
+        photos_viewed_count: viewedCountRef.current,
+      });
+    }
+  };
 
   // Dynamic layout renderer based on image counts to ensure visual balance
   function renderSectionPhotos(section: GallerySection, sectionStartIndex: number) {
@@ -310,7 +340,7 @@ export function GallerySectionGrid({ sections }: Props) {
         <div className="w-full flex justify-center">
           <button
             type="button"
-            onClick={() => setActivePhotoIndex(absoluteIndex)}
+            onClick={() => openPhoto(absoluteIndex)}
             aria-label={`View full photo in ${section.title}`}
             className="group relative block cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 w-full"
             style={{ maxWidth: isPortrait ? "420px" : "1000px" }}
@@ -358,7 +388,7 @@ export function GallerySectionGrid({ sections }: Props) {
               <button
                 key={img.src}
                 type="button"
-                onClick={() => setActivePhotoIndex(abs)}
+                onClick={() => openPhoto(abs)}
                 aria-label={`View full photo ${idx + 1} of 2 in ${section.title}`}
                 className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
               >
@@ -392,7 +422,7 @@ export function GallerySectionGrid({ sections }: Props) {
               <button
                 key={img.src}
                 type="button"
-                onClick={() => setActivePhotoIndex(abs)}
+                onClick={() => openPhoto(abs)}
                 aria-label={`View full photo ${idx + 1} of 2 in ${section.title}`}
                 className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
               >
@@ -424,7 +454,7 @@ export function GallerySectionGrid({ sections }: Props) {
             {/* Landscape photo (takes 3/5 width) */}
             <button
               type="button"
-              onClick={() => setActivePhotoIndex(landscapeAbs)}
+              onClick={() => openPhoto(landscapeAbs)}
               aria-label={`View full landscape photo in ${section.title}`}
               className="md:col-span-3 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[320px] sm:h-[400px] md:h-[460px]"
             >
@@ -447,7 +477,7 @@ export function GallerySectionGrid({ sections }: Props) {
             {/* Portrait photo (takes 2/5 width) */}
             <button
               type="button"
-              onClick={() => setActivePhotoIndex(portraitAbs)}
+              onClick={() => openPhoto(portraitAbs)}
               aria-label={`View full portrait photo in ${section.title}`}
               className="md:col-span-2 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[320px] sm:h-[400px] md:h-[460px]"
             >
@@ -486,7 +516,7 @@ export function GallerySectionGrid({ sections }: Props) {
                 <button
                   key={img.src}
                   type="button"
-                  onClick={() => setActivePhotoIndex(absoluteIndex)}
+                  onClick={() => openPhoto(absoluteIndex)}
                   aria-label={`View full photo ${idx + 1} of 3 in ${section.title}`}
                   className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
                 >
@@ -537,7 +567,7 @@ export function GallerySectionGrid({ sections }: Props) {
             {/* Left featured large horizontal banner */}
             <button
               type="button"
-              onClick={() => setActivePhotoIndex(featuredAbs)}
+              onClick={() => openPhoto(featuredAbs)}
               aria-label={`View full featured photo in ${section.title}`}
               className="md:col-span-8 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[320px] sm:h-[450px] md:h-[500px]"
             >
@@ -566,7 +596,7 @@ export function GallerySectionGrid({ sections }: Props) {
                   <button
                     key={img.src}
                     type="button"
-                    onClick={() => setActivePhotoIndex(absoluteIndex)}
+                    onClick={() => openPhoto(absoluteIndex)}
                     aria-label={`View full photo ${idx + 2} of 3 in ${section.title}`}
                     className="flex-1 group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900 h-[200px] md:h-[238px]"
                   >
@@ -620,7 +650,7 @@ export function GallerySectionGrid({ sections }: Props) {
           {/* Top wide horizontal collage hero */}
           <button
             type="button"
-            onClick={() => setActivePhotoIndex(featuredAbs)}
+            onClick={() => openPhoto(featuredAbs)}
             aria-label={`View full featured photo in ${section.title}`}
             className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
           >
@@ -649,7 +679,7 @@ export function GallerySectionGrid({ sections }: Props) {
                 <button
                   key={img.src}
                   type="button"
-                  onClick={() => setActivePhotoIndex(absoluteIndex)}
+                  onClick={() => openPhoto(absoluteIndex)}
                   aria-label={`View full photo ${idx + 2} of 4 in ${section.title}`}
                   className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/60 bg-[rgba(248,243,234,0.85)] p-0 text-left shadow-sm transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
                 >
@@ -681,7 +711,7 @@ export function GallerySectionGrid({ sections }: Props) {
       <BalancedMasonry
         section={section}
         sectionStartIndex={sectionStartIndex}
-        onSelectPhoto={setActivePhotoIndex}
+        onSelectPhoto={openPhoto}
       />
     );
   }
@@ -716,8 +746,11 @@ export function GallerySectionGrid({ sections }: Props) {
       <GalleryLightbox
         photos={allPhotos}
         activeIndex={activePhotoIndex}
-        onChangeIndex={setActivePhotoIndex}
-        onClose={() => setActivePhotoIndex(null)}
+        onChangeIndex={handleLightboxIndexChange}
+        onClose={() => {
+          setActivePhotoIndex(null);
+          viewedCountRef.current = 0;
+        }}
       />
     </>
   );

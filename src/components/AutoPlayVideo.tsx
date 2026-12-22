@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { captureEvent } from '@/lib/analytics';
 
 type AutoPlayVideoProps = {
   src: string;
@@ -30,6 +31,17 @@ export function AutoPlayVideo({
   const [shouldLoad, setShouldLoad] = useState(false);
   const [videoFailed, setVideoFailed] = useState(false);
   const [showPoster, setShowPoster] = useState(true);
+  const failureTrackedRef = useRef(false);
+
+  const reportVideoFailure = (reason: string) => {
+    if (failureTrackedRef.current) return;
+    failureTrackedRef.current = true;
+    captureEvent('hero_video_failed', {
+      src,
+      reason,
+      page_path: window.location.pathname,
+    });
+  };
 
   useEffect(() => {
     const node = ref.current;
@@ -75,6 +87,7 @@ export function AutoPlayVideo({
     const handleError = () => {
       setVideoFailed(true);
       setShowPoster(true);
+      reportVideoFailure('media_error');
     };
 
     // Handle video load failures
@@ -120,6 +133,7 @@ export function AutoPlayVideo({
             } catch {
               // If still can't play after loading, fall back to poster image
               setVideoFailed(true);
+              reportVideoFailure('autoplay_blocked');
             } finally {
               node.removeEventListener('canplay', onCanPlay);
               node.removeEventListener('canplaythrough', onCanPlay);
@@ -136,10 +150,12 @@ export function AutoPlayVideo({
               // Network error - video failed to load
               setVideoFailed(true);
               setShowPoster(true);
+              reportVideoFailure('network_error');
             } else if (node.readyState === 0) {
               // Still no data after 8 seconds - likely a loading issue
               setVideoFailed(true);
               setShowPoster(true);
+              reportVideoFailure('load_timeout');
             }
           }, 8000);
           

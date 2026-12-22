@@ -28,7 +28,7 @@ export function ResponsivePhoto({
   if (maxWidth !== 800 && HIGH_RES_PHOTOS.has(decodeURI(basePath))) {
     widths.push(1600, 2000);
   }
-  const assetVersion = "20261203";
+  const assetVersion = "20261221";
   const buildSrcSet = (ext: "avif" | "webp") =>
     widths.map((w) => `${basePath}@${w}w.${ext}?v=${assetVersion} ${w}w`).join(", ");
   const avifSrcSet = buildSrcSet("avif");

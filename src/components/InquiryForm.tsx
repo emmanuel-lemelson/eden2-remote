@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { captureEvent } from "@/lib/analytics";
 
 interface InquiryFormProps {
   endpoint?: string;
@@ -32,13 +33,36 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     error: null,
   });
 
+  const hasStartedRef = useRef(false);
+
+  const trackFormStart = () => {
+    if (hasStartedRef.current) return;
+    hasStartedRef.current = true;
+    captureEvent("inquiry_form_started", {
+      source_page: window.location.pathname,
+    });
+  };
+
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    trackFormStart();
     const { name, value, type } = e.target;
     if (type === "checkbox") {
       const checked = (e.target as HTMLInputElement).checked;
       setFormData((prev) => ({ ...prev, [name]: checked }));
+      if (name === "flexibleDates") {
+        captureEvent("inquiry_date_mode_toggled", {
+          date_mode: checked ? "flexible" : "specific",
+          source_page: window.location.pathname,
+        });
+      }
     } else {
       setFormData((prev) => ({ ...prev, [name]: value }));
+      if (name === "eventType") {
+        captureEvent("inquiry_purpose_selected", {
+          event_type: value,
+          source_page: window.location.pathname,
+        });
+      }
     }
   };
 
@@ -71,27 +95,50 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
 
       if (response.ok) {
         setStatus({ submitting: false, succeeded: true, error: null });
+        captureEvent("inquiry_submitted", {
+          event_type: formData.eventType,
+          date_mode: formData.flexibleDates ? "flexible" : "specific",
+          guests: formData.guests || "unspecified",
+          flexible_month: formData.flexibleDates ? formData.flexibleMonth : null,
+          stay_length: formData.flexibleDates ? stayLength : null,
+          check_in: !formData.flexibleDates ? formData.checkIn || null : null,
+          check_out: !formData.flexibleDates ? formData.checkOut || null : null,
+          has_phone: Boolean(formData.phone.trim()),
+          has_notes: Boolean(formData.requirements.trim()),
+          source_page: window.location.pathname,
+        });
       } else {
         const data = await response.json();
-        if (data.errors) {
-          setStatus({
-            submitting: false,
-            succeeded: false,
-            error: data.errors.map((err: { message: string }) => err.message).join(", "),
-          });
-        } else {
-          setStatus({
-            submitting: false,
-            succeeded: false,
-            error: "An error occurred. Please check your information and try again.",
-          });
-        }
+        const errorMessage = data.errors
+          ? data.errors.map((err: { message: string }) => err.message).join(", ")
+          : "An error occurred. Please check your information and try again.";
+        setStatus({
+          submitting: false,
+          succeeded: false,
+          error: errorMessage,
+        });
+        captureEvent("inquiry_submit_failed", {
+          error_type: "http_error",
+          status_code: response.status,
+          error_message: errorMessage,
+          event_type: formData.eventType,
+          source_page: window.location.pathname,
+        });
       }
     } catch {
+      const errorMessage =
+        "Unable to submit your inquiry. Please check your internet connection and try again.";
       setStatus({
         submitting: false,
         succeeded: false,
-        error: "Unable to submit your inquiry. Please check your internet connection and try again.",
+        error: errorMessage,
+      });
+      captureEvent("inquiry_submit_failed", {
+        error_type: "network_error",
+        status_code: null,
+        error_message: errorMessage,
+        event_type: formData.eventType,
+        source_page: window.location.pathname,
       });
     }
   };
@@ -114,8 +161,8 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           Inquiry received
         </h2>
         <p className="mx-auto mt-3 max-w-md text-[15px] text-[#44403c] leading-relaxed">
-          Thank you, <span className="font-medium text-[#1f1b17]">{formData.name}</span>. We have received your stay request.
-          A member of our team will contact you at <span className="font-medium text-[#1f1b17]">{formData.email}</span> to confirm availability.
+          Thank you, <span data-ph-mask className="font-medium text-[#1f1b17]">{formData.name}</span>. We have received your stay request.
+          A member of our team will contact you at <span data-ph-mask className="font-medium text-[#1f1b17]">{formData.email}</span> to confirm availability.
         </p>
 
         {/* Summary Details */}
@@ -160,6 +207,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               eventType: "Vacation",
               requirements: "",
             });
+            hasStartedRef.current = false;
             setStatus({ submitting: false, succeeded: false, error: null });
           }}
           className="mt-7 inline-flex items-center text-sm font-medium text-[#1f1b17] underline decoration-[#d2c4a3] underline-offset-4 transition hover:text-[#6f5a2e] cursor-pointer"
@@ -177,7 +225,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
 
   return (
     <div className="rounded-2xl border border-[#e5ddd0] bg-[#fdfbf7] p-5 sm:p-6 md:p-7">
-      <form onSubmit={handleSubmit} className="space-y-4">
+      <form onSubmit={handleSubmit} onFocus={trackFormStart} className="space-y-4">
         {/* Row 1: Name & Email */}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <div className="space-y-1">

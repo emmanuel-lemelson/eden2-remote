@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { PerfectReviewsBadge, PlatformBadge } from "@/components/TestimonialCarousel";
+import { captureEvent } from "@/lib/analytics";
 import type { NormalizedReview } from "@/types/reviews";
 
 type NormalizedPayload = {
@@ -82,7 +83,16 @@ function ReviewCard({ r, className = "" }: { r: NormalizedReview; className?: st
       {long && (
         <button
           type="button"
-          onClick={() => setExpanded((s) => !s)}
+          onClick={() => {
+            if (!expanded) {
+              captureEvent("review_expanded", {
+                reviewer: r.reviewer,
+                platform: r.platform,
+                review_title: r.title ?? null,
+              });
+            }
+            setExpanded((s) => !s);
+          }}
           className="mt-1.5 inline-flex min-h-9 w-fit cursor-pointer items-center gap-1 text-sm font-semibold text-stone-900 underline decoration-stone-400 underline-offset-4 transition-colors hover:text-[#8f7845] hover:decoration-[#8f7845] focus:outline-none focus-visible:text-[#8f7845]"
           aria-expanded={expanded}
         >

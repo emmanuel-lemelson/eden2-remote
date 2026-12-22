@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "routePath": "/ingest/:path*",
+      "mountPath": "/ingest",
+      "method": "",
+      "module": [
+        "ingest/[[path]].js:onRequest"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

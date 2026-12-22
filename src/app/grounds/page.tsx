@@ -183,7 +183,18 @@ export default function GroundsPage() {
           </RevealBlock>
 
           <RevealBlock delayMs={40}>
-            <div className="grid gap-4 md:grid-cols-12 md:items-stretch">
+            <div className="space-y-4">
+              <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl">
+                <ResponsivePhoto
+                  basePath="/gallery/Eden-Site%20Photos/140"
+                  alt="Wide aerial view of Eden: The Lemelson Estate's 28 private acres below the Mount Mansfield ski trails in Stowe, Vermont"
+                  sizes="(min-width: 1280px) 1152px, 100vw"
+                  width={1600}
+                  height={900}
+                  className="h-full w-full object-cover object-center"
+                />
+              </div>
+              <div className="grid gap-4 md:grid-cols-12 md:items-stretch">
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl md:col-span-7 md:aspect-auto">
                 <ResponsivePhoto
                   basePath="/gallery/Eden-Site%20Photos/111"
@@ -220,6 +231,7 @@ export default function GroundsPage() {
                     />
                   </div>
                 </div>
+              </div>
               </div>
             </div>
           </RevealBlock>
