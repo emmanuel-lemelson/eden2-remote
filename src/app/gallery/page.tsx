@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { SectionHeading } from "@/components/SectionHeading";
-import { GallerySectionGrid } from "@/components/GallerySectionGrid";
-import type { GallerySection } from "@/types/gallery";
-import galleryData from "@/data/gallery.json";
+import { GalleryChapters } from "@/components/GalleryChapters";
+import { galleryChapters } from "@/data/gallery-chapters";
 
 export const dynamic = "force-static";
 
@@ -33,50 +31,41 @@ export const metadata: Metadata = {
 };
 
 export default function GalleryPage() {
-  const gallerySections: GallerySection[] = galleryData;
-
   return (
-    <div>
-      <section className="pt-8 pb-8">
-        <div className="lux-container space-y-4">
-          <Breadcrumbs
-            items={[
-              { name: "Home", href: "/" },
-              { name: "Gallery", href: "/gallery/" },
-            ]}
-          />
-          <SectionHeading
-            eyebrow="Gallery"
-            as="h1"
-            title="Scenes from Eden"
-            description="Explore the estate through curated imagery"
-            align="left"
-          />
-        </div>
-      </section>
-
-      <section className="pb-12">
-        <GallerySectionGrid sections={gallerySections} />
-      </section>
-
-      <section className="lux-section !pt-4 md:!pt-8">
-        <div className="lux-container">
-          <div className="overflow-hidden rounded-3xl border border-stone-200/70 bg-white/80 px-6 py-10 text-center md:px-12 md:py-14">
-          <h2 className="text-3xl font-normal text-stone-900 text-balance md:text-4xl">
-            Tailored for Every Guest
-          </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-base text-stone-700 text-pretty">
-            From kids’ activities to spa treatments and chef-prepared dinners, there’s something for everyone at Eden.
+    <div className="bg-[#fdfbf7]">
+      <section className="lux-container pb-5 pt-6 md:pb-7 md:pt-8">
+        <Breadcrumbs
+          items={[
+            { name: "Home", href: "/" },
+            { name: "Gallery", href: "/gallery/" },
+          ]}
+        />
+        <div className="mt-1">
+          <h1 className="text-[clamp(2.5rem,4.6vw,4rem)] font-normal leading-[1.05] tracking-[-0.02em] text-[#1f1b17]">
+            Scenes from Eden
+          </h1>
+          <p className="mt-3 text-base leading-[1.6] text-[#575049] text-pretty md:text-lg">
+            A private mountain estate in Stowe, Vermont.
           </p>
-          <Link
-            href="/contact"
-            prefetch={true}
-            className="mt-8 inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
-          >
-            Connect with the Team
-          </Link>
         </div>
-          </div>
+      </section>
+
+      <GalleryChapters chapters={galleryChapters} />
+
+      <section className="lux-container py-24 text-center md:py-32">
+        <h2 className="text-[clamp(2rem,3.6vw,3rem)] font-normal leading-[1.1] tracking-[-0.015em] text-[#1f1b17]">
+          Make Eden yours
+        </h2>
+        <p className="mx-auto mt-4 max-w-md text-[17px] leading-[1.6] text-[#575049] text-pretty">
+          Our team will be glad to arrange your stay, celebration or retreat.
+        </p>
+        <Link
+          href="/contact"
+          prefetch={true}
+          className="mt-8 inline-flex items-center rounded-full bg-[#111111] px-8 py-3.5 text-[15px] font-semibold !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
+        >
+          Connect with the Team
+        </Link>
       </section>
     </div>
   );

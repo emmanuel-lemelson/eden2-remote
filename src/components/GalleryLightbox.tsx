@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo } from "react";
 import Lightbox, { type SlideImage } from "yet-another-react-lightbox";
 import Counter from "yet-another-react-lightbox/plugins/counter";
@@ -8,15 +9,11 @@ import Zoom from "yet-another-react-lightbox/plugins/zoom";
 import "yet-another-react-lightbox/styles.css";
 import "yet-another-react-lightbox/plugins/counter.css";
 import "yet-another-react-lightbox/plugins/thumbnails.css";
-import type { GalleryImageItem } from "@/types/gallery";
-
-export type LightboxPhoto = GalleryImageItem & {
-  sectionTitle: string;
-  resolvedAlt: string;
-};
+import { captureEvent } from "@/lib/analytics";
+import type { ChapterPhoto } from "@/types/gallery";
 
 type Props = {
-  photos: LightboxPhoto[];
+  photos: ChapterPhoto[];
   activeIndex: number | null;
   onChangeIndex: (index: number) => void;
   onClose: () => void;
@@ -54,7 +51,7 @@ function parseSrcSet(
   return parsed.length > 0 ? parsed : undefined;
 }
 
-function getThumbSrc(photo: LightboxPhoto): string {
+function getThumbSrc(photo: ChapterPhoto): string {
   if (photo.srcset) {
     const firstEntry = photo.srcset.split(",")[0]?.trim();
     const url = firstEntry?.split(/\s+/)[0];
@@ -63,7 +60,7 @@ function getThumbSrc(photo: LightboxPhoto): string {
   return bustUrl(photo.src);
 }
 
-function getBestSrc(photo: LightboxPhoto): string {
+function getBestSrc(photo: ChapterPhoto): string {
   if (photo.srcset) {
     const entries = photo.srcset.split(",").map((p) => p.trim()).filter(Boolean);
     const lastEntry = entries[entries.length - 1];
@@ -83,7 +80,7 @@ export function GalleryLightbox({
     () =>
       photos.map((photo) => ({
         src: getBestSrc(photo),
-        alt: photo.resolvedAlt,
+        alt: photo.alt,
         width: photo.width,
         height: photo.height,
         srcSet: parseSrcSet(photo.srcset, photo.width, photo.height),
@@ -93,7 +90,7 @@ export function GalleryLightbox({
   );
 
   const isOpen = activeIndex !== null && photos[activeIndex] !== undefined;
-  const currentSection = isOpen ? photos[activeIndex].sectionTitle : "";
+  const caption = isOpen ? photos[activeIndex].caption : "";
 
   return (
     <Lightbox
@@ -111,6 +108,8 @@ export function GalleryLightbox({
       }}
       carousel={{
         finite: true,
+        // Also sets how many thumbnails show on each side.
+        preload: 4,
         padding: 0,
         spacing: "16px",
         imageFit: "contain",
@@ -138,23 +137,24 @@ export function GalleryLightbox({
         gap: 8,
         imageFit: "cover",
         vignette: true,
-        showToggle: true,
-      }}
-      counter={{
-        container: {
-          style: {
-            top: "10px",
-            left: "16px",
-          },
-        },
+        showToggle: false,
       }}
       render={{
         buttonZoom: () => null,
         controls: () =>
-          currentSection ? (
-            <div className="eden-lightbox-section-pill" aria-live="polite">
-              {currentSection}
-            </div>
+          caption ? (
+            <>
+              <div className="eden-lightbox-caption" aria-live="polite">
+                {caption}
+              </div>
+              <Link
+                href="/contact/"
+                className="eden-lightbox-inquire"
+                onClick={() => captureEvent("gallery_lightbox_inquire", { photo_caption: caption })}
+              >
+                <span>Inquire about Eden</span>
+              </Link>
+            </>
           ) : null,
       }}
       className="eden-lightbox"

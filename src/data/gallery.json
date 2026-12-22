@@ -12,7 +12,6 @@
       138,
       2,
       140,
-      86,
       131,
       1,
       141,
@@ -28,7 +27,6 @@
       132,
       110,
       118,
-      119,
       77,
       120
     ],
@@ -104,15 +102,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 5016,
         "height": 2823
-      },
-      {
-        "src": "/gallery/enhanced/86@1200w.webp",
-        "alt": "Widescreen autumn sunset aerial view of Eden: The Lemelson Estate nestled amid vivid crimson and amber foliage with Mount Mansfield rising beneath a warm golden-pink sky. [Season: Autumn] [Lighting: Warm golden sunset] [Content: Autumn aerial, Mount Mansfield, colorful foliage, estate exterior]",
-        "srcset": "/gallery/enhanced/86@400w.webp 400w, /gallery/enhanced/86@800w.webp 800w, /gallery/enhanced/86@1200w.webp 1200w, /gallery/enhanced/86@1600w.webp 1600w, /gallery/enhanced/86@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/86@400w.avif 400w, /gallery/enhanced/86@800w.avif 800w, /gallery/enhanced/86@1200w.avif 1200w, /gallery/enhanced/86@1600w.avif 1600w, /gallery/enhanced/86@2000w.avif 2000w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1672,
-        "height": 941
       },
       {
         "src": "/gallery/Eden-Site%20Photos/131@1200w.webp",
@@ -250,15 +239,6 @@
         "height": 1448
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/119@1200w.webp",
-        "alt": "Two ornate stone cherub urn planters overflowing with red roses and lush greenery along a stone garden terrace, surrounded by birch trees and bright blooming flowers. [Season: Summer] [Lighting: Bright sunny daylight] [Content: Cherub stone planters, red roses, garden terrace]",
-        "srcset": "/gallery/Eden-Site%20Photos/119@400w.webp 400w, /gallery/Eden-Site%20Photos/119@800w.webp 800w, /gallery/Eden-Site%20Photos/119@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/119@400w.avif 400w, /gallery/Eden-Site%20Photos/119@800w.avif 800w, /gallery/Eden-Site%20Photos/119@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
-      },
-      {
         "src": "/gallery/Eden-Site%20Photos/77@1200w.webp",
         "alt": "Close-up of another vintage, rustic white iron or stone urn planter overflowing with soft pink roses. A green lawn and another planter are blurred in the background. [Season: Summer] [Lighting: Warm, sunny daylight] [Content: Rose planter, white urn, pink roses, garden details]",
         "srcset": "/gallery/Eden-Site%20Photos/77@400w.webp 400w, /gallery/Eden-Site%20Photos/77@800w.webp 800w, /gallery/Eden-Site%20Photos/77@1200w.webp 1200w",
@@ -297,9 +277,7 @@
       16,
       10,
       99,
-      9,
-      19,
-      15
+      9
     ],
     "images": [
       {
@@ -436,24 +414,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1086,
         "height": 1448
-      },
-      {
-        "src": "/gallery/enhanced/19@1200w.webp",
-        "alt": "Close-up detail of a silver-threaded damask upholstered sofa with decorative pillows, set against classic light beige walls with white wainscoting and crown molding. A silver candlestick stands on a side console next to the sofa. [Season: Indoor] [Lighting: Diffused, soft indoor light] [Content: Sofa close-up, wall paneling, elegant home decor]",
-        "srcset": "/gallery/enhanced/19@400w.webp 400w, /gallery/enhanced/19@800w.webp 800w, /gallery/enhanced/19@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/19@400w.avif 400w, /gallery/enhanced/19@800w.avif 800w, /gallery/enhanced/19@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
-      },
-      {
-        "src": "/gallery/enhanced/15@1200w.webp",
-        "alt": "Macro detail shot of the highly ornate, gold-leaf and silver hand-carved decorative woodwork on a furniture crown or mantelpiece. Highlights a classic hand-carved female bust face medallion in the center surrounded by detailed floral and scroll filigree. [Season: Indoor] [Lighting: Low-key lighting, emphasizing metallic texture and high-relief carving] [Content: Wood carving, ornate detail, craftsmanship, antique furniture]",
-        "srcset": "/gallery/enhanced/15@400w.webp 400w, /gallery/enhanced/15@800w.webp 800w, /gallery/enhanced/15@1200w.webp 1200w",
-        "avifSrcset": "/gallery/enhanced/15@400w.avif 400w, /gallery/enhanced/15@800w.avif 800w, /gallery/enhanced/15@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
       }
     ]
   },
@@ -465,7 +425,6 @@
       22,
       24,
       28,
-      125,
       29,
       17,
       13
@@ -497,15 +456,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1536,
         "height": 1024
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/125@1200w.webp",
-        "alt": "Intimate traditional dining space featuring an inlaid wooden dining table with upholstered armchairs beneath a sculptural antler chandelier, framed by tall garden-view windows. [Season: Summer] [Lighting: Bright natural daylight and warm chandelier glow] [Content: Traditional dining room, antler chandelier, garden view windows]",
-        "srcset": "/gallery/Eden-Site%20Photos/125@400w.webp 400w, /gallery/Eden-Site%20Photos/125@800w.webp 800w, /gallery/Eden-Site%20Photos/125@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/125@400w.avif 400w, /gallery/Eden-Site%20Photos/125@800w.avif 800w, /gallery/Eden-Site%20Photos/125@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/29@1200w.webp",
@@ -542,11 +492,11 @@
     "directory": "Eden-Site Photos",
     "photos": [
       102,
-      126,
       37,
       42,
       38,
       39,
+      151,
       41,
       36,
       33,
@@ -562,15 +512,6 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 4608,
         "height": 3072
-      },
-      {
-        "src": "/gallery/Eden-Site%20Photos/126@1200w.webp",
-        "alt": "Sunlit corner of the Master Suite featuring a carved French-inspired king bed dressed in crisp white linens, vaulted ceiling, warm hardwood floors, and glass French doors opening onto a private wooded deck. [Season: Summer] [Lighting: Soft natural daylight] [Content: Master suite bedroom, French doors, carved king bed, private deck]",
-        "srcset": "/gallery/Eden-Site%20Photos/126@400w.webp 400w, /gallery/Eden-Site%20Photos/126@800w.webp 800w, /gallery/Eden-Site%20Photos/126@1200w.webp 1200w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/126@400w.avif 400w, /gallery/Eden-Site%20Photos/126@800w.avif 800w, /gallery/Eden-Site%20Photos/126@1200w.avif 1200w",
-        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1086,
-        "height": 1448
       },
       {
         "src": "/gallery/Eden-Site%20Photos/37@1200w.webp",
@@ -607,6 +548,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1535,
         "height": 1025
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/151@1200w.webp",
+        "alt": "Bright guest bedroom beneath a vaulted ceiling, with warm cream walls, a white quilted bed, and an arched window between two plantation-shuttered windows overlooking the lawn. [Season: Summer] [Lighting: Bright, airy daylight] [Content: Guest bedroom, arched window, vaulted ceiling, garden view]",
+        "srcset": "/gallery/Eden-Site%20Photos/151@400w.webp 400w, /gallery/Eden-Site%20Photos/151@800w.webp 800w, /gallery/Eden-Site%20Photos/151@1200w.webp 1200w, /gallery/Eden-Site%20Photos/151@1600w.webp 1600w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/151@400w.avif 400w, /gallery/Eden-Site%20Photos/151@800w.avif 800w, /gallery/Eden-Site%20Photos/151@1200w.avif 1200w, /gallery/Eden-Site%20Photos/151@1600w.avif 1600w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1536,
+        "height": 1024
       },
       {
         "src": "/gallery/Eden-Site%20Photos/41@1200w.webp",

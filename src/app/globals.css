@@ -351,6 +351,65 @@ select:-webkit-autofill:active {
   transition: background-color 5000s ease-in-out 0s;
 }
 
+/* Gallery chapters: justified rows. Every tile's width is proportional to its
+   aspect ratio, so photos keep their proportions and share one height per row.
+   Phones regroup the same tiles: each carries its share of its phone row. */
+.gallery-rows {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery-row {
+  display: contents;
+}
+
+.gallery-tile {
+  /* 0.1px short so rounding never pushes a tile onto the next line. */
+  flex: 0 0 calc((100% - var(--gaps) * 10px) * var(--share) - 0.1px);
+  aspect-ratio: var(--ratio);
+  min-width: 0;
+  /* Keep keyboard focus clear of the sticky bars. */
+  scroll-margin-top: 8.5rem;
+}
+
+.gallery-tile img {
+  transition:
+    opacity 0.5s ease,
+    filter 0.25s ease;
+}
+
+@media (hover: hover) {
+  .gallery-tile:hover img {
+    filter: brightness(0.9);
+  }
+}
+
+@media (min-width: 768px) {
+  .gallery-rows {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 16px;
+  }
+
+  .gallery-row {
+    display: flex;
+    gap: 16px;
+  }
+
+  .gallery-tile {
+    flex: calc(var(--ratio) * 100) 1 0;
+  }
+}
+
+.gallery-nav-scroller {
+  scrollbar-width: none;
+}
+
+.gallery-nav-scroller::-webkit-scrollbar {
+  display: none;
+}
+
 /* Full-screen Gallery Lightbox (yet-another-react-lightbox theme) */
 .eden-lightbox {
   --yarl__color_backdrop: #0b0a09;
@@ -377,12 +436,23 @@ select:-webkit-autofill:active {
   }
 }
 
+/* Counter, caption and close button share one 64px bar. */
 .eden-lightbox .yarl__counter {
+  top: 0;
+  left: 1.5rem;
+  display: flex;
+  height: 64px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
   font-size: 0.875rem;
-  font-weight: 500;
   font-variant-numeric: tabular-nums;
-  letter-spacing: 0.02em;
-  color: rgba(255, 255, 255, 0.92);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Photos never grow past the size they still look natural at. */
+.eden-lightbox .yarl__slide_image {
+  max-width: min(100%, 1120px) !important;
 }
 
 .eden-lightbox .yarl__thumbnails_thumbnail {
@@ -399,31 +469,64 @@ select:-webkit-autofill:active {
   opacity: 1;
 }
 
-.eden-lightbox-section-pill {
+.eden-lightbox-caption {
   position: absolute;
-  top: 16px;
+  top: 0;
   left: 50%;
+  display: flex;
+  height: 64px;
+  align-items: center;
   transform: translateX(-50%);
   z-index: 10;
   pointer-events: none;
-  max-width: min(52vw, 320px);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
+  max-width: 50vw;
+  text-align: center;
+  text-wrap: balance;
+  font-family: var(--font-heading), "Playfair Display", Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.eden-lightbox-inquire {
+  position: absolute;
+  bottom: 0;
+  left: 1.5rem;
+  z-index: 10;
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  font-size: 0.9375rem;
+}
+
+/* The site-wide link reset removes underlines from the anchor itself. */
+.eden-lightbox-inquire span {
   color: rgba(255, 255, 255, 0.85);
-  padding: 5px 14px;
-  border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.1);
+  text-decoration: underline;
+  text-decoration-color: #c2a060;
+  text-underline-offset: 6px;
+}
+
+.eden-lightbox-inquire:hover span {
+  color: #ffffff;
+}
+
+.eden-lightbox-inquire:focus-visible {
+  outline: 2px solid #ffffff;
+}
+
+@media (max-width: 1439px) {
+  .eden-lightbox .yarl__slide {
+    padding-bottom: 56px;
+  }
+
+  .eden-lightbox-inquire {
+    left: 50%;
+    transform: translateX(-50%);
+  }
 }
 
 @media (max-width: 639px) {
-  .eden-lightbox-section-pill {
-    display: none;
-  }
-
   .eden-lightbox .yarl__navigation_prev,
   .eden-lightbox .yarl__navigation_next {
     display: none;

@@ -41,7 +41,6 @@ const gallerySectionConfig = [
       // 3-Season Aerials & Golden-Hour Hero:
       2,   // High-altitude aerial view of pool and residence at sunset (Summer Cover Shot)
       140, // 14.2MP sweeping aerial proving 28 private acres beneath Mt. Mansfield ski trails
-      86,  // Widescreen autumn sunset view revealing Mt. Mansfield and vibrant foliage
       131, // High-altitude peak-autumn aerial of estate, pool, two ponds, and tennis court
       1,   // Exterior daytime view of grand front entrance (autumn foliage)
       141, // Vertical golden-hour turret, stone chimney, and pond reflection
@@ -60,7 +59,6 @@ const gallerySectionConfig = [
       // Manicured Gardens & Sculptures Finale:
       110, // Landscaped stone steps leading up terraced lawn
       118, // Golden-hour close-up of copper giraffe sculptures in bloom
-      119, // Ornate cherub rose urns in lush garden terrace
       77,  // Rustic white urn planter with pink roses
       120  // Stone garden entrance pathway with pink-rose urns and blue double doors
     ],
@@ -89,8 +87,6 @@ const gallerySectionConfig = [
       99,  // Great Room showing sofas, staircase, loft walkway
       // Craftsmanship & Decor Vignettes Finale:
       9,   // Wood-carved stag sculpture on starburst inlaid table
-      19,  // Silver-threaded damask sofa detail against classic white wainscoting
-      15   // Macro detail shot of gold-leaf and silver hand-carved woodwork
     ],
   },
   {
@@ -103,7 +99,6 @@ const gallerySectionConfig = [
       24,  // Gourmet kitchen highlighting custom white cabinets, built-in ovens
       28,  // Formal Great Dining Room set for a dinner party, crystal chandelier
       // Additional Dining & Breakfast Nooks -> Detail:
-      125, // Traditional dining room with sculptural antler chandelier by bay windows
       29,  // Breakfast nook bay windows under high octagonal wood-paneled ceiling
       17,  // Casual dining nook in bay alcove looking at spring blossoms
       13   // Dining table close-up with red wine and leather nailhead chairs
@@ -116,12 +111,12 @@ const gallerySectionConfig = [
     photos: [
       // Hero Row (Top 3 Suites):
       102, // Palatial Master Suite with king bed and private deck exit (Cover)
-      126, // Sunlit French-inspired Master Suite bed and glass doors to deck
       37,  // Spacious guest bedroom with king bed and streaming sunbeams
       // Guest & Family Bedrooms + Dressing Room:
       42,  // Double queen bedroom with premium white linens and wood console
       38,  // Whimsical yellow bedroom with white metal canopy four-poster queen bed
       39,  // Charming guest bedroom with twin beds and patterned quilts
+      151, // Bright guest bedroom with arched window and vaulted ceiling
       41,  // Children's bedroom with white twin bunk bed plus twin bed
       36,  // Spacious custom walk-in dressing room/closet with marble island
       // Cozy Nooks & Welcome Detail Finale:
