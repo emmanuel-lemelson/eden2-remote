@@ -13,7 +13,9 @@
       2,
       140,
       131,
+      86,
       1,
+      152,
       141,
       3,
       87,
@@ -91,8 +93,8 @@
         "srcset": "/gallery/enhanced/2@400w.webp 400w, /gallery/enhanced/2@800w.webp 800w, /gallery/enhanced/2@1200w.webp 1200w, /gallery/enhanced/2@1600w.webp 1600w, /gallery/enhanced/2@2000w.webp 2000w",
         "avifSrcset": "/gallery/enhanced/2@400w.avif 400w, /gallery/enhanced/2@800w.avif 800w, /gallery/enhanced/2@1200w.avif 1200w, /gallery/enhanced/2@1600w.avif 1600w, /gallery/enhanced/2@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 2000,
+        "height": 1333
       },
       {
         "src": "/gallery/Eden-Site%20Photos/140@1200w.webp",
@@ -100,8 +102,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/140@400w.webp 400w, /gallery/Eden-Site%20Photos/140@800w.webp 800w, /gallery/Eden-Site%20Photos/140@1200w.webp 1200w, /gallery/Eden-Site%20Photos/140@1600w.webp 1600w, /gallery/Eden-Site%20Photos/140@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/140@400w.avif 400w, /gallery/Eden-Site%20Photos/140@800w.avif 800w, /gallery/Eden-Site%20Photos/140@1200w.avif 1200w, /gallery/Eden-Site%20Photos/140@1600w.avif 1600w, /gallery/Eden-Site%20Photos/140@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 5016,
-        "height": 2823
+        "width": 2000,
+        "height": 1126
       },
       {
         "src": "/gallery/Eden-Site%20Photos/131@1200w.webp",
@@ -113,6 +115,15 @@
         "height": 1060
       },
       {
+        "src": "/gallery/enhanced/86@1200w.webp",
+        "alt": "Widescreen autumn sunset aerial view of Eden: The Lemelson Estate nestled amid vivid crimson and amber foliage with Mount Mansfield rising beneath a warm golden-pink sky. [Season: Autumn] [Lighting: Warm golden sunset] [Content: Autumn aerial, Mount Mansfield, colorful foliage, estate exterior]",
+        "srcset": "/gallery/enhanced/86@400w.webp 400w, /gallery/enhanced/86@800w.webp 800w, /gallery/enhanced/86@1200w.webp 1200w, /gallery/enhanced/86@1600w.webp 1600w, /gallery/enhanced/86@2000w.webp 2000w",
+        "avifSrcset": "/gallery/enhanced/86@400w.avif 400w, /gallery/enhanced/86@800w.avif 800w, /gallery/enhanced/86@1200w.avif 1200w, /gallery/enhanced/86@1600w.avif 1600w, /gallery/enhanced/86@2000w.avif 2000w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1672,
+        "height": 941
+      },
+      {
         "src": "/gallery/Eden-Site%20Photos/1@1200w.webp",
         "alt": "Exterior daytime view of the estate's grand front entrance. Features stone columns, robust timber framing, a round architectural window, and a unique circular copper-domed wing. Bright autumn foliage with yellow-orange leaves frames the house under a clear, bright blue sky with sharp daylight casting distinct shadows. [Season: Autumn] [Lighting: Bright, direct daylight] [Content: Front elevation, circular driveway, landscaping, stone masonry, architectural exterior]",
         "srcset": "/gallery/Eden-Site%20Photos/1@400w.webp 400w, /gallery/Eden-Site%20Photos/1@800w.webp 800w, /gallery/Eden-Site%20Photos/1@1200w.webp 1200w, /gallery/Eden-Site%20Photos/1@1600w.webp 1600w",
@@ -120,6 +131,15 @@
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
         "width": 1448,
         "height": 1086
+      },
+      {
+        "src": "/gallery/Eden-Site%20Photos/152@1200w.webp",
+        "alt": "Autumn twilight aerial view of Eden: The Lemelson Estate glowing warmly amid peak crimson and amber maple foliage, framed by evergreens and the Green Mountains beneath a rose-gold sunset sky. [Season: Autumn] [Lighting: Warm twilight sunset] [Content: Autumn aerial, glowing facade, fall foliage, Green Mountains, estate exterior]",
+        "srcset": "/gallery/Eden-Site%20Photos/152@400w.webp 400w, /gallery/Eden-Site%20Photos/152@800w.webp 800w, /gallery/Eden-Site%20Photos/152@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/152@400w.avif 400w, /gallery/Eden-Site%20Photos/152@800w.avif 800w, /gallery/Eden-Site%20Photos/152@1200w.avif 1200w",
+        "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
+        "width": 1200,
+        "height": 1200
       },
       {
         "src": "/gallery/Eden-Site%20Photos/141@1200w.webp",
@@ -145,8 +165,8 @@
         "srcset": "/gallery/enhanced/87@400w.webp 400w, /gallery/enhanced/87@800w.webp 800w, /gallery/enhanced/87@1200w.webp 1200w, /gallery/enhanced/87@1600w.webp 1600w, /gallery/enhanced/87@2000w.webp 2000w",
         "avifSrcset": "/gallery/enhanced/87@400w.avif 400w, /gallery/enhanced/87@800w.avif 800w, /gallery/enhanced/87@1200w.avif 1200w, /gallery/enhanced/87@1600w.avif 1600w, /gallery/enhanced/87@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 2000,
+        "height": 1333
       },
       {
         "src": "/gallery/Eden-Site%20Photos/113@1200w.webp",
@@ -154,8 +174,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/113@400w.webp 400w, /gallery/Eden-Site%20Photos/113@800w.webp 800w, /gallery/Eden-Site%20Photos/113@1200w.webp 1200w, /gallery/Eden-Site%20Photos/113@1600w.webp 1600w, /gallery/Eden-Site%20Photos/113@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/113@400w.avif 400w, /gallery/Eden-Site%20Photos/113@800w.avif 800w, /gallery/Eden-Site%20Photos/113@1200w.avif 1200w, /gallery/Eden-Site%20Photos/113@1600w.avif 1600w, /gallery/Eden-Site%20Photos/113@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1920
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "/gallery/enhanced/88@1200w.webp",
@@ -163,8 +183,8 @@
         "srcset": "/gallery/enhanced/88@400w.webp 400w, /gallery/enhanced/88@800w.webp 800w, /gallery/enhanced/88@1200w.webp 1200w, /gallery/enhanced/88@1600w.webp 1600w, /gallery/enhanced/88@2000w.webp 2000w",
         "avifSrcset": "/gallery/enhanced/88@400w.avif 400w, /gallery/enhanced/88@800w.avif 800w, /gallery/enhanced/88@1200w.avif 1200w, /gallery/enhanced/88@1600w.avif 1600w, /gallery/enhanced/88@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 2000,
+        "height": 1333
       },
       {
         "src": "/gallery/Eden-Site%20Photos/69@1200w.webp",
@@ -208,8 +228,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/108@400w.webp 400w, /gallery/Eden-Site%20Photos/108@800w.webp 800w, /gallery/Eden-Site%20Photos/108@1200w.webp 1200w, /gallery/Eden-Site%20Photos/108@1600w.webp 1600w, /gallery/Eden-Site%20Photos/108@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/108@400w.avif 400w, /gallery/Eden-Site%20Photos/108@800w.avif 800w, /gallery/Eden-Site%20Photos/108@1200w.avif 1200w, /gallery/Eden-Site%20Photos/108@1600w.avif 1600w, /gallery/Eden-Site%20Photos/108@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1920
+        "width": 2000,
+        "height": 1500
       },
       {
         "src": "/gallery/Eden-Site%20Photos/132@1200w.webp",
@@ -226,8 +246,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/110@400w.webp 400w, /gallery/Eden-Site%20Photos/110@800w.webp 800w, /gallery/Eden-Site%20Photos/110@1200w.webp 1200w, /gallery/Eden-Site%20Photos/110@1600w.webp 1600w, /gallery/Eden-Site%20Photos/110@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/110@400w.avif 400w, /gallery/Eden-Site%20Photos/110@800w.avif 800w, /gallery/Eden-Site%20Photos/110@1200w.avif 1200w, /gallery/Eden-Site%20Photos/110@1600w.avif 1600w, /gallery/Eden-Site%20Photos/110@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 3413
+        "width": 2000,
+        "height": 2666
       },
       {
         "src": "/gallery/Eden-Site%20Photos/118@1200w.webp",
@@ -267,7 +287,7 @@
       121,
       4,
       122,
-      143,
+      153,
       11,
       101,
       31,
@@ -286,8 +306,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/98@400w.webp 400w, /gallery/Eden-Site%20Photos/98@800w.webp 800w, /gallery/Eden-Site%20Photos/98@1200w.webp 1200w, /gallery/Eden-Site%20Photos/98@1600w.webp 1600w, /gallery/Eden-Site%20Photos/98@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/98@400w.avif 400w, /gallery/Eden-Site%20Photos/98@800w.avif 800w, /gallery/Eden-Site%20Photos/98@1200w.avif 1200w, /gallery/Eden-Site%20Photos/98@1600w.avif 1600w, /gallery/Eden-Site%20Photos/98@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4608,
-        "height": 3072
+        "width": 2000,
+        "height": 1333
       },
       {
         "src": "/gallery/Eden-Site%20Photos/121@1200w.webp",
@@ -301,11 +321,11 @@
       {
         "src": "/gallery/enhanced/4@1200w.webp",
         "alt": "High-angle interior view looking down from the loft walkway onto the Great Room's spacious conversation seating area. Features two button-tufted grey Chesterfield sofas and two matching button-tufted armchairs arranged on a large red-patterned Persian rug around a square coffee table. A mahogany grand piano sits near large windows looking out at green gardens. Highlights polished hardwood floors and the edge of a massive stone fireplace. [Season: Summer] [Lighting: Bright, natural daytime light] [Content: Great room interior, furniture, piano, Persian rug, hardwood floors]",
-        "srcset": "/gallery/enhanced/4@400w.webp 400w, /gallery/enhanced/4@800w.webp 800w, /gallery/enhanced/4@1200w.webp 1200w, /gallery/enhanced/4@1600w.webp 1600w, /gallery/enhanced/4@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/4@400w.avif 400w, /gallery/enhanced/4@800w.avif 800w, /gallery/enhanced/4@1200w.avif 1200w, /gallery/enhanced/4@1600w.avif 1600w, /gallery/enhanced/4@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/4@400w.webp 400w, /gallery/enhanced/4@800w.webp 800w, /gallery/enhanced/4@1200w.webp 1200w, /gallery/enhanced/4@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/4@400w.avif 400w, /gallery/enhanced/4@800w.avif 800w, /gallery/enhanced/4@1200w.avif 1200w, /gallery/enhanced/4@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/Eden-Site%20Photos/122@1200w.webp",
@@ -317,13 +337,13 @@
         "height": 1200
       },
       {
-        "src": "/gallery/Eden-Site%20Photos/143@1200w.webp",
-        "alt": "View from inside Eden: The Lemelson Estate framing snow-covered Mount Mansfield ski trails through the residence's signature Palladian arched window. [Season: Winter] [Lighting: Bright winter daylight] [Content: Palladian arched window, Mount Mansfield ski trails, interior vista]",
-        "srcset": "/gallery/Eden-Site%20Photos/143@400w.webp 400w, /gallery/Eden-Site%20Photos/143@800w.webp 800w, /gallery/Eden-Site%20Photos/143@1200w.webp 1200w, /gallery/Eden-Site%20Photos/143@1600w.webp 1600w",
-        "avifSrcset": "/gallery/Eden-Site%20Photos/143@400w.avif 400w, /gallery/Eden-Site%20Photos/143@800w.avif 800w, /gallery/Eden-Site%20Photos/143@1200w.avif 1200w, /gallery/Eden-Site%20Photos/143@1600w.avif 1600w",
+        "src": "/gallery/Eden-Site%20Photos/153@1200w.webp",
+        "alt": "Unobstructed view from inside Eden: The Lemelson Estate framing snow-covered Mount Mansfield ski trails through the residence's signature Palladian arched window. [Season: Winter] [Lighting: Bright winter daylight] [Content: Palladian arched window, Mount Mansfield ski trails, interior vista]",
+        "srcset": "/gallery/Eden-Site%20Photos/153@400w.webp 400w, /gallery/Eden-Site%20Photos/153@800w.webp 800w, /gallery/Eden-Site%20Photos/153@1200w.webp 1200w",
+        "avifSrcset": "/gallery/Eden-Site%20Photos/153@400w.avif 400w, /gallery/Eden-Site%20Photos/153@800w.avif 800w, /gallery/Eden-Site%20Photos/153@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1448,
-        "height": 1086
+        "width": 1152,
+        "height": 864
       },
       {
         "src": "/gallery/enhanced/11@1200w.webp",
@@ -331,8 +351,8 @@
         "srcset": "/gallery/enhanced/11@400w.webp 400w, /gallery/enhanced/11@800w.webp 800w, /gallery/enhanced/11@1200w.webp 1200w",
         "avifSrcset": "/gallery/enhanced/11@400w.avif 400w, /gallery/enhanced/11@800w.avif 800w, /gallery/enhanced/11@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 1024,
-        "height": 1024
+        "width": 1089,
+        "height": 1444
       },
       {
         "src": "/gallery/Eden-Site%20Photos/101@1200w.webp",
@@ -340,8 +360,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/101@400w.webp 400w, /gallery/Eden-Site%20Photos/101@800w.webp 800w, /gallery/Eden-Site%20Photos/101@1200w.webp 1200w, /gallery/Eden-Site%20Photos/101@1600w.webp 1600w, /gallery/Eden-Site%20Photos/101@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/101@400w.avif 400w, /gallery/Eden-Site%20Photos/101@800w.avif 800w, /gallery/Eden-Site%20Photos/101@1200w.avif 1200w, /gallery/Eden-Site%20Photos/101@1600w.avif 1600w, /gallery/Eden-Site%20Photos/101@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4605,
-        "height": 3072
+        "width": 2000,
+        "height": 1334
       },
       {
         "src": "/gallery/enhanced/31@1200w.webp",
@@ -349,8 +369,8 @@
         "srcset": "/gallery/enhanced/31@400w.webp 400w, /gallery/enhanced/31@800w.webp 800w, /gallery/enhanced/31@1200w.webp 1200w, /gallery/enhanced/31@1600w.webp 1600w, /gallery/enhanced/31@2000w.webp 2000w",
         "avifSrcset": "/gallery/enhanced/31@400w.avif 400w, /gallery/enhanced/31@800w.avif 800w, /gallery/enhanced/31@1200w.avif 1200w, /gallery/enhanced/31@1600w.avif 1600w, /gallery/enhanced/31@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4605,
-        "height": 3072
+        "width": 2000,
+        "height": 1334
       },
       {
         "src": "/gallery/Eden-Site%20Photos/30@1200w.webp",
@@ -358,8 +378,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/30@400w.webp 400w, /gallery/Eden-Site%20Photos/30@800w.webp 800w, /gallery/Eden-Site%20Photos/30@1200w.webp 1200w, /gallery/Eden-Site%20Photos/30@1600w.webp 1600w, /gallery/Eden-Site%20Photos/30@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/30@400w.avif 400w, /gallery/Eden-Site%20Photos/30@800w.avif 800w, /gallery/Eden-Site%20Photos/30@1200w.avif 1200w, /gallery/Eden-Site%20Photos/30@1600w.avif 1600w, /gallery/Eden-Site%20Photos/30@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4611,
-        "height": 3069
+        "width": 2000,
+        "height": 1331
       },
       {
         "src": "/gallery/Eden-Site%20Photos/144@1200w.webp",
@@ -376,8 +396,8 @@
         "srcset": "/gallery/enhanced/57@400w.webp 400w, /gallery/enhanced/57@800w.webp 800w, /gallery/enhanced/57@1200w.webp 1200w, /gallery/enhanced/57@1600w.webp 1600w, /gallery/enhanced/57@2000w.webp 2000w",
         "avifSrcset": "/gallery/enhanced/57@400w.avif 400w, /gallery/enhanced/57@800w.avif 800w, /gallery/enhanced/57@1200w.avif 1200w, /gallery/enhanced/57@1600w.avif 1600w, /gallery/enhanced/57@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4608,
-        "height": 3072
+        "width": 2000,
+        "height": 1333
       },
       {
         "src": "/gallery/enhanced/16@1200w.webp",
@@ -403,8 +423,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/99@400w.webp 400w, /gallery/Eden-Site%20Photos/99@800w.webp 800w, /gallery/Eden-Site%20Photos/99@1200w.webp 1200w, /gallery/Eden-Site%20Photos/99@1600w.webp 1600w, /gallery/Eden-Site%20Photos/99@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/99@400w.avif 400w, /gallery/Eden-Site%20Photos/99@800w.avif 800w, /gallery/Eden-Site%20Photos/99@1200w.avif 1200w, /gallery/Eden-Site%20Photos/99@1600w.avif 1600w, /gallery/Eden-Site%20Photos/99@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4611,
-        "height": 3069
+        "width": 2000,
+        "height": 1331
       },
       {
         "src": "/gallery/Eden-Site%20Photos/9@1200w.webp",
@@ -510,8 +530,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/102@400w.webp 400w, /gallery/Eden-Site%20Photos/102@800w.webp 800w, /gallery/Eden-Site%20Photos/102@1200w.webp 1200w, /gallery/Eden-Site%20Photos/102@1600w.webp 1600w, /gallery/Eden-Site%20Photos/102@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/102@400w.avif 400w, /gallery/Eden-Site%20Photos/102@800w.avif 800w, /gallery/Eden-Site%20Photos/102@1200w.avif 1200w, /gallery/Eden-Site%20Photos/102@1600w.avif 1600w, /gallery/Eden-Site%20Photos/102@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 4608,
-        "height": 3072
+        "width": 2000,
+        "height": 1333
       },
       {
         "src": "/gallery/Eden-Site%20Photos/37@1200w.webp",
@@ -626,8 +646,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/103@400w.webp 400w, /gallery/Eden-Site%20Photos/103@800w.webp 800w, /gallery/Eden-Site%20Photos/103@1200w.webp 1200w, /gallery/Eden-Site%20Photos/103@1600w.webp 1600w, /gallery/Eden-Site%20Photos/103@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/103@400w.avif 400w, /gallery/Eden-Site%20Photos/103@800w.avif 800w, /gallery/Eden-Site%20Photos/103@1200w.avif 1200w, /gallery/Eden-Site%20Photos/103@1600w.avif 1600w, /gallery/Eden-Site%20Photos/103@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2560,
-        "height": 1704
+        "width": 2000,
+        "height": 1331
       },
       {
         "src": "/gallery/enhanced/70@1200w.webp",
@@ -653,8 +673,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/106@400w.webp 400w, /gallery/Eden-Site%20Photos/106@800w.webp 800w, /gallery/Eden-Site%20Photos/106@1200w.webp 1200w, /gallery/Eden-Site%20Photos/106@1600w.webp 1600w, /gallery/Eden-Site%20Photos/106@2000w.webp 2000w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/106@400w.avif 400w, /gallery/Eden-Site%20Photos/106@800w.avif 800w, /gallery/Eden-Site%20Photos/106@1200w.avif 1200w, /gallery/Eden-Site%20Photos/106@1600w.avif 1600w, /gallery/Eden-Site%20Photos/106@2000w.avif 2000w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 3258,
-        "height": 4344
+        "width": 2000,
+        "height": 2667
       },
       {
         "src": "/gallery/enhanced/53@1200w.webp",
@@ -830,11 +850,11 @@
       {
         "src": "/gallery/enhanced/96@1200w.webp",
         "alt": "Professional home fitness center fully equipped with modern cardio gear including a treadmill, stationary bikes, and an elliptical machine, set on a wood floor with rubber mats. Large windows look out on green lawns. [Season: Summer] [Lighting: Bright, natural daylight] [Content: Home gym, fitness center, treadmill, cardio machines, gym interior]",
-        "srcset": "/gallery/enhanced/96@400w.webp 400w, /gallery/enhanced/96@800w.webp 800w, /gallery/enhanced/96@1200w.webp 1200w, /gallery/enhanced/96@1600w.webp 1600w, /gallery/enhanced/96@2000w.webp 2000w",
-        "avifSrcset": "/gallery/enhanced/96@400w.avif 400w, /gallery/enhanced/96@800w.avif 800w, /gallery/enhanced/96@1200w.avif 1200w, /gallery/enhanced/96@1600w.avif 1600w, /gallery/enhanced/96@2000w.avif 2000w",
+        "srcset": "/gallery/enhanced/96@400w.webp 400w, /gallery/enhanced/96@800w.webp 800w, /gallery/enhanced/96@1200w.webp 1200w, /gallery/enhanced/96@1600w.webp 1600w",
+        "avifSrcset": "/gallery/enhanced/96@400w.avif 400w, /gallery/enhanced/96@800w.avif 800w, /gallery/enhanced/96@1200w.avif 1200w, /gallery/enhanced/96@1600w.avif 1600w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 2400,
-        "height": 1600
+        "width": 1448,
+        "height": 1086
       },
       {
         "src": "/gallery/enhanced/90@1200w.webp",
@@ -923,8 +943,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/83@400w.webp 400w, /gallery/Eden-Site%20Photos/83@800w.webp 800w, /gallery/Eden-Site%20Photos/83@1200w.webp 1200w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/83@400w.avif 400w, /gallery/Eden-Site%20Photos/83@800w.avif 800w, /gallery/Eden-Site%20Photos/83@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 1024,
+        "height": 1536
       },
       {
         "src": "/gallery/Eden-Site%20Photos/82@1200w.webp",
@@ -941,8 +961,8 @@
         "srcset": "/gallery/Eden-Site%20Photos/14@400w.webp 400w, /gallery/Eden-Site%20Photos/14@800w.webp 800w, /gallery/Eden-Site%20Photos/14@1200w.webp 1200w",
         "avifSrcset": "/gallery/Eden-Site%20Photos/14@400w.avif 400w, /gallery/Eden-Site%20Photos/14@800w.avif 800w, /gallery/Eden-Site%20Photos/14@1200w.avif 1200w",
         "sizes": "(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw",
-        "width": 896,
-        "height": 1200
+        "width": 1024,
+        "height": 1536
       },
       {
         "src": "/gallery/Eden-Site%20Photos/115@1200w.webp",

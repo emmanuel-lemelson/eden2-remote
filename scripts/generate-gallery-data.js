@@ -42,7 +42,9 @@ const gallerySectionConfig = [
       2,   // High-altitude aerial view of pool and residence at sunset (Summer Cover Shot)
       140, // 14.2MP sweeping aerial proving 28 private acres beneath Mt. Mansfield ski trails
       131, // High-altitude peak-autumn aerial of estate, pool, two ponds, and tennis court
+      86,  // Widescreen autumn sunset aerial of estate with Mount Mansfield ski trails
       1,   // Exterior daytime view of grand front entrance (autumn foliage)
+      152, // Autumn twilight aerial of estate glowing amid peak crimson and amber foliage
       141, // Vertical golden-hour turret, stone chimney, and pond reflection
       // Twilight & Resort Pool/Tennis Amenities:
       3,   // Front valley aerial revealing Mt. Mansfield ski trails beyond the manor
@@ -74,7 +76,7 @@ const gallerySectionConfig = [
       4,   // Great Room looking down from loft walkway onto conversation area
       // Winter Hearth, Mountain Vista, Christmas Tree & Grand Piano:
       122, // Straight-on fireside seating in Great Room with stone fireplace
-      143, // Palladian arched window framing snowy Mt. Mansfield ski trails from inside the residence
+      153, // Palladian arched window framing unobstructed snowy Mt. Mansfield ski trails from inside the residence
       11,  // Christmas tree glowing with warm lights next to snowy forest window
       101, // Great Room conversation seating next to grand piano and tall windows
       // Sunroom, Parlor, Library & Loft:
@@ -247,11 +249,22 @@ async function ensureVariantsForImage(absSrcPath, widths) {
     webp.push(toPublic(webpPath));
     avif.push(toPublic(avifPath));
   }
+  const largestWebpRel = webp[webp.length - 1];
+  let outWidth = metadata.width ?? widths[widths.length - 1];
+  let outHeight = metadata.height ?? widths[widths.length - 1];
+  if (largestWebpRel) {
+    const largestWebpAbs = path.join(process.cwd(), "public", largestWebpRel);
+    if (fs.existsSync(largestWebpAbs)) {
+      const largestMeta = await sharp(largestWebpAbs).metadata();
+      outWidth = largestMeta.width ?? outWidth;
+      outHeight = largestMeta.height ?? outHeight;
+    }
+  }
   return {
     webp,
     avif,
-    width: metadata.width ?? widths[widths.length - 1],
-    height: metadata.height ?? widths[widths.length - 1],
+    width: outWidth,
+    height: outHeight,
   };
 }
 function loadImagesSync(section) {

@@ -23,14 +23,14 @@ const CHAPTERS: ChapterConfig[] = [
     intro: "The house, gardens and pond on 28 private acres.",
     link: { label: "Explore the grounds", href: "/grounds/" },
     seasonal: true,
-    seasonOrder: { winter: [150, 137, 136, 68, 138, 78] },
+    seasonOrder: { winter: [150, 137, 136, 68, 138, 78], autumn: [86, 152, 1, 131, 132] },
     // A walk around the estate: each line is one subject.
     // Winter opens for the season. Around the end of March, move that first line to
     // just above the last one, so the terrace at dusk leads.
     order: [
       ...[136, 150, 137], // the estate in winter
-      ...[87, 1, 120], // the terrace and front entrance
-      ...[2, 131, 140, 3], // the land from above
+      ...[87, 1, 152, 120], // the terrace and front entrance
+      ...[2, 131, 86, 140, 3], // the land from above
       ...[58, 117, 141], // the house from the pond
       ...[108, 132, 111], // the water and tennis court
       ...[110, 118, 77], // the gardens
@@ -43,7 +43,7 @@ const CHAPTERS: ChapterConfig[] = [
     intro: "The Great Room, kitchen, dining rooms and lower-level lounge.",
     link: { label: "Explore dining", href: "/dining/" },
     order: [
-      98, 31, 28, 22, 144, 122, 4, 29, 101, 9, 130, 57, 121, 13, 24, 10, 93, 17, 99, 143, 11,
+      98, 31, 28, 22, 144, 122, 4, 29, 101, 9, 130, 57, 121, 13, 24, 10, 93, 17, 99, 153, 11,
       30, 18, 71, 16,
     ],
   },
@@ -125,6 +125,7 @@ const CAPTIONS: Record<number, string> = {
   82: "A winter bride",
   83: "In the snow",
   84: "St. Katherine Chapel, beside the estate",
+  86: "The estate beneath Mount Mansfield, autumn sunset",
   87: "The terrace at dusk",
   88: "Poolside",
   90: "The hot tub, summer",
@@ -171,6 +172,8 @@ const CAPTIONS: Record<number, string> = {
   146: "Stone steps to the pond",
   150: "The front entrance, winter",
   151: "The arched-window bedroom",
+  152: "The estate in autumn foliage",
+  153: "Mount Mansfield from the house",
 };
 
 function photoId(src: string): number {
