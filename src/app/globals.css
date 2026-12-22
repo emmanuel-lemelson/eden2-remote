@@ -424,12 +424,6 @@ select:-webkit-autofill:active {
   --yarl__counter_filter: none;
   --yarl__button_filter: none;
   --yarl__slide_captions_container_background: transparent;
-  --yarl__controller_touch_action: pinch-zoom;
-}
-
-/* Zoomed in with the device's own pinch: let one finger pan the photo. */
-.eden-lightbox-zoomed {
-  --yarl__controller_touch_action: auto;
 }
 
 .eden-lightbox .yarl__slide {

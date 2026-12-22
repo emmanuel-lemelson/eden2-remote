@@ -100,7 +100,7 @@ function PhotoGrid({
       onClick={() => onOpen(photo)}
       aria-label={`View photo: ${photo.caption}`}
       style={{ "--ratio": ratioOf(photo), ...phoneStyle.get(photo.id) } as CSSProperties}
-      className="gallery-tile relative block cursor-pointer overflow-hidden rounded-xl bg-[#f2e8da] p-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] md:rounded-2xl"
+      className="gallery-tile relative block cursor-zoom-in overflow-hidden rounded-xl bg-[#f2e8da] p-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] md:rounded-2xl"
     >
       <GalleryImage
         src={photo.src}
