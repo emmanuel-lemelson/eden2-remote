@@ -72,7 +72,7 @@ export default function ChapelPage() {
               width={1200}
               height={800}
               priority={true}
-              className="h-full w-full object-cover object-[50%_38%] md:object-[50%_35%]"
+              className="h-full w-full object-cover object-[50%_50%] md:object-[50%_45%] lg:object-[50%_41%]"
             />
           </div>
         </div>

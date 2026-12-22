@@ -177,7 +177,7 @@ export default function StoweFamilyReunionsPage() {
               width={2000}
               height={1333}
               priority={true}
-              className="h-full w-full object-cover object-center"
+              className="h-full w-full object-cover object-center lg:object-top"
             />
           </div>
         </div>
@@ -228,7 +228,7 @@ export default function StoweFamilyReunionsPage() {
                       sizes="(min-width: 768px) 40vw, 50vw"
                       width={2400}
                       height={1600}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-cover object-right"
                     />
                   </div>
                 </div>
@@ -271,7 +271,7 @@ export default function StoweFamilyReunionsPage() {
                   sizes="(min-width: 768px) 58vw, 100vw"
                   width={1448}
                   height={1086}
-                  className="h-full w-full object-cover md:absolute md:inset-0"
+                  className="h-full w-full object-cover object-bottom md:absolute md:inset-0"
                 />
               </div>
 
@@ -332,7 +332,7 @@ export default function StoweFamilyReunionsPage() {
             sizes="(min-width: 768px) 50vw, 100vw"
             width={2560}
             height={1920}
-            className="h-full w-full object-cover md:absolute md:inset-0"
+            className="h-full w-full object-cover object-[20%_50%] md:absolute md:inset-0"
           />
         </div>
 

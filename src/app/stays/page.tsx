@@ -92,6 +92,7 @@ const levels = [
       "Double-height Great Room with stone fireplace and grand piano, formal dining room, chef's kitchen, three-seasons sunroom, music room, second primary suite, and three additional guest bedrooms.",
     photo: "/gallery/Eden-Site%20Photos/99",
     alt: "Double-height Great Room with leather Chesterfield sofas, dining area, and loft walkway at Eden Estate",
+    imgPosition: "lg:object-[50%_70%]",
   },
   {
     name: "Second floor",
@@ -99,6 +100,7 @@ const levels = [
       "Main Primary Suite with private garden balcony, sitting lounge, and marble soaking tub, plus a nursery, executive office, and a private self-contained apartment suite with kitchen, living room, primary bedroom, and twin bedroom.",
     photo: "/gallery/Eden-Site%20Photos/102",
     alt: "Primary king bedroom suite at Eden Estate in Stowe",
+    imgPosition: "lg:object-[50%_65%]",
   },
   {
     name: "Lower level",
@@ -106,6 +108,7 @@ const levels = [
       "Indoor spa suite, dry cedar sauna, steam shower, spacious game and recreation room with pool table and foosball, and private fitness center.",
     photo: "/gallery/Eden-Site%20Photos/18",
     alt: "Lower-level family and media lounge with leather sofas, stone fireplace, and large television at Eden Estate",
+    imgPosition: "lg:object-[50%_78%]",
   },
 ];
 
@@ -122,7 +125,7 @@ const suiteHighlights = [
     detail: "Spacious main-level primary bedroom with an en-suite bath and direct single-floor access.",
     photo: "/gallery/Eden-Site%20Photos/37",
     alt: "First-Floor Primary Suite with king bed at Eden Estate",
-    imgClassName: "h-full w-full object-cover object-center",
+    imgClassName: "h-full w-full object-cover object-right",
   },
   {
     title: "Marble Dressing Room",
@@ -285,7 +288,7 @@ export default function StaysPage() {
               width={2400}
               height={1600}
               priority={true}
-              className="h-full w-full object-cover object-[50%_68%]"
+              className="h-full w-full object-cover object-[50%_68%] lg:object-[50%_82%]"
             />
           </div>
         </div>
@@ -328,7 +331,7 @@ export default function StaysPage() {
                   sizes="(min-width: 768px) 58vw, 100vw"
                   width={2560}
                   height={1920}
-                  className="h-full w-full object-cover md:absolute md:inset-0"
+                  className="h-full w-full object-cover object-[20%_50%] md:absolute md:inset-0"
                 />
               </div>
 
@@ -341,7 +344,7 @@ export default function StaysPage() {
                       sizes="(min-width: 768px) 40vw, 50vw"
                       width={2400}
                       height={1600}
-                      className="h-full w-full object-cover object-[50%_45%]"
+                      className="h-full w-full object-cover object-[50%_78%]"
                     />
                   </div>
                 </div>
@@ -402,7 +405,7 @@ export default function StaysPage() {
                       sizes="(min-width: 1024px) 48vw, 100vw"
                       width={2560}
                       height={1707}
-                      className="h-full w-full object-cover lg:absolute lg:inset-0"
+                      className={`h-full w-full object-cover lg:absolute lg:inset-0 ${lvl.imgPosition}`}
                     />
                   </div>
                 </RevealBlock>

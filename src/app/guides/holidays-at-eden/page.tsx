@@ -146,15 +146,15 @@ export default function HolidaysAtEdenPage() {
         </div>
 
         <div className="w-full md:mx-auto md:mt-8 md:max-w-6xl md:px-10">
-          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-none md:aspect-auto md:h-[50svh] md:min-h-[340px] md:max-h-[540px] md:rounded-3xl">
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-none md:aspect-[19/10] md:rounded-3xl">
             <ResponsivePhoto
-              basePath="/gallery/enhanced/78"
-              alt="Winter twilight exterior of Eden: The Lemelson Estate illuminated with warm interior lights against deep Stowe snow"
+              basePath="/gallery/Eden-Site%20Photos/136"
+              alt="Aerial view of Eden: The Lemelson Estate in snow at sunset, with the pond and Green Mountains in Stowe, Vermont"
               sizes="(min-width: 1280px) 1152px, 100vw"
               width={2400}
               height={1600}
               priority={true}
-              className="h-full w-full object-cover object-center"
+              className="h-full w-full object-cover object-[50%_45%]"
             />
           </div>
         </div>
@@ -181,7 +181,7 @@ export default function HolidaysAtEdenPage() {
                   sizes="(min-width: 768px) 58vw, 100vw"
                   width={1024}
                   height={1024}
-                  className="h-full w-full object-cover md:absolute md:inset-0"
+                  className="h-full w-full object-cover object-[50%_8%] md:absolute md:inset-0"
                 />
               </div>
 

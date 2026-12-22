@@ -12,9 +12,7 @@ import type {
  * inventory; this file decides which chapter each photo belongs to, its order,
  * and the short caption shown in the lightbox.
  *
- * Most credible, highest-resolution photographs come first. With `lead`, the first
- * photo runs full width on phones, so keep heavily edited or low-resolution
- * images out of that first position.
+ * Most credible, highest-resolution photographs come first.
  */
 type ChapterConfig = Omit<GalleryChapter, "photos"> & { order: number[] };
 
@@ -26,7 +24,6 @@ const CHAPTERS: ChapterConfig[] = [
     link: { label: "Explore the grounds", href: "/grounds/" },
     seasonal: true,
     seasonOrder: { winter: [150, 137, 136, 68, 138, 78] },
-    lead: true,
     // A walk around the estate: each line is one subject.
     // Winter opens for the season. Around the end of March, move that first line to
     // just above the last one, so the terrace at dusk leads.
@@ -45,7 +42,6 @@ const CHAPTERS: ChapterConfig[] = [
     title: "Living & Dining",
     intro: "The Great Room, kitchen, dining rooms and lower-level lounge.",
     link: { label: "Explore dining", href: "/dining/" },
-    lead: true,
     order: [
       98, 31, 28, 22, 144, 122, 4, 29, 101, 9, 130, 57, 121, 13, 24, 10, 93, 17, 99, 143, 11,
       30, 18, 71, 16,
@@ -56,7 +52,6 @@ const CHAPTERS: ChapterConfig[] = [
     title: "Bedrooms",
     intro: "Eight bedrooms for up to 20 guests.",
     link: { label: "Plan a stay", href: "/stays/" },
-    lead: true,
     order: [102, 37, 38, 42, 39, 151, 33, 36, 41, 127, 35],
   },
   {
@@ -64,7 +59,6 @@ const CHAPTERS: ChapterConfig[] = [
     title: "Pool & Wellness",
     intro: "The pool, hot tub, sauna, gym and baths.",
     link: { label: "Explore wellness", href: "/wellness/" },
-    lead: true,
     order: [113, 88, 92, 105, 69, 70, 106, 91, 53, 90, 49, 103, 55, 96, 56],
   },
   {
@@ -80,7 +74,6 @@ const CHAPTERS: ChapterConfig[] = [
     title: "Stowe & Beyond",
     intro: "Skiing, trails and village life near the estate.",
     link: { label: "See the ski season guide", href: "/guides/ski-season/" },
-    lead: true,
     order: [135, 81, 133, 61, 94, 134, 114, 84, 32, 63, 95],
   },
 ];

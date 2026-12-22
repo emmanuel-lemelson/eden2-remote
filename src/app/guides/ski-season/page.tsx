@@ -129,15 +129,15 @@ export default function StoweSkiHousePage() {
         </div>
 
         <div className="lux-container mt-5 md:mt-8">
-          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl md:aspect-auto md:h-[46svh] md:min-h-[300px] md:max-h-[500px] md:rounded-3xl">
+          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl md:aspect-[19/10] md:rounded-3xl">
             <ResponsivePhoto
-              basePath="/gallery/enhanced/68"
-              alt="Snow-covered luxury Stowe ski house exterior at Eden: The Lemelson Estate in winter"
+              basePath="/gallery/Eden-Site%20Photos/137"
+              alt="Eden: The Lemelson Estate in Stowe under fresh snow, reflected in the pond"
               sizes="(min-width: 1280px) 1152px, 100vw"
               width={2400}
               height={1600}
               priority={true}
-              className="h-full w-full object-cover object-center"
+              className="h-full w-full object-cover object-[50%_20%]"
             />
           </div>
         </div>
@@ -217,7 +217,7 @@ export default function StoweSkiHousePage() {
                   sizes="(min-width: 768px) 58vw, 100vw"
                   width={1448}
                   height={1086}
-                  className="h-full w-full object-cover md:absolute md:inset-0"
+                  className="h-full w-full object-cover object-center lg:object-[50%_25%] md:absolute md:inset-0"
                 />
               </div>
               <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl md:col-span-5 md:aspect-auto md:min-h-[340px]">
@@ -227,7 +227,7 @@ export default function StoweSkiHousePage() {
                   sizes="(min-width: 768px) 40vw, 100vw"
                   width={1086}
                   height={1448}
-                  className="h-full w-full object-cover object-center md:absolute md:inset-0"
+                  className="h-full w-full object-cover object-[50%_25%] md:absolute md:inset-0"
                 />
               </div>
             </div>

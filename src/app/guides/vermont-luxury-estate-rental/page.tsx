@@ -152,7 +152,7 @@ export default function VermontLuxuryEstateRentalPage() {
       "Guide to renting Eden: The Lemelson Estate—an 11,400 sq ft, 8-bedroom private luxury estate on 28 secluded acres in Stowe, Vermont for groups up to 20 guests.",
     url: PAGE_URL,
     mainEntityOfPage: PAGE_URL,
-    image: [`${PRODUCTION_URL}/gallery/enhanced/3@1200w.webp`],
+    image: [`${PRODUCTION_URL}/gallery/enhanced/2@1200w.webp`],
     about: {
       "@id": `${PRODUCTION_URL}/#vacation-rental`,
     },
@@ -199,10 +199,10 @@ export default function VermontLuxuryEstateRentalPage() {
         </div>
 
         <div className="lux-container mt-3 md:mt-5">
-          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl md:aspect-auto md:h-[46svh] md:min-h-[300px] md:max-h-[500px] md:rounded-3xl">
+          <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl md:aspect-[19/10] md:rounded-3xl">
             <ResponsivePhoto
-              basePath="/gallery/enhanced/3"
-              alt="Aerial front approach of Eden: The Lemelson Estate with circular driveway, clay tennis court, and Green Mountain sunset in Stowe, Vermont"
+              basePath="/gallery/enhanced/2"
+              alt="Aerial view of Eden: The Lemelson Estate at sunset, with the pool, pond and Green Mountains in Stowe, Vermont"
               sizes="(min-width: 1280px) 1152px, 100vw"
               width={2400}
               height={1600}

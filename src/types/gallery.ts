@@ -33,8 +33,6 @@ export type GalleryChapter = {
   seasonal?: boolean;
   /** Photo ids in order for a single season's view; otherwise it follows the chapter. */
   seasonOrder?: Partial<Record<GallerySeason, number[]>>;
-  /** On phones, open with the first photo at full width. */
-  lead?: boolean;
   /** Combined aspect ratio desktop rows aim for; lower means taller rows. */
   rowRatio?: number;
   photos: ChapterPhoto[];

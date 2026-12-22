@@ -213,7 +213,7 @@ export default function DiningPage() {
                       src="/images/private-chef.jpg"
                       alt="Private in-house chef plating a seasonal course for guests at Eden: The Lemelson Estate"
                       loading="lazy"
-                      className="h-full w-full object-cover object-[50%_58%] md:object-[50%_52%]"
+                      className="h-full w-full object-cover object-[50%_58%] md:object-[50%_62%]"
                     />
                   </div>
                 </div>
@@ -339,7 +339,7 @@ export default function DiningPage() {
             sizes="(min-width: 768px) 50vw, 100vw"
             width={1024}
             height={1536}
-            className="h-full w-full object-cover object-[50%_88%] md:absolute md:inset-0 md:object-[50%_86%]"
+            className="h-full w-full object-cover object-bottom md:object-[50%_86%] xl:object-bottom md:absolute md:inset-0"
           />
         </div>
 

@@ -121,7 +121,7 @@ export default function StoweFallFoliagePage() {
               width={1024}
               height={1024}
               priority={true}
-              className="h-full w-full object-cover object-[50%_62%] md:object-[50%_78%]"
+              className="h-full w-full object-cover object-[50%_62%] md:object-[50%_58%]"
             />
           </div>
         </div>

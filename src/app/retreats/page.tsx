@@ -58,6 +58,7 @@ const retreatPillars = [
       "High-speed fiber-optic Wi-Fi covers the residence alongside dedicated private meeting spaces, breakout rooms, an 86-inch smart TV, Sonos audio, a private second-floor executive study, and quiet gathering areas in the Great Room and three-seasons sunroom.",
     photo: "/gallery/Eden-Site%20Photos/99",
     alt: "Double-height Great Room with leather sofas, dining area, and loft walkway at Eden Estate",
+    imgClassName: "h-full w-full object-cover lg:object-[50%_75%] lg:absolute lg:inset-0",
   },
   {
     name: "Chef dining & hospitality",
@@ -72,7 +73,7 @@ const retreatPillars = [
       "Between sessions, step out to Wiessner Woods five minutes on foot, ski Stowe Mountain Resort five minutes away, play on the clay tennis court, or unwind in the private fitness room, dry cedar sauna, steam shower, indoor travertine whirlpool, and year-round 102°F pondside Garden Spa.",
     photo: "/gallery/enhanced/90",
     alt: "Year-round 102°F Garden Spa overlooking the spring-fed pond and Green Mountains at Eden",
-    imgClassName: "h-full w-full object-cover object-[50%_45%] lg:absolute lg:inset-0",
+    imgClassName: "h-full w-full object-cover object-[50%_78%] lg:object-[50%_66%] lg:absolute lg:inset-0",
   },
 ];
 

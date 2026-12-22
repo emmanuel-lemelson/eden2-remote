@@ -68,8 +68,8 @@ const outdoorWaters = [
     title: "Year-round 102°F Garden Spa",
     summary:
       "Set beside the spring-fed pond under the Stowe night sky, our 7-person Garden Spa stays heated to 102°F all year—ready for summer evenings and snowy winter nights alike.",
-    photo: "/gallery/enhanced/92",
-    alt: "Steaming outdoor Garden Spa surrounded by snow and pine trees in winter at Eden Estate",
+    photo: "/gallery/enhanced/90",
+    alt: "Year-round 102°F outdoor Garden Spa bubbling beside the spring-fed pond at Eden Estate",
   },
   {
     title: "Heated pool & in-ground jacuzzi",
@@ -141,15 +141,15 @@ export default function WellnessPage() {
         </div>
 
         <div className="w-full md:mx-auto md:mt-8 md:max-w-6xl md:px-10">
-          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-none md:aspect-auto md:h-[50svh] md:min-h-[340px] md:max-h-[540px] md:rounded-3xl">
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-none md:aspect-[19/10] md:rounded-3xl">
             <ResponsivePhoto
-              basePath="/gallery/enhanced/90"
-              alt="Year-round 102°F outdoor Garden Spa bubbling beside the spring-fed pond at Eden Estate"
+              basePath="/gallery/enhanced/92"
+              alt="Steaming outdoor Garden Spa surrounded by snow and pine trees in winter at Eden Estate"
               sizes="(min-width: 1280px) 1152px, 100vw"
               width={1200}
               height={800}
               priority={true}
-              className="h-full w-full object-cover object-[50%_62%] md:object-[50%_58%]"
+              className="h-full w-full object-cover object-[50%_55%]"
             />
           </div>
         </div>
@@ -201,7 +201,7 @@ export default function WellnessPage() {
                       sizes="(min-width: 768px) 40vw, 50vw"
                       width={1086}
                       height={1448}
-                      className="h-full w-full object-cover object-[50%_45%] md:object-[50%_42%]"
+                      className="h-full w-full object-cover object-[50%_85%]"
                     />
                   </div>
                 </div>
@@ -250,7 +250,7 @@ export default function WellnessPage() {
                     width={1200}
                     height={800}
                     className={`h-full w-full object-cover lg:absolute lg:inset-0 ${
-                      idx === 1 ? "object-[50%_68%] lg:object-[50%_72%]" : "object-[50%_55%] lg:object-[50%_50%]"
+                      idx === 1 ? "object-[50%_68%] lg:object-[50%_72%]" : "object-[50%_74%] lg:object-[50%_66%]"
                     }`}
                   />
                 </div>

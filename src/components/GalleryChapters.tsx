@@ -15,10 +15,8 @@ const SEASONS: { value: GallerySeason | null; label: string }[] = [
   { value: "winter", label: "Winter" },
 ];
 
-/** Combined aspect ratio of a desktop row: two or three photos, about 300px tall. */
-const ROW_RATIO = 3.5;
-/** The same for phones: one landscape at full width, or two photos if one is a portrait. */
-const PHONE_ROW_RATIO = 1.6;
+/** Combined aspect ratio of a desktop row: about three photos, 260px tall. */
+const ROW_RATIO = 4;
 /** Content width of .lux-container on desktop. */
 const GRID_WIDTH = 1072;
 
@@ -44,9 +42,33 @@ function justify(photos: ChapterPhoto[], target: number): ChapterPhoto[][] {
   return rows;
 }
 
+/** Phone rows: one landscape at full width, then two pairs, and so on. Never three across. */
+function phoneLayout(photos: ChapterPhoto[]): ChapterPhoto[][] {
+  const isWide = (photo: ChapterPhoto) => ratioOf(photo) > 1.2;
+  const rows: ChapterPhoto[][] = [];
+  for (let i = 0; i < photos.length; ) {
+    const afterPairs = rows.slice(-2).every((row) => row.length > 1);
+    const alone = isWide(photos[i]) && afterPairs && photos.length - i !== 2;
+    const row = photos.slice(i, i + (alone ? 1 : 2));
+    rows.push(row);
+    i += row.length;
+  }
+  // If a narrow photo is left alone at the end, give the nearest landscape before it
+  // the full width instead, and pair up everything after that.
+  const last = rows.at(-1);
+  if (last?.length === 1 && !isWide(last[0])) {
+    const split = rows.findLastIndex((row) => row.length === 2 && isWide(row[0]));
+    if (split >= 0) {
+      const [wide, ...rest] = rows.splice(split).flat();
+      rows.push([wide]);
+      for (let i = 0; i < rest.length; i += 2) rows.push(rest.slice(i, i + 2));
+    }
+  }
+  return rows;
+}
+
 type GridProps = {
   photos: ChapterPhoto[];
-  lead?: boolean;
   rowRatio?: number;
   loadIndex: number;
   onOpen: (photo: ChapterPhoto) => void;
@@ -54,7 +76,6 @@ type GridProps = {
 
 function PhotoGrid({
   photos,
-  lead,
   rowRatio = ROW_RATIO,
   loadIndex,
   onOpen,
@@ -62,10 +83,7 @@ function PhotoGrid({
   const rows = justify(photos, rowRatio);
 
   // Phones group the same photos into their own rows; each tile carries its share.
-  // There, a lead photo opens the chapter at full width.
-  const phoneRows = lead
-    ? [[photos[0]], ...justify(photos.slice(1), PHONE_ROW_RATIO)]
-    : justify(photos, PHONE_ROW_RATIO);
+  const phoneRows = phoneLayout(photos);
   const phoneStyle = new Map(
     phoneRows.flatMap((items) =>
       items.map((photo) => [
@@ -228,7 +246,6 @@ function Chapter({ chapter, loadIndex, onOpen }: ChapterProps) {
       <PhotoGrid
         key={season}
         photos={photos}
-        lead={chapter.lead && !season}
         rowRatio={season ? undefined : chapter.rowRatio}
         loadIndex={loadIndex}
         onOpen={(photo) => onOpen(chapter, photos, photo)}

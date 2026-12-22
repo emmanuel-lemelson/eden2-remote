@@ -31,7 +31,7 @@ const spaces: SpaceTile[] = [
     alt: "Illuminated white sailcloth wedding reception tent at twilight beside the hydrangea-lined stone wall at Eden: The Lemelson Estate",
     spanClass: "aspect-[4/3] md:col-span-5 md:aspect-auto md:min-h-[300px] lg:min-h-[350px]",
     sizes: "(min-width: 768px) 42vw, 100vw",
-    imageClassName: "object-[58%_55%]",
+    imageClassName: "object-[80%_50%]",
     isStaticImage: true,
   },
   {

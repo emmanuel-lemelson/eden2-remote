@@ -164,7 +164,7 @@ export default function GroundsPage() {
               width={1200}
               height={800}
               priority={true}
-              className="h-full w-full object-cover object-[50%_26%] md:object-[50%_30%]"
+              className="h-full w-full object-cover object-center lg:object-[50%_62%]"
             />
           </div>
         </div>
@@ -202,7 +202,7 @@ export default function GroundsPage() {
                   sizes="(min-width: 768px) 58vw, 100vw"
                   width={1200}
                   height={900}
-                  className="h-full w-full object-cover md:absolute md:inset-0"
+                  className="h-full w-full object-cover object-[20%_50%] md:absolute md:inset-0"
                 />
               </div>
 
@@ -268,7 +268,7 @@ export default function GroundsPage() {
                 sizes="(min-width: 1024px) 48vw, 100vw"
                 width={1086}
                 height={1448}
-                className="h-full w-full object-cover object-[50%_62%] lg:absolute lg:inset-0 lg:object-[50%_58%]"
+                className="h-full w-full object-cover object-[50%_62%] lg:object-center lg:absolute lg:inset-0"
               />
             </div>
           </RevealBlock>
