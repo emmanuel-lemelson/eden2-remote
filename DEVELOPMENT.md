@@ -66,9 +66,22 @@ Next.js custom headers in `next.config.ts` do not apply when using `output: "exp
 
 ---
 
-## 🌦️ Weather Strip
+## 🌦️ Weather Strip & 3D Estate
 
-[StoweWeather.tsx](src/components/StoweWeather.tsx) is a slim card on the home page with the live seven-day National Weather Service forecast ([stowe-weather.ts](src/lib/stowe-weather.ts)). It needs no API key; the browser asks `api.weather.gov` directly, so `connect-src` in `public/_headers` must allow it.
+Two separate sections of the home page:
+
+* [StoweWeather.tsx](src/components/StoweWeather.tsx) is a slim card with the live seven-day National Weather Service forecast ([stowe-weather.ts](src/lib/stowe-weather.ts)).
+* [EdenShowcase.tsx](src/components/EdenShowcase.tsx) shows the estate in 3D at one moment: a winter sunset in light snow. There is no 3D library and there are no model or texture files: the live model in [src/lib/eden3d](src/lib/eden3d) is generated in the browser with WebGL2.
+
+How the 3D works:
+
+* `landscape.ts` holds the land: outlines of the ponds, drive and lawns, the ski trails, and real ground heights for Mt. Mansfield and the grounds (USGS 3DEP survey, public domain; outlines traced from USGS aerial photography). Metres, with the house at the centre and Mansfield towards −z.
+* `house.ts` and `grounds.ts` build the house, trees and winter planting; `mesh.ts` has the shapes, including settled snow. `textures.ts` draws needles, twigs, noise and clouds.
+* `light.ts` sets the sun's place, its colour and the exposure. `shaders.ts` holds the materials, sky and snowfall; `post.ts` the finishing passes.
+* `scene.ts` is the renderer and holds the Front, Ponds and Terrace viewpoints. While the view moves it draws quick pictures, at a lower resolution on slow devices. Once the view rests it blends 24 full-resolution renders, each with slightly different sun, skylight and camera, into one finished picture. It then frees the shadow maps and working copies, and draws only the snow, smoke and lamplight, 30 times a second.
+* It loads only near the section, pauses off screen, gives way to scrolling, and shows a still picture when visitors prefer reduced motion.
+
+Old and basic phones ([eden-device.ts](src/lib/eden-device.ts)), devices without WebGL2, and any device that is too slow (16 seconds to build the model, or 8 on screen without a picture) get finished pictures of the same three views with live snow on top ([EdenStills.tsx](src/components/EdenStills.tsx)). **After changing how the model looks, remake them** with `node scripts/make-eden-stills.js`; the steps are at the top of that file.
 
 ---
 

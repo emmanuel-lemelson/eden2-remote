@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { AutoPlayVideo } from "@/components/AutoPlayVideo";
+import { EdenShowcase } from "@/components/EdenShowcase";
 import { StoweWeather } from "@/components/StoweWeather";
 import { WhereToFindUs } from "@/components/WhereToFindUs";
 import { FaqSection, type FaqItem } from "@/components/FaqSection";
@@ -453,6 +454,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <EdenShowcase />
 
       <section className="py-10 md:py-14 bg-gradient-to-br from-[var(--color-linen)] via-[var(--color-eggshell)] to-[var(--color-cream)]">
         <div className="lux-container flex flex-col items-center gap-6">
