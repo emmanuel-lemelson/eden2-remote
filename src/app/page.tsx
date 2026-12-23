@@ -466,7 +466,7 @@ export default function Home() {
                   </svg>
                 ))}
               </span>
-              <span>5.0 across 62 verified reviews</span>
+              <span>5.0 across 65 verified reviews</span>
             </p>
           </div>
           

@@ -204,7 +204,7 @@ const stayFactRows = [
   },
   {
     spec: "Verified guest rating",
-    details: "5.0 stars across 62 verified reviews on Airbnb, Vrbo, Expedia, The Knot, and Zola.",
+    details: "5.0 stars across 65 verified reviews on Airbnb, Vrbo, Expedia, The Knot, and Zola.",
   },
 ];
 
@@ -302,7 +302,7 @@ export default function StaysPage() {
               Estate at a glance
             </h2>
             <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-              Eden pairs the warmth of a private Vermont mountain home with resort amenities reserved solely for your group, backed by 62 five-star reviews across Airbnb, Vrbo, and more.
+              Eden pairs the warmth of a private Vermont mountain home with resort amenities reserved solely for your group, backed by 65 five-star reviews across Airbnb, Vrbo, and more.
             </p>
           </RevealBlock>
 
@@ -577,7 +577,7 @@ export default function StaysPage() {
               href="/reviews/"
               className="whitespace-nowrap text-[15px] font-medium text-[#f8f3ea] underline underline-offset-4 transition hover:text-white"
             >
-              Read 62 reviews →
+              Read 65 reviews →
             </Link>
           </div>
         </RevealBlock>

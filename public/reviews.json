@@ -1,8 +1,16 @@
 {
   "platforms": {
     "Airbnb": {
-      "total": 13,
+      "total": 14,
       "reviews": [
+        {
+          "reviewer": "Kasania",
+          "date": "Nov 2026",
+          "rating": { "scale": 5, "value": 5 },
+          "trip_type": "Group trip",
+          "title": "Great Stay & Great Host",
+          "review": "Great stay and great host"
+        },
         {
           "reviewer": "Kayli",
           "date": "Feb 2026",
@@ -116,8 +124,23 @@
     },
     "VRBO_Expedia": {
       "note": "These reviews sync on both platforms.",
-      "total": 19,
+      "total": 21,
       "reviews": [
+        {
+          "reviewer": "Kate A.",
+          "date": "Stayed 2 nights in Mar 2026",
+          "rating": { "scale": 10, "value": 10, "label": "Excellent" },
+          "title": "Amazing Stay",
+          "review": "Amazing. Will be back."
+        },
+        {
+          "reviewer": "Lynn H.",
+          "date": "Stayed 5 nights in Jan 2026",
+          "rating": { "scale": 10, "value": 10, "label": "Excellent" },
+          "stayed_with": "Family and young children",
+          "title": "Immaculate Home & Fully Stocked Kitchen",
+          "review": "Fully stocked kitchen for cooking- and every part of the house! House was immaculate. Communication was very good. It’s a beautiful home with all the necessary amenities and then some. Thanks for sharing this amazing house."
+        },
         {
           "reviewer": "Hazel S.",
           "date": "Stayed 7 nights in Jul 2025",
@@ -486,17 +509,17 @@
     }
   },
   "totals": {
-    "Airbnb": 13,
-    "VRBO_Expedia": 19,
+    "Airbnb": 14,
+    "VRBO_Expedia": 21,
     "The_Knot": 10,
     "Zola": 1,
     "Wedding_Wire": 2,
     "Facebook": 17,
-    "overall": 62
+    "overall": 65
   },
   "ai_summary": {
     "note": "AI-generated summary",
     "text": "Eden – The Lemelson Estate in Stowe, Vermont, consistently exceeds guest expectations as a luxurious, well-appointed private retreat ideal for family gatherings, weddings, group getaways, and corporate retreats. Guests describe the home as spacious, immaculate, and thoughtfully designed with a balance of elegance and comfort. The estate offers resort-level amenities—including a heated pool, hot tub, sauna, steam room, tennis court, extensive game room, and lush, walkable grounds—set against the backdrop of Vermont’s breathtaking mountain views. Reviewers highlight the seamless hospitality experience, with owners and staff frequently praised for their warmth, attentiveness, and proactive communication. Guests note the home's versatility for both celebration and relaxation, with amenities catering to all ages, from board games and sleds for kids to private chef dinners and spa services for adults. Its close proximity to ski resorts, hiking, and downtown Stowe complements its peaceful seclusion, creating a rare combination of accessibility and escape. Nearly every review ends with a common sentiment: no one wants to leave—and most plan to return.",
-    "total_reviews": 62
+    "total_reviews": 65
   }
 }

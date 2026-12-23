@@ -137,7 +137,7 @@ const weddingFactRows = [
   },
   {
     spec: "Location & guest reviews",
-    details: "Edson Hill Road area of Stowe, Vermont (~45 min from BTV airport). Rated 5.0 stars across 62 verified reviews on The Knot, Zola, Airbnb, and Vrbo.",
+    details: "Edson Hill Road area of Stowe, Vermont (~45 min from BTV airport). Rated 5.0 stars across 65 verified reviews on The Knot, Zola, Airbnb, and Vrbo.",
   },
 ];
 
@@ -278,7 +278,7 @@ export default function WeddingsPage() {
               Celebrations at Eden
             </h2>
             <p className="text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-              5.0-star rating across 62 verified reviews on Airbnb, Vrbo, The Knot, and Zola.
+              5.0-star rating across 65 verified reviews on Airbnb, Vrbo, The Knot, and Zola.
             </p>
           </RevealBlock>
 
