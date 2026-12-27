@@ -11,16 +11,16 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 const PAGE_URL = `${PRODUCTION_URL}/guides/vermont-luxury-estate-rental/`;
 
 export const metadata: Metadata = {
-  title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
+  title: "Vermont Luxury Estate Rental, Sleeps 22 | Eden",
   description:
-    "11,400 sq ft, 8-bedroom private estate on 28 acres in Stowe for groups up to 20: heated pool, sauna, clay tennis, pets welcome.",
+    "11,400 sq ft, 8-bedroom private estate on 28 acres in Stowe for groups up to 22: heated pool, sauna, clay tennis, pets welcome.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
+    title: "Vermont Luxury Estate Rental, Sleeps 22 | Eden",
     description:
-      "Rent an 11,400 sq ft, 8-bedroom luxury private estate in Vermont on 28 secluded acres in Stowe. Ideal for groups up to 20 guests, with heated pool, 3 spas, sauna, clay tennis court, pets welcome & zero platform fees.",
+      "Rent an 11,400 sq ft, 8-bedroom luxury private estate in Vermont on 28 secluded acres in Stowe. Ideal for groups up to 22 guests, with heated pool, 3 spas, sauna, clay tennis court, pets welcome & zero platform fees.",
     url: PAGE_URL,
     type: "article",
     images: [
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Vermont Luxury Estate Rental, Sleeps 20 | Eden",
+    title: "Vermont Luxury Estate Rental, Sleeps 22 | Eden",
     description:
-      "11,400 sq ft private Vermont mansion on 28 acres in Stowe. Sleeps up to 20 guests across 8 bedrooms with heated pool, 3 spas, cedar sauna, clay tennis court & zero platform fees.",
+      "11,400 sq ft private Vermont mansion on 28 acres in Stowe. Sleeps up to 22 guests across 8 bedrooms with heated pool, 3 spas, cedar sauna, clay tennis court & zero platform fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -84,7 +84,7 @@ const comparisonRows = [
   },
   {
     category: "Group & bedroom fit",
-    eden: "Sleeps up to 20 guests across 8 bedrooms & 8 bathrooms",
+    eden: "Sleeps up to 22 guests across 8 bedrooms & 8 bathrooms",
     resort: "Multi-unit bookings split couples and families across buildings",
     platform: "Often rely on cramped bunk lofts, pull-out sofas, or few bathrooms",
   },
@@ -119,7 +119,7 @@ const estateFaqs: FaqItem[] = [
   {
     question: "Can groups smaller than 20 (or couples and small families) rent the estate?",
     answer:
-      "Yes. Eden is always rented exclusively to one party at a time, with no minimum guest count. Whether you are planning an intimate getaway or a full 20-guest gathering across all 8 bedrooms, your group receives complete privacy across the entire 11,400 sq ft residence and 28 acres.",
+      "Yes. Eden is always rented exclusively to one party at a time, with no minimum guest count. Whether you are planning an intimate getaway or a full 22-guest gathering across all 8 bedrooms, your group receives complete privacy across the entire 11,400 sq ft residence and 28 acres.",
   },
   {
     question: "How are the 8 bedrooms arranged for couples, kids, and grandparents?",
@@ -147,9 +147,9 @@ export default function VermontLuxuryEstateRentalPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Luxury Mansion & Private Estate Rental in Vermont (Sleeps Up to 20)",
+    headline: "Luxury Mansion & Private Estate Rental in Vermont (Sleeps Up to 22)",
     description:
-      "Guide to renting Eden: The Lemelson Estate—an 11,400 sq ft, 8-bedroom private luxury estate on 28 secluded acres in Stowe, Vermont for groups up to 20 guests.",
+      "Guide to renting Eden: The Lemelson Estate—an 11,400 sq ft, 8-bedroom private luxury estate on 28 secluded acres in Stowe, Vermont for groups up to 22 guests.",
     url: PAGE_URL,
     mainEntityOfPage: PAGE_URL,
     image: [`${PRODUCTION_URL}/gallery/enhanced/2@1200w.webp`],
@@ -184,7 +184,7 @@ export default function VermontLuxuryEstateRentalPage() {
             </ScalingHeroTitle>
 
             <p className="mx-auto mt-3 max-w-[56ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              An 11,400 sq ft private mansion on 28 secluded acres in Stowe, Vermont—built for groups up to 20 guests across 8 bedrooms, just five minutes from Stowe Mountain Resort with direct booking and zero third-party fees.
+              An 11,400 sq ft private mansion on 28 secluded acres in Stowe, Vermont—built for groups up to 22 guests across 8 bedrooms, just five minutes from Stowe Mountain Resort with direct booking and zero third-party fees.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
@@ -218,7 +218,7 @@ export default function VermontLuxuryEstateRentalPage() {
         <div className="lux-container space-y-8 md:space-y-12">
           <RevealBlock className="space-y-4">
             <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
-              Built for groups up to 20 guests
+              Built for groups up to 22 guests
             </h2>
             <p className="max-w-[56ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
               Whether you are hosting an intimate family escape or filling all 8 bedrooms, Eden gives everyone room to gather together and retreat in complete privacy across Vermont&apos;s Green Mountains.

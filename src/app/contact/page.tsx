@@ -39,12 +39,12 @@ export default function ContactPage() {
 
       {/* Editorial Header */}
       <section className="pt-6 pb-4 md:pt-9 md:pb-5">
-        <div className="lux-container max-w-4xl">
+        <div className="lux-container">
           <h1 className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
             Plan Your Stay
           </h1>
           <p className="mt-2.5 max-w-xl text-[15px] leading-[1.6] text-[#44403c] text-pretty">
-            Book directly with our estate team to skip third-party platform fees. Submit your desired dates and guest details below to check availability at Eden, or reach us directly via email at{" "}
+            Book directly with our estate team to skip third-party platform fees. Choose your dates to see an estimate and send your request, or email us at{" "}
             <a
               href="mailto:admin@lemelsoncapital.com"
               className="font-medium text-[#1f1b17] underline decoration-[#d2c4a3] underline-offset-4 transition hover:text-[#6f5a2e]"
@@ -57,7 +57,7 @@ export default function ContactPage() {
 
       {/* Main Inquiry Form */}
       <section className="pb-10 md:pb-12">
-        <div className="lux-container max-w-4xl">
+        <div className="lux-container">
           <InquiryForm endpoint="https://formspree.io/f/mlgvzjrj" />
         </div>
       </section>

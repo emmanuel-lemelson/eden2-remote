@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Stowe Estate Wedding Venue, Tented to 300 | Eden",
     description:
-      "Luxury mansion & private estate wedding venue in Stowe, Vermont on 28 private acres. Host Friday–Sunday wedding weekends sleeping 20 overnight across 8 bedrooms with tented meadow receptions up to 300 guests and custom in-house chef menus with zero food & beverage minimums.",
+      "Luxury mansion & private estate wedding venue in Stowe, Vermont on 28 private acres. Host Friday–Sunday wedding weekends sleeping 22 overnight across 8 bedrooms with tented meadow receptions up to 300 guests and custom in-house chef menus with zero food & beverage minimums.",
     url: `${PRODUCTION_URL}/weddings/`,
     type: "website",
     images: [
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Stowe Estate Wedding Venue, Tented to 300 | Eden",
     description:
-      "Luxury mansion & private estate wedding venue in Stowe, VT on 28 private acres. Friday–Sunday wedding weekends sleeping 20 overnight across 8 bedrooms, tented meadow receptions up to 300 guests & custom in-house chef menus with zero food & beverage minimums.",
+      "Luxury mansion & private estate wedding venue in Stowe, VT on 28 private acres. Friday–Sunday wedding weekends sleeping 22 overnight across 8 bedrooms, tented meadow receptions up to 300 guests & custom in-house chef menus with zero food & beverage minimums.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
@@ -117,7 +117,7 @@ const weddingFactRows = [
   },
   {
     spec: "On-site overnight lodging",
-    details: "11,400 sq ft residence with 8 bedrooms and 8 bathrooms sleeping up to 20 overnight guests—ideal for the couple, family, and wedding party.",
+    details: "11,400 sq ft residence with 8 bedrooms and 8 bathrooms sleeping up to 22 overnight guests—ideal for the couple, family, and wedding party.",
   },
   {
     spec: "Buyout & stay formats",
@@ -215,7 +215,7 @@ export default function WeddingsPage() {
               New England&apos;s most prestigious private estate in Stowe, Vermont.
             </p>
             <p className="mx-auto mt-2.5 text-sm font-medium tracking-[0.04em] text-[#6f5a2e] md:text-sm">
-              28 Acres · Sleeps 20 · Tented Receptions up to 300
+              28 Acres · Sleeps 22 · Tented Receptions up to 300
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">

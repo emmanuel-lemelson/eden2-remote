@@ -169,7 +169,7 @@ export default function CorporateEventsArticle() {
                 Skiing at Stowe Mountain Resort
               </figcaption>
             </figure>
-            <span>Nestled in Vermont&apos;s Green Mountains with sweeping views of Mount Mansfield, Eden blends refined hospitality with absolute privacy. The estate offers elegant interiors, dedicated private meeting spaces, breakout rooms, and state-of-the-art support, including high-speed fiber-optic internet throughout. With accommodations for up to <strong className="text-stone-900">20 overnight guests</strong> and capacity for over <strong className="text-stone-900">250+ when tented</strong>, Eden is perfectly suited for gatherings ranging from intimate board meetings to large corporate galas. </span>
+            <span>Nestled in Vermont&apos;s Green Mountains with sweeping views of Mount Mansfield, Eden blends refined hospitality with absolute privacy. The estate offers elegant interiors, dedicated private meeting spaces, breakout rooms, and state-of-the-art support, including high-speed fiber-optic internet throughout. With accommodations for up to <strong className="text-stone-900">22 overnight guests</strong> and capacity for over <strong className="text-stone-900">250+ when tented</strong>, Eden is perfectly suited for gatherings ranging from intimate board meetings to large corporate galas. </span>
 
             <figure className="press-figure-right w-full flex flex-col">
               <div className="overflow-hidden rounded-xl border border-stone-200/60 shadow-[0_8px_24px_-8px_rgba(58,45,20,0.2)] flex-1">

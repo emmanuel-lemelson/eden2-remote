@@ -50,7 +50,7 @@ const CHAPTERS: ChapterConfig[] = [
   {
     id: "bedrooms",
     title: "Bedrooms",
-    intro: "Eight bedrooms for up to 20 guests.",
+    intro: "Eight bedrooms for up to 22 guests.",
     link: { label: "Plan a stay", href: "/stays/" },
     order: [102, 37, 38, 42, 39, 151, 33, 36, 41, 127, 35],
   },

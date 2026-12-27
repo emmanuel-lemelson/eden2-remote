@@ -90,7 +90,7 @@ export function FloorPlanTabs() {
             Architectural floor plans
           </h2>
           <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-            Explore all three levels across 11,400+ square feet to plan suites for multi-generational families and groups of up to 20.
+            Explore all three levels across 11,400+ square feet to plan suites for multi-generational families and groups of up to 22.
           </p>
         </div>
 

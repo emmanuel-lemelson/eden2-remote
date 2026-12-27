@@ -37,7 +37,7 @@ const spaces: SpaceTile[] = [
   {
     id: "great-room",
     name: "Interior Grandeur",
-    subtitle: "11,400 sq ft · Sleeps up to 20",
+    subtitle: "11,400 sq ft · Sleeps up to 22",
     photo: "/gallery/Eden-Site%20Photos/98",
     alt: "Double-height Great Room with soaring arched windows, Chesterfield sofas, grand piano, and dining room beyond at Eden: The Lemelson Estate",
     spanClass: "aspect-[3/2] md:col-span-6",

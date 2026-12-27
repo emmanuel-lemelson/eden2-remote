@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Stowe Holiday Estate Rental: Christmas & NYE | Eden",
     description:
-      "Gather up to 20 guests across 8 bedrooms and 28 private acres in Stowe for Thanksgiving, Christmas, and New Year's Eve—with private chef holiday feasts, bespoke Christmas trees, and steaming winter spas.",
+      "Gather up to 22 guests across 8 bedrooms and 28 private acres in Stowe for Thanksgiving, Christmas, and New Year's Eve—with private chef holiday feasts, bespoke Christmas trees, and steaming winter spas.",
     url: `${PRODUCTION_URL}/guides/holidays-at-eden/`,
     type: "website",
     images: [
@@ -88,7 +88,7 @@ const holidayFaqs: FaqItem[] = [
   {
     question: "How many family members can stay together for the holidays?",
     answer:
-      "Eden sleeps up to 20 overnight guests across 8 bedrooms, 8 bathrooms, and 11,400 square feet—including a main-level primary suite for grandparents, a dedicated nursery, a lower-level game room, and a quiet second-floor guest apartment.",
+      "Eden sleeps up to 22 overnight guests across 8 bedrooms, 8 bathrooms, and 11,400 square feet—including a main-level primary suite for grandparents, a dedicated nursery, a lower-level game room, and a quiet second-floor guest apartment.",
   },
   {
     question: "Are the hot tubs, sauna, and fireplaces available all winter?",
@@ -125,7 +125,7 @@ export default function HolidaysAtEdenPage() {
               Gather three generations around roaring stone hearths, twinkling garlands, and candlelit holiday feasts across 28 secluded Vermont acres.
             </p>
             <p className="mt-2 text-xs font-medium tracking-[0.04em] text-[#6f5a2e] sm:text-sm md:mx-auto">
-              Thanksgiving · Christmas · New Year&apos;s Eve · Sleeps 20 · Private Chef
+              Thanksgiving · Christmas · New Year&apos;s Eve · Sleeps 22 · Private Chef
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-start gap-x-4 gap-y-2 md:mt-6 md:justify-center md:gap-5">

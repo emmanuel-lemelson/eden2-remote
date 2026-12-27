@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Stowe Private Estate Wedding Planning Guide | Eden",
     description:
-      "Complete 2026 guide to private estate weddings in Stowe, VT: estate vs. resort comparison, weekend buyout formats, tented meadow logistics up to 300 guests, on-site lodging for 20, and zero food & beverage minimums.",
+      "Complete 2026 guide to private estate weddings in Stowe, VT: estate vs. resort comparison, weekend buyout formats, tented meadow logistics up to 300 guests, on-site lodging for 22, and zero food & beverage minimums.",
     url: PAGE_URL,
     type: "article",
     images: [
@@ -60,7 +60,7 @@ const estateVsResortRows = [
   },
   {
     factor: "On-site lodging & prep",
-    estate: "11,400 sq ft residence with 8 bedrooms & 8 baths sleeping up to 20 overnight, plus private bridal suite, spa, sauna, pool & game room.",
+    estate: "11,400 sq ft residence with 8 bedrooms & 8 baths sleeping up to 22 overnight, plus private bridal suite, spa, sauna, pool & game room.",
     resort: "Individual hotel rooms split across hallways or buildings with separate spa/amenity fees.",
   },
   {
@@ -84,7 +84,7 @@ const weddingPackages = [
   {
     packageName: "1-Night + Rehearsal Dinner",
     seasonality: "Peak & Off-Peak",
-    notes: "Overnight estate stay for up to 20 guests paired with a private rehearsal gathering on the grounds.",
+    notes: "Overnight estate stay for up to 22 guests paired with a private rehearsal gathering on the grounds.",
   },
   {
     packageName: "2-Nights Intimate Wedding (≤20 guests)",
@@ -94,7 +94,7 @@ const weddingPackages = [
   {
     packageName: "2-Night Wedding Weekend (Fri–Sun)",
     seasonality: "Peak & Off-Peak",
-    notes: "Exclusive weekend buyout sleeping up to 20 overnight across 8 bedrooms, with outdoor Upper Meadow receptions scaling up to 300 guests.",
+    notes: "Exclusive weekend buyout sleeping up to 22 overnight across 8 bedrooms, with outdoor Upper Meadow receptions scaling up to 300 guests.",
   },
   {
     packageName: "7-Night Full Estate Week",
