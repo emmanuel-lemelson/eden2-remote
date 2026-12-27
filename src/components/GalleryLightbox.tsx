@@ -19,7 +19,7 @@ type Props = {
   onClose: () => void;
 };
 
-const ASSET_VERSION = "20261203";
+const ASSET_VERSION = "20261227";
 
 function bustUrl(u: string) {
   return u.includes("?") ? u : `${u}?v=${ASSET_VERSION}`;

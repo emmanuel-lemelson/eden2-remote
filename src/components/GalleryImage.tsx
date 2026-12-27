@@ -81,7 +81,7 @@ export function GalleryImage({
     classes.push(className);
   }
 
-  const ASSET_VERSION = "20261203";
+  const ASSET_VERSION = "20261227";
   const bustUrl = (u: string) => (u.includes("?") ? u : `${u}?v=${ASSET_VERSION}`);
   const bustSrcSet = (set?: string) =>
     set
