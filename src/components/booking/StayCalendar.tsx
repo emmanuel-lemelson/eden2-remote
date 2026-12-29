@@ -26,8 +26,6 @@ interface StayCalendarProps {
   onSelect: (checkIn: string, checkOut: string) => void;
   /** With a wedding package, one choice of start date sets the whole stay. */
   pack?: WeddingPackage | null;
-  /** A daytime event: one date, no nights and no nightly price. */
-  dayOnly?: boolean;
   /** What to say when an open day falls outside the days the package runs. */
   offDayHelp?: (day: string) => React.ReactNode;
   /** Buttons shown beside the status line under the calendar. */
@@ -85,7 +83,7 @@ function Chevron({ direction }: { direction: "left" | "right" }) {
   );
 }
 
-export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack = null, dayOnly = false, offDayHelp, actions }: StayCalendarProps) {
+export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack = null, offDayHelp, actions }: StayCalendarProps) {
   const canStart = (day: string) =>
     pack ? canStartWedding(pack, day, today, booked) : isOpenNight(day, today, booked);
   const firstMonth = today.slice(0, 7);
@@ -104,7 +102,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   const gridRef = useRef<HTMLDivElement>(null);
   const moveFocus = useRef(false);
 
-  const picking = !pack && !dayOnly && Boolean(checkIn && !checkOut);
+  const picking = !pack && Boolean(checkIn && !checkOut);
   const limit = picking ? latestCheckOut(checkIn, booked) : "";
 
   const months: string[] = [];
@@ -146,7 +144,6 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
     if (!first) return;
     if (pack) return onSelect(first, pack.nights ? addDays(first, pack.nights) : "");
     onSelect(day, "");
-    if (dayOnly) return;
 
     // Arriving on the last day shown: bring the departures into view.
     const next = addDays(day, 1);
@@ -214,8 +211,6 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
             ? ", booked"
             : past
               ? ", unavailable"
-              : dayOnly
-                ? ""
               : !pack
                 ? `, ${formatMoney(rate!)} per night`
                 : selectable
@@ -306,7 +301,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
             </svg>
           </label>
         </div>
-        <p className="text-center text-sm leading-5 text-[#57534e]">{dayOnly ? "\u00a0" : monthRates(value, canStart, pack)}</p>
+        <p className="text-center text-sm leading-5 text-[#57534e]">{monthRates(value, canStart, pack)}</p>
         <div aria-hidden="true" className="mt-3 grid grid-cols-7 pb-1.5 text-center text-xs text-[#78716c]">
           {WEEKDAYS.map((weekday) => (
             <span key={weekday}>{weekday}</span>
@@ -327,7 +322,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
 
   const prompt = picking
     ? `Arriving ${shortDay(checkIn)}. Choose your departure.`
-    : `${pack?.prompt ?? (dayOnly ? "Choose your date." : "Choose your arrival.")} We will confirm availability.`;
+    : `${pack?.prompt ?? "Choose your arrival."} We will confirm availability.`;
 
   // The nights so far, or the exact rate of the date being pointed at.
   let detail = "";
@@ -337,7 +332,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   } else if (picking && preview) {
     const nights = nightsBetween(checkIn, preview);
     detail = `${shortDay(checkIn)} to ${shortDay(preview)}, ${nights} ${nights === 1 ? "night" : "nights"}`;
-  } else if (!pack && !dayOnly && !picking) {
+  } else if (!pack && !picking) {
     const pointed = [hovered, focused].find((day) => day && isOpenNight(day, today, booked));
     if (pointed) detail = `${shortDay(pointed)}: ${formatMoney(rateFor(pointed)!)} a night`;
   }

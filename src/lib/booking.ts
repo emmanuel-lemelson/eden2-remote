@@ -88,10 +88,6 @@ export function isValidStay(
   );
 }
 
-export function lowestRate(today: string): number {
-  return Math.min(...RATE_PERIODS.filter((p) => p.to >= today).map((p) => p.rate));
-}
-
 export interface QuoteLine {
   label: string;
   amount: number;
