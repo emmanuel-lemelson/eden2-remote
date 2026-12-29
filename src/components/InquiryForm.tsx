@@ -1,16 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { StayCalendar } from "@/components/booking/StayCalendar";
 import { BOOKED_NIGHTS, FEES, MAX_OVERNIGHT_GUESTS, type NightRange } from "@/data/rates";
 import {
   WEDDING_CHOICES,
   WEDDING_EVENT_FEE,
+  WEDDING_ESTIMATE_EXTRAS_NOTE,
+  WEDDING_EXTRAS_NOTE,
   WEDDING_MAX_EVENT_GUESTS,
   WEDDING_MAX_OVERNIGHT,
   WEDDING_OFF_PEAK_NOTE,
-  WEDDING_TOUR_FEE,
   type WeddingChoice,
 } from "@/data/wedding-packages";
 import { captureEvent } from "@/lib/analytics";
@@ -27,7 +28,7 @@ import {
   nightsBetween,
   quoteStay,
 } from "@/lib/booking";
-import { canStartWedding, guestCount, quoteWedding, weddingMoney, weddingPackage } from "@/lib/wedding";
+import { canStartWedding, guestCount, quoteWedding, weddingMoney, weddingPackage, weddingPrice, weddingStart } from "@/lib/wedding";
 
 interface InquiryFormProps {
   endpoint?: string;
@@ -48,18 +49,27 @@ const EMPTY_FORM = {
   eventType: "Vacation",
   weddingChoice: "weekend" as WeddingChoice,
   staysOver: false,
+  noOvernight: false,
   wantsTour: false,
   requirements: "",
 };
 
 type FormData = typeof EMPTY_FORM;
 
+/** One day at the estate, with nobody staying the night. */
+function isOneDay(form: FormData): boolean {
+  return form.eventType === "Wedding"
+    ? weddingPackage(form.weddingChoice, form.staysOver).nights === 0
+    : QUOTED_SEPARATELY.includes(form.eventType) && form.noOvernight;
+}
+
 /** Keeps dates and guests possible when the occasion or the wedding package changes. */
 function settleStay(prev: FormData, change: Partial<FormData>, today: string, booked: NightRange[]): FormData {
   const next = { ...prev, ...change };
   if (next.eventType !== "Wedding") {
-    // A one-day wedding event has no departure to carry over.
-    return prev.eventType === "Wedding" && !next.checkOut ? { ...next, checkIn: "" } : next;
+    if (isOneDay(next)) return { ...next, checkOut: "" };
+    // A one-day event has no departure to carry over.
+    return isOneDay(prev) && !next.checkOut ? { ...next, checkIn: "" } : next;
   }
   const pack = weddingPackage(next.weddingChoice, next.staysOver);
   const keep = Boolean(today && next.checkIn) && canStartWedding(pack, next.checkIn, today, booked);
@@ -93,6 +103,13 @@ const PURPOSES = [
   { value: "Other Event", label: "Other event" },
 ];
 
+/** Links from other pages can open the form on an occasion, as in /contact/?occasion=wedding. */
+const LINKED_OCCASIONS: Record<string, string> = {
+  wedding: "Wedding",
+  retreat: "Corporate Retreat",
+  family: "Family Gathering",
+};
+
 const labelClass = "block text-sm leading-snug text-[#57534e]";
 const inputClass =
   "contact-line w-full min-h-[48px] rounded-none border-0 border-b border-[#b5aa99] bg-transparent px-0 py-2 text-lg text-[#1f1b17] placeholder:text-[#78716c] transition-colors duration-150 hover:border-[#1f1b17] focus-visible:border-[#1f1b17] focus-visible:shadow-[0_1px_0_0_#1f1b17] focus-visible:outline-none";
@@ -106,7 +123,8 @@ const primaryButtonClass =
 const textButtonClass =
   "min-h-[44px] cursor-pointer text-sm font-medium text-[#1f1b17] underline decoration-[#d2c4a3] underline-offset-4 transition hover:text-[#6f5a2e]";
 
-const shortDate = (iso: string) => formatDate(iso, { month: "short", day: "numeric" });
+const shortDate = (iso: string, withYear = false) =>
+  formatDate(iso, { month: "short", day: "numeric", ...(withYear && { year: "numeric" }) });
 const longDate = (iso: string) => formatDate(iso, { weekday: "short", month: "short", day: "numeric", year: "numeric" });
 const countNights = (nights: number) => `${nights} ${nights === 1 ? "night" : "nights"}`;
 
@@ -209,13 +227,22 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   const movedStepRef = useRef(false);
   const datesButtonRef = useRef<HTMLButtonElement>(null);
   const calendarRef = useRef<HTMLDivElement>(null);
+  const datesTopRef = useRef<number | null>(null);
   const successRef = useRef<HTMLDivElement>(null);
 
   const { checkIn, checkOut, flexibleDates, guests, eventType } = formData;
   const wedding = eventType === "Wedding" ? weddingPackage(formData.weddingChoice, formData.staysOver) : null;
-  const isDayEvent = wedding?.nights === 0;
+  const isDayEvent = isOneDay(formData);
   const hasPet = formData.hasPet && !isDayEvent;
-  const tooManyGuests = wedding !== null && guestCount(formData.eventGuests) > wedding.maxGuests;
+  const eventGuestCount = guestCount(formData.eventGuests);
+  const tooManyGuests = wedding !== null && eventGuestCount > wedding.maxGuests;
+  // Above the guests a price covers, it stays up as a starting point. An intimate wedding has a firm limit.
+  const quotesExtraGuests =
+    tooManyGuests && formData.weddingChoice !== "intimate" && eventGuestCount <= WEDDING_MAX_EVENT_GUESTS;
+  const showsWeddingPrices = !tooManyGuests || quotesExtraGuests;
+  // "First 100" and not "up to 100", which reads as a limit next to receptions for 300.
+  const guestsCovered = wedding ? `your first ${wedding.maxGuests} guests.` : "";
+  const customQuote = `Prices cover ${guestsCovered} We will prepare a custom quote for ${eventGuestCount} guests.`;
   const quoteFor = (from: string, to: string) => {
     if (wedding) return from && !tooManyGuests ? quoteWedding(wedding, from, hasPet) : null;
     return from && to ? quoteStay(from, to, guests, hasPet) : null;
@@ -226,10 +253,22 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   const isEvent = QUOTED_SEPARATELY.includes(eventType);
   const canExtendToWeek =
     !wedding && quote !== null && quote.nights >= 5 && quote.nights < 7 && nightsBetween(checkIn, latestCheckOut(checkIn, booked)) >= 7;
+  const weekQuote = canExtendToWeek ? quoteStay(checkIn, addDays(checkIn, 7), guests, hasPet) : null;
 
   useEffect(() => {
     setToday(estateToday());
+    const linked = LINKED_OCCASIONS[new URLSearchParams(window.location.search).get("occasion") ?? ""];
+    if (linked) setFormData((prev) => ({ ...prev, eventType: linked }));
   }, []);
+
+  // Choosing a wedding date folds the price list above it. Hold the dates where they were.
+  useLayoutEffect(() => {
+    const before = datesTopRef.current;
+    datesTopRef.current = null;
+    const after = datesButtonRef.current?.getBoundingClientRect().top;
+    if (before === null || after === undefined || Math.abs(after - before) < 1) return;
+    window.scrollBy({ top: after - before, behavior: "instant" });
+  }, [checkIn, checkOut]);
 
   // A fresher calendar can take dates that were already selected.
   useEffect(() => {
@@ -270,7 +309,9 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     if (type === "checkbox") {
       const checked = (e.target as HTMLInputElement).checked;
       setFormData((prev) =>
-        name === "staysOver" ? settleStay(prev, { staysOver: checked }, today, booked) : { ...prev, [name]: checked },
+        name === "staysOver" || name === "noOvernight"
+          ? settleStay(prev, { [name]: checked }, today, booked)
+          : { ...prev, [name]: checked },
       );
     } else {
       setFormData((prev) =>
@@ -298,21 +339,44 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     });
   };
 
+  // A ceremony alone is Monday to Thursday. Someone who wants a Saturday is offered that wedding weekend.
+  const ceremonyOffDay = (day: string) => {
+    const weekend = weddingPackage("weekend", false);
+    const from = weddingStart(weekend, day, today, booked);
+    if (!from) return <p>Please choose a day from Monday to Thursday.</p>;
+    const to = addDays(from, weekend.nights);
+    return (
+      <>
+        <p className="text-pretty text-[#1f1b17]">
+          {`${formatDate(day, { weekday: "long" })}s are part of a wedding weekend, ${weddingMoney(weekend, weddingPrice(weekend, from))} plus event fee.`}
+        </p>
+        <button
+          type="button"
+          onClick={() => selectDates(from, to, "weekend")}
+          className={`${textButtonClass} text-left`}
+        >
+          {`Choose ${shortDate(from)} to ${shortDate(to)}`}
+        </button>
+      </>
+    );
+  };
+
   const closeCalendar = () => {
     setCalendarOpen(false);
     datesButtonRef.current?.focus({ preventScroll: true });
   };
 
-  const selectDates = (nextIn: string, nextOut: string) => {
+  const selectDates = (nextIn: string, nextOut: string, weddingChoice = formData.weddingChoice) => {
     trackFormStart();
-    setFormData((prev) => ({ ...prev, checkIn: nextIn, checkOut: nextOut }));
+    datesTopRef.current = datesButtonRef.current?.getBoundingClientRect().top ?? null;
+    setFormData((prev) => ({ ...prev, weddingChoice, checkIn: nextIn, checkOut: nextOut }));
     if (nextIn && (nextOut || isDayEvent)) {
       closeCalendar();
       captureEvent("inquiry_dates_selected", {
         check_in: nextIn,
         check_out: nextOut || nextIn,
         nights: nextOut ? nightsBetween(nextIn, nextOut) : 0,
-        estimate: quoteFor(nextIn, nextOut)?.total ?? null,
+        estimate: weddingChoice === formData.weddingChoice ? quoteFor(nextIn, nextOut)?.total ?? null : null,
         source_page: window.location.pathname,
       });
     }
@@ -435,18 +499,20 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         ? longDate(checkIn)
       : checkIn && checkOut
         ? `${checkIn.slice(0, 4) === checkOut.slice(0, 4) ? formatDate(checkIn, { weekday: "short", month: "short", day: "numeric" }) : longDate(checkIn)} to ${longDate(checkOut)}`
-        : "To be arranged";
+        : checkIn
+          ? `Arriving ${longDate(checkIn)}`
+          : "To be arranged";
     const summary = [
       ["Dates", dates],
       ...(isDayEvent ? [] : [["Guests", `${guests} overnight`]]),
       ["Occasion", PURPOSES.find((purpose) => purpose.value === eventType)?.label ?? eventType],
       ...(wedding ? [["Celebration", wedding.label]] : []),
-      ...(wedding && formData.eventGuests ? [["Event guests", formData.eventGuests]] : []),
+      ...(isEvent && formData.eventGuests ? [["Event guests", formData.eventGuests]] : []),
       ...(wedding && formData.wantsTour ? [["Private tour", "Requested"]] : []),
       ...(quote ? [["Estimate before taxes", quoteTotal]] : []),
     ];
     return (
-      <div ref={successRef} role="status" aria-live="polite" className="contact-reveal scroll-mt-28 text-center">
+      <div ref={successRef} data-inquiry-sent role="status" aria-live="polite" className="contact-reveal scroll-mt-28 text-center">
         <h1 className={titleClass}>
           Thank you, <span data-ph-mask className="break-words">{formData.name}</span>
         </h1>
@@ -507,7 +573,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     ? [
         [wedding.startingAt ? "Peak, from" : "Peak", wedding.peak],
         [wedding.startingAt ? "Off-peak, from" : "Off-peak", wedding.offPeak],
-        ...(wedding.eventFee ? [["Event fee", WEDDING_EVENT_FEE] as [string, number]] : []),
+        ...(wedding.eventFee ? [["Plus event fee", WEDDING_EVENT_FEE] as [string, number]] : []),
       ]
     : [];
 
@@ -532,6 +598,11 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             <div className="contact-reveal mt-1">
               <p className="max-w-[58ch] text-sm leading-relaxed text-[#57534e]">Retreats and events are quoted individually.</p>
               {eventGuestsField}
+              <div className="mt-2">
+                <CheckChoice name="noOvernight" checked={formData.noOvernight} onChange={handleChange}>
+                  <span>No overnight stay</span>
+                </CheckChoice>
+              </div>
             </div>
           )}
         </div>
@@ -556,7 +627,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                   <p className="text-balance text-[1.375rem] leading-snug text-[#1f1b17] [font-family:var(--font-heading)]">
                     {wedding.headline}
                   </p>
-                  <p className="mt-1 text-pretty text-[15px] leading-relaxed text-[#57534e]">{wedding.description}</p>
+                  <p className="mt-1 text-balance text-[15px] leading-relaxed text-[#57534e]">{wedding.description}</p>
                 </div>
                 {formData.weddingChoice === "rehearsal" && (
                   <CheckChoice name="staysOver" checked={formData.staysOver} onChange={handleChange}>
@@ -564,7 +635,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                   </CheckChoice>
                 )}
                 <div aria-live="polite">
-                  {!tooManyGuests ? (
+                  {quote ? null : showsWeddingPrices ? (
                     <dl className="mt-4 flex flex-wrap gap-x-4 gap-y-3 min-[360px]:gap-x-8">
                       {weddingPrices.map(([term, amount]) => (
                         <div key={term}>
@@ -586,19 +657,31 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                     </p>
                   ) : (
                     <p className="mt-3 text-pretty text-[15px] leading-relaxed text-[#1f1b17]">
-                      {guestCount(formData.eventGuests) > WEDDING_MAX_EVENT_GUESTS
-                        ? `The estate welcomes up to ${WEDDING_MAX_EVENT_GUESTS} guests outdoors.`
-                        : `For more than ${wedding.maxGuests} guests, we will prepare a personal quote.`}
+                      {`The estate welcomes up to ${WEDDING_MAX_EVENT_GUESTS} guests outdoors.`}
                     </p>
                   )}
                 </div>
               </div>
               {eventGuestsField}
-              {(wedding.houseAccess || !tooManyGuests) && (
-                <p className="-mt-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:col-span-2">
-                  {[tooManyGuests ? "" : WEDDING_OFF_PEAK_NOTE, wedding.houseAccess].filter(Boolean).join(" ")}
-                </p>
+              {!quote && showsWeddingPrices && (
+                <div className="-mt-1 space-y-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:col-span-2">
+                  {wedding.saysGuestsCovered && (
+                    <p aria-live="polite" className={`text-balance ${quotesExtraGuests ? "text-[#1f1b17]" : ""}`}>
+                      {quotesExtraGuests ? customQuote : `Prices cover ${guestsCovered} Beyond that, we will prepare a custom quote.`}
+                    </p>
+                  )}
+                  <p className="text-balance">{WEDDING_EXTRAS_NOTE}</p>
+                  <p>{WEDDING_OFF_PEAK_NOTE}</p>
+                </div>
               )}
+              <div aria-live="polite" className="order-last -mt-1 space-y-1 empty:hidden sm:col-span-2">
+                {quotesExtraGuests && !wedding.saysGuestsCovered && (
+                  <p className="text-pretty text-[15px] leading-relaxed text-[#1f1b17]">{customQuote}</p>
+                )}
+                {wedding.houseAccess && eventGuestCount > WEDDING_MAX_OVERNIGHT && (
+                  <p className="text-pretty text-sm leading-relaxed text-[#57534e]">{wedding.houseAccess}</p>
+                )}
+              </div>
             </div>
           </div>
         </section>
@@ -670,7 +753,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               className="group grid w-full cursor-pointer auto-cols-fr grid-flow-col gap-x-5 text-left outline-none sm:gap-x-8"
             >
               {[
-                { term: isDayEvent ? "Date" : "Arrival", date: checkIn, active: calendarOpen && (!checkIn || Boolean(checkOut) || wedding !== null) },
+                { term: isDayEvent ? "Date" : "Arrival", date: checkIn, active: calendarOpen && (!checkIn || Boolean(checkOut) || wedding !== null || isDayEvent) },
                 ...(isDayEvent
                   ? []
                   : [{ term: "Departure", date: checkOut, active: calendarOpen && !wedding && Boolean(checkIn) && !checkOut }]),
@@ -680,16 +763,21 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                   className={`border-b pb-2 transition duration-200 group-focus-visible:border-[#1f1b17] group-focus-visible:shadow-[0_2px_0_0_#1f1b17] forced-colors:group-focus-visible:outline-2 ${active ? "border-[#a5833f] shadow-[0_1px_0_0_#a5833f]" : "border-[#b5aa99] group-hover:border-[#1f1b17]"}`}
                 >
                   <span className="block text-sm text-[#57534e]">{term}</span>
-                  <span className="mt-0.5 block text-lg text-[#1f1b17]">
-                    {date ? formatDate(date, { weekday: "short", month: "short", day: "numeric" }) : wedding && term === "Departure" ? `${countNights(wedding.nights)} later` : "Select date"}
+                  <span className="mt-0.5 block whitespace-nowrap text-base text-[#1f1b17] sm:text-lg">
+                    {date ? (
+                      <>
+                        <span className="max-[359px]:hidden">{formatDate(date, { weekday: "short" })}, </span>
+                        {shortDate(date, true)}
+                      </>
+                    ) : wedding && term === "Departure" ? `${countNights(wedding.nights)} later` : "Select date"}
                   </span>
                 </span>
               ))}
             </button>
 
             {!quote && !calendarOpen && !isEvent && (
-              <p className="mt-2 min-h-[20px] text-sm text-[#57534e]">
-                {today && `From ${formatMoney(lowestRate(today))} a night. Rates vary by season.`}
+              <p className="mt-2 min-h-[20px] text-balance text-sm text-[#57534e]">
+                {today && `From ${formatMoney(lowestRate(today))} a night, plus cleaning. Rates vary by season.`}
               </p>
             )}
           </div>
@@ -702,13 +790,15 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             className="contact-reveal -mx-3 mt-4 scroll-mb-3 scroll-mt-44 min-[480px]:mx-0 min-[960px]:col-span-2"
           >
             <StayCalendar
-              key={wedding?.label ?? "stay"}
+              key={wedding?.label ?? (isDayEvent ? "day" : "stay")}
+              dayOnly={!wedding && isDayEvent}
               pack={wedding}
               today={today}
               booked={booked}
               checkIn={checkIn}
               checkOut={checkOut}
-              onSelect={selectDates}
+              onSelect={(from, to) => selectDates(from, to)}
+              offDayHelp={wedding && formData.weddingChoice === "ceremony" ? ceremonyOffDay : undefined}
               actions={
                 <>
                   {checkIn && (
@@ -782,14 +872,14 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               ))}
             </ul>
           </details>
-          {canExtendToWeek && (
+          {weekQuote && (
             <button type="button" onClick={() => selectDates(checkIn, addDays(checkIn, 7))} className={`${textButtonClass} text-left`}>
-              Extend to seven nights at our weekly rate
+              {`Make it seven nights for ${formatMoney(weekQuote.total)}`}
             </button>
           )}
           <p className="text-sm leading-relaxed text-[#57534e]">
             {wedding
-              ? "Before taxes. Tent rental, cleaning, linens, dining, alcohol and outside services are extra. We confirm the final price."
+              ? `${wedding.saysGuestsCovered && !eventGuestCount ? `Covers ${guestsCovered} ` : ""}${WEDDING_ESTIMATE_EXTRAS_NOTE} We confirm the final price.`
               : isEvent ? "For the overnight stay only. Your event is quoted individually." : "An estimate. We confirm the final price."}
           </p>
         </section>
@@ -800,7 +890,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           Continue
         </button>
         <p className="text-center text-sm text-[#57534e]">
-          {quote || flexibleDates ? "Nothing is due today." : "Your dates can be decided later."}
+          {checkIn || flexibleDates ? "Nothing is due today." : "Your dates can be decided later."}
         </p>
       </div>
     </div>
@@ -812,10 +902,12 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     flexibleDates
       ? `${wedding ? "" : `${stayLength}, `}${formData.flexibleMonth === "Anytime" ? "anytime" : formData.flexibleMonth}`
       : isDayEvent && checkIn
-        ? shortDate(checkIn)
+        ? shortDate(checkIn, true)
       : checkIn && checkOut
-        ? `${shortDate(checkIn)} to ${shortDate(checkOut)}`
-        : "Dates to be decided",
+        ? `${shortDate(checkIn, checkIn.slice(0, 4) !== checkOut.slice(0, 4))} to ${shortDate(checkOut, true)}`
+        : checkIn
+          ? `Arriving ${shortDate(checkIn, true)}, departure to be decided`
+          : "Dates to be decided",
     ...(isDayEvent ? [] : [`${guests} ${wedding ? "overnight " : ""}${guests === 1 ? "guest" : "guests"}`]),
     ...(quote ? [`${wedding ? weddingMoney(wedding, quote.total) : quoteTotal} before taxes`] : []),
   ]
@@ -831,7 +923,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 text-balance text-base text-[#44403c]">
           <span>{staySummary}</span>
           <button type="button" onClick={() => goToStep(1)} className={textButtonClass}>
-            Edit stay
+            {isEvent ? "Edit details" : "Edit stay"}
           </button>
         </div>
       </div>
@@ -905,12 +997,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
 
         {wedding && (
           <CheckChoice name="wantsTour" checked={formData.wantsTour} onChange={handleChange}>
-            <span>
-              I’d like a private tour of the estate
-              <span className="block text-sm text-[#57534e]">
-                {`${formatMoney(WEDDING_TOUR_FEE)}, non-refundable and credited toward your booking`}
-              </span>
-            </span>
+            <span>I’d like a private tour of the estate</span>
           </CheckChoice>
         )}
 

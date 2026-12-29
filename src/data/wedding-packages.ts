@@ -23,16 +23,17 @@ export interface WeddingPackage {
   /** Every overnight package includes the whole estate, so say so here. */
   headline: string;
   description: string;
-  /** Who may use the house, where the brochure limits it. */
+  /** Say beside the price how many guests it covers, when the description names a larger number. */
+  saysGuestsCovered?: boolean;
+  /** Who may use the house. Shown only above WEDDING_MAX_OVERNIGHT event guests. */
   houseAccess?: string;
   prompt: string;
+  /** Shown above the calendar when the package runs on set days. */
+  dateRule?: string;
 }
 
 /** Administration and event fee, on every package but the rehearsal dinner alone. */
 export const WEDDING_EVENT_FEE = 4950;
-
-/** Non-refundable, and credited toward the booking. */
-export const WEDDING_TOUR_FEE = 150;
 
 export const WEDDING_MAX_OVERNIGHT = 20;
 
@@ -45,10 +46,16 @@ export const WEDDING_OFF_PEAK = [
   { from: "10-10", to: "11-13" },
 ];
 
-export const WEDDING_OFF_PEAK_NOTE = "Off-peak is mid-April to mid-May and mid-October to mid-November.";
+export const WEDDING_EXTRAS_NOTE = "Taxes, tent, cleaning, linens, dining and alcohol are extra.";
+
+/** The full list, for the estimate. */
+export const WEDDING_ESTIMATE_EXTRAS_NOTE =
+  "Taxes, tent rental, cleaning, linens, dining, alcohol and outside services are extra.";
+
+export const WEDDING_OFF_PEAK_NOTE = "Off-peak: mid-April to mid-May, mid-October to mid-November.";
 
 const RESERVED_WITH_GUESTS =
-  "With more than 20 guests, the house is reserved for the wedding party and overnight guests.";
+  "The house is reserved for the wedding party and overnight guests.";
 
 /** Short names for the form. The full names below go in the estimate and the inquiry. */
 export const WEDDING_CHOICES: { value: WeddingChoice; label: string }[] = [
@@ -70,9 +77,11 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     startDays: [5],
     maxGuests: 100,
     headline: "The whole estate, Friday to Sunday",
-    description: "Up to 20 guests stay overnight, with outdoor receptions for up to 300. Prices include up to 100 event guests.",
+    description: "Sleeps 20, with outdoor receptions for up to 300.",
+    saysGuestsCovered: true,
     houseAccess: RESERVED_WITH_GUESTS,
-    prompt: "Choose your Friday.",
+    prompt: "Choose your weekend.",
+    dateRule: "Weddings run Friday to Sunday. Choose any day to select that weekend.",
   },
   intimate: {
     label: "Intimate wedding",
@@ -83,7 +92,7 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     eventFee: true,
     maxGuests: 20,
     headline: "The whole estate for two nights",
-    description: "Yours alone, for a wedding of up to 20 people.",
+    description: "For a wedding of up to 20 people.",
     prompt: "Choose your arrival.",
   },
   week: {
@@ -95,7 +104,8 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     eventFee: true,
     maxGuests: 100,
     headline: "The whole estate for seven nights",
-    description: "Up to 20 guests stay overnight, with outdoor receptions for up to 300. Prices include up to 100 event guests.",
+    description: "Sleeps 20, with outdoor receptions for up to 300.",
+    saysGuestsCovered: true,
     houseAccess: RESERVED_WITH_GUESTS,
     prompt: "Choose your arrival.",
   },
@@ -109,9 +119,10 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     startDays: [1, 2, 3, 4],
     maxGuests: 100,
     headline: "Your ceremony at the estate",
-    description: "One day, Monday to Thursday, without an overnight stay.",
-    houseAccess: "With more than 20 guests, the house is reserved for the wedding party.",
-    prompt: "Choose a day, Monday to Thursday.",
+    description: "One day, Monday to Thursday, no overnight stay.",
+    houseAccess: "The house is reserved for the wedding party.",
+    prompt: "Choose your day.",
+    dateRule: "Ceremonies are held Monday to Thursday.",
   },
   rehearsal: {
     label: "Rehearsal dinner",
@@ -122,8 +133,7 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     eventFee: false,
     maxGuests: 25,
     headline: "An evening at the estate",
-    description: "Dinner for up to 25 guests, without an overnight stay.",
-    houseAccess: "The grounds are yours for the evening, with select rooms open for touring.",
+    description: "Dinner for up to 25 on the grounds, with select rooms open to tour.",
     prompt: "Choose your date.",
   },
   rehearsalOvernight: {
@@ -135,7 +145,7 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     eventFee: true,
     maxGuests: 100,
     headline: "The whole estate for one night",
-    description: "Your rehearsal dinner, with up to 20 guests staying overnight.",
+    description: "Your rehearsal dinner, with the house for up to 20.",
     houseAccess: RESERVED_WITH_GUESTS,
     prompt: "Choose your arrival.",
   },

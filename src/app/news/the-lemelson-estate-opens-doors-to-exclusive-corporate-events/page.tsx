@@ -218,7 +218,7 @@ export default function CorporateEventsArticle() {
         <div className="mt-16 md:mx-12 lg:mx-20 border-t border-stone-200/60 pt-12 text-left">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <Link
-              href="/contact/"
+              href="/contact/?occasion=retreat"
               className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-7 py-3.5 text-[15px] font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98]"
               prefetch={true}
             >

@@ -15,7 +15,7 @@ import {
   nightsBetween,
   rateFor,
 } from "@/lib/booking";
-import { canStartWedding, weddingMoney, weddingPrice } from "@/lib/wedding";
+import { canStartWedding, weddingMoney, weddingPrice, weddingStart } from "@/lib/wedding";
 import type { WeddingPackage } from "@/data/wedding-packages";
 
 interface StayCalendarProps {
@@ -26,6 +26,10 @@ interface StayCalendarProps {
   onSelect: (checkIn: string, checkOut: string) => void;
   /** With a wedding package, one choice of start date sets the whole stay. */
   pack?: WeddingPackage | null;
+  /** A daytime event: one date, no nights and no nightly price. */
+  dayOnly?: boolean;
+  /** What to say when an open day falls outside the days the package runs. */
+  offDayHelp?: (day: string) => React.ReactNode;
   /** Buttons shown beside the status line under the calendar. */
   actions?: React.ReactNode;
 }
@@ -81,18 +85,26 @@ function Chevron({ direction }: { direction: "left" | "right" }) {
   );
 }
 
-export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack = null, actions }: StayCalendarProps) {
+export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack = null, dayOnly = false, offDayHelp, actions }: StayCalendarProps) {
   const canStart = (day: string) =>
     pack ? canStartWedding(pack, day, today, booked) : isOpenNight(day, today, booked);
   const firstMonth = today.slice(0, 7);
-  const [startMonth, setMonth] = useState(() => (checkIn ? checkIn.slice(0, 7) : firstOpenMonth(today, canStart)));
+  // The start of the stay that a day selects. For a wedding weekend, any of its days will do.
+  const startFor = (day: string) => (pack ? weddingStart(pack, day, today, booked) : canStart(day) ? day : "");
+  const [startMonth, setStartMonth] = useState(() => (checkIn ? checkIn.slice(0, 7) : firstOpenMonth(today, canStart)));
+  const setMonth = (value: string) => {
+    setStartMonth(value);
+    setOffDay("");
+  };
   const shown = useTwoMonths() ? 2 : 1;
   const [hovered, setHovered] = useState("");
   const [focused, setFocused] = useState("");
+  const [offDay, setOffDay] = useState("");
+  const helpRef = useRef<HTMLDivElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
   const moveFocus = useRef(false);
 
-  const picking = !pack && Boolean(checkIn && !checkOut);
+  const picking = !pack && !dayOnly && Boolean(checkIn && !checkOut);
   const limit = picking ? latestCheckOut(checkIn, booked) : "";
 
   const months: string[] = [];
@@ -104,7 +116,8 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   const canGoForward = month < lastStart;
 
   const canCheckOut = (day: string) => picking && day > checkIn && day <= limit;
-  const canChoose = (day: string) => canCheckOut(day) || canStart(day);
+  const canChoose = (day: string) => canCheckOut(day) || startFor(day) !== "";
+  const isOffDay = (day: string) => Boolean(pack && offDayHelp) && !canChoose(day) && isOpenNight(day, today, booked);
 
   // The one day in the grid that Tab lands on.
   const shownMonths = Array.from({ length: shown }, (_, i) => addMonths(month, i));
@@ -121,11 +134,19 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
     gridRef.current?.querySelector<HTMLButtonElement>(`[data-day="${focused}"]`)?.focus();
   }, [focused, month]);
 
+  // Bring the explanation into view on a small phone.
+  useEffect(() => {
+    if (offDay) helpRef.current?.scrollIntoView({ block: "nearest" });
+  }, [offDay]);
+
   const choose = (day: string, byKeyboard: boolean) => {
+    setOffDay(isOffDay(day) ? day : "");
     if (canCheckOut(day)) return onSelect(checkIn, day);
-    if (!canStart(day)) return;
-    if (pack) return onSelect(day, pack.nights ? addDays(day, pack.nights) : "");
+    const first = startFor(day);
+    if (!first) return;
+    if (pack) return onSelect(first, pack.nights ? addDays(first, pack.nights) : "");
     onSelect(day, "");
+    if (dayOnly) return;
 
     // Arriving on the last day shown: bring the departures into view.
     const next = addDays(day, 1);
@@ -166,10 +187,12 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   };
 
   // Before a departure is chosen, the band follows the pointer or the keyboard.
-  // With a package, it shows the whole stay from the date being pointed at.
-  const preview = [hovered, focused].find((day) => day && (pack ? canStart(day) : canCheckOut(day))) ?? "";
-  const start = (pack && preview) || checkIn;
+  // With a package, it shows the whole stay that the date being pointed at selects.
+  const preview = [hovered, focused].find((day) => day && (pack ? startFor(day) : canCheckOut(day))) ?? "";
+  const start = (pack && preview && startFor(preview)) || checkIn;
   const end = pack ? (start && pack.nights ? addDays(start, pack.nights) : "") : checkOut || preview;
+
+  const shortDay = (day: string) => formatDate(day, { month: "short", day: "numeric" });
 
   const renderDay = (day: string) => {
     const rate = rateFor(day);
@@ -191,11 +214,13 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
             ? ", booked"
             : past
               ? ", unavailable"
+              : dayOnly
+                ? ""
               : !pack
                 ? `, ${formatMoney(rate!)} per night`
                 : selectable
-                  ? `, ${weddingMoney(pack, weddingPrice(pack, day))}`
-                  : ", not a start date";
+                  ? `${pack.startDays && pack.nights ? `, selects ${shortDay(startFor(day))} to ${shortDay(addDays(startFor(day), pack.nights))}` : ""}, ${weddingMoney(pack, weddingPrice(pack, startFor(day)))}`
+                  : ", not available for this celebration";
 
     // The stay reads as one soft band running between two solid dates.
     const weekday = new Date(`${day}T00:00:00Z`).getUTCDay();
@@ -215,6 +240,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
     else if (inRange && selectable) tone = "border-transparent text-[#1f1b17] group-hover:border-[#1f1b17]";
     else if (inRange) tone = "border-transparent text-[#1f1b17]";
     else if (taken && !selectable) tone = "border-transparent text-[#968c7f] line-through decoration-[#d2c8b9] decoration-1";
+    else if (isOffDay(day)) tone = day === offDay ? "border-[#8f7845] text-[#1f1b17]" : "border-transparent text-[#7d7365]";
     else if (!selectable) tone = "border-transparent text-[#c4baab]";
 
     return (
@@ -232,7 +258,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
         }}
         onKeyDown={(event) => onKeyDown(event, day)}
         onPointerEnter={(event) => event.pointerType === "mouse" && setHovered(day)}
-        className={`group relative flex h-11 min-w-0 touch-manipulation select-none items-center justify-center text-base leading-none tabular-nums outline-none [-webkit-tap-highlight-color:transparent] ${selectable ? "cursor-pointer" : "cursor-default"}`}
+        className={`group relative flex h-11 min-w-0 touch-manipulation select-none items-center justify-center text-base leading-none tabular-nums outline-none [-webkit-tap-highlight-color:transparent] ${selectable || isOffDay(day) ? "cursor-pointer" : "cursor-default"}`}
       >
         {inBand && <span aria-hidden="true" className={`absolute inset-y-0.5 bg-[#f3ead9] ${band}`} />}
         <span
@@ -280,7 +306,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
             </svg>
           </label>
         </div>
-        <p className="text-center text-sm leading-5 text-[#57534e]">{monthRates(value, canStart, pack)}</p>
+        <p className="text-center text-sm leading-5 text-[#57534e]">{dayOnly ? "\u00a0" : monthRates(value, canStart, pack)}</p>
         <div aria-hidden="true" className="mt-3 grid grid-cols-7 pb-1.5 text-center text-xs text-[#78716c]">
           {WEEKDAYS.map((weekday) => (
             <span key={weekday}>{weekday}</span>
@@ -299,42 +325,48 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   const arrowClass =
     "absolute top-0 z-10 flex h-11 w-11 cursor-pointer touch-manipulation items-center justify-center rounded-full text-[#1f1b17] transition-colors hover:bg-[#f3ead9] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#8f7845] disabled:cursor-default disabled:bg-transparent disabled:opacity-25";
 
-  const shortDay = (day: string) => formatDate(day, { month: "short", day: "numeric" });
   const prompt = picking
     ? `Arriving ${shortDay(checkIn)}. Choose your departure.`
-    : `${pack?.prompt ?? "Choose your arrival."} We will confirm availability.`;
+    : `${pack?.prompt ?? (dayOnly ? "Choose your date." : "Choose your arrival.")} We will confirm availability.`;
 
   // The nights so far, or the exact rate of the date being pointed at.
   let detail = "";
   if (pack && preview) {
-    const dates = pack.nights ? `${shortDay(preview)} to ${shortDay(end)}` : shortDay(preview);
-    detail = `${dates}: ${weddingMoney(pack, weddingPrice(pack, preview))}${pack.eventFee ? " plus event fee" : ""}`;
+    const dates = pack.nights ? `${shortDay(start)} to ${shortDay(end)}` : shortDay(start);
+    detail = `${dates}: ${weddingMoney(pack, weddingPrice(pack, start))}${pack.eventFee ? " plus event fee" : ""}`;
   } else if (picking && preview) {
     const nights = nightsBetween(checkIn, preview);
     detail = `${shortDay(checkIn)} to ${shortDay(preview)}, ${nights} ${nights === 1 ? "night" : "nights"}`;
-  } else if (!pack && !picking) {
+  } else if (!pack && !dayOnly && !picking) {
     const pointed = [hovered, focused].find((day) => day && isOpenNight(day, today, booked));
     if (pointed) detail = `${shortDay(pointed)}: ${formatMoney(rateFor(pointed)!)} a night`;
   }
 
   return (
-    <div className="relative mx-auto max-w-[26rem] min-[740px]:max-w-none">
-      <p aria-live="polite" className="sr-only">
-        {prompt}
-      </p>
-      <button type="button" aria-label="Previous month" disabled={!canGoBack} onClick={() => setMonth(addMonths(month, -1))} className={`${arrowClass} left-0`}>
-        <Chevron direction="left" />
-      </button>
-      <button type="button" aria-label="Next month" disabled={!canGoForward} onClick={() => setMonth(addMonths(month, 1))} className={`${arrowClass} right-0`}>
-        <Chevron direction="right" />
-      </button>
+    <div className="mx-auto max-w-[26rem] min-[740px]:max-w-none">
+      {pack?.dateRule && (
+        <p className="mb-3 text-balance px-3 text-center text-[15px] leading-relaxed text-[#1f1b17]">{pack.dateRule}</p>
+      )}
+      <div className="relative">
+        <p aria-live="polite" className="sr-only">
+          {prompt}
+        </p>
+        <button type="button" aria-label="Previous month" disabled={!canGoBack} onClick={() => setMonth(addMonths(month, -1))} className={`${arrowClass} left-0`}>
+          <Chevron direction="left" />
+        </button>
+        <button type="button" aria-label="Next month" disabled={!canGoForward} onClick={() => setMonth(addMonths(month, 1))} className={`${arrowClass} right-0`}>
+          <Chevron direction="right" />
+        </button>
 
-      <div ref={gridRef} onPointerLeave={() => setHovered("")} className={`grid gap-x-10 ${shown > 1 ? "grid-cols-2" : "grid-cols-1"}`}>
-        {shownMonths.map(renderMonth)}
+        <div ref={gridRef} onPointerLeave={() => setHovered("")} className={`grid gap-x-10 ${shown > 1 ? "grid-cols-2" : "grid-cols-1"}`}>
+          {shownMonths.map(renderMonth)}
+        </div>
       </div>
 
       <div className="mt-2 flex min-h-[48px] items-center justify-between gap-4 px-1.5 text-sm text-[#57534e]">
-        <span aria-hidden="true" className="text-balance">{detail || prompt}</span>
+        <div ref={helpRef} aria-live="polite" className="scroll-mb-6">
+          {offDay ? offDayHelp?.(offDay) : <p aria-hidden="true" className="text-balance">{detail || prompt}</p>}
+        </div>
         <span className="flex shrink-0 gap-5">{actions}</span>
       </div>
     </div>

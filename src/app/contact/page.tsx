@@ -37,7 +37,7 @@ export default function ContactPage() {
       />
 
       {/* Main Inquiry Form */}
-      <section className="bg-[#fdfbf7] pb-10 pt-8 md:pb-12 md:pt-10">
+      <section className="group/contact bg-[#fdfbf7] pb-10 pt-8 md:pb-12 md:pt-10">
         <div className="mx-auto w-full max-w-[57rem] px-6 md:px-10">
           <InquiryForm endpoint="https://formspree.io/f/mlgvzjrj" />
 
@@ -50,6 +50,16 @@ export default function ContactPage() {
               Twenty-eight private acres in Stowe, Vermont
             </p>
             <p>
+              <a
+                href="/reviews/"
+                target="_blank"
+                className="inline-block py-1 text-[#1f1b17] transition hover:text-[#6f5a2e]"
+              >
+                <span className="underline decoration-[#c2a060] underline-offset-4">5.0 across 63 verified reviews</span>
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            </p>
+            <p className="group-has-[[data-inquiry-sent]]/contact:hidden">
               Prefer to write?{" "}
               <a
                 href="mailto:admin@lemelsoncapital.com"

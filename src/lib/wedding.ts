@@ -27,6 +27,11 @@ export function weddingMoney(pack: WeddingPackage, amount: number, sentenceStart
   return pack.startingAt ? `${sentenceStart ? "From" : "from"} ${formatMoney(amount)}` : formatMoney(amount);
 }
 
+/** Sunday as 0. */
+function weekdayOf(day: string): number {
+  return new Date(`${day}T00:00:00Z`).getUTCDay();
+}
+
 /** Whether the whole package fits when it begins on this day. */
 export function canStartWedding(
   pack: WeddingPackage,
@@ -34,11 +39,24 @@ export function canStartWedding(
   today: string,
   booked: NightRange[],
 ): boolean {
-  const weekday = new Date(`${day}T00:00:00Z`).getUTCDay();
-  if (pack.startDays && !pack.startDays.includes(weekday)) return false;
+  if (pack.startDays && !pack.startDays.includes(weekdayOf(day))) return false;
   return pack.nights === 0
     ? isOpenNight(day, today, booked)
     : isValidStay(day, addDays(day, pack.nights), today, booked);
+}
+
+/**
+ * The first day of the stay that choosing this day selects, or "" for none.
+ * Any day of a wedding weekend selects that weekend, and a day between two selects the next one.
+ */
+export function weddingStart(pack: WeddingPackage, day: string, today: string, booked: NightRange[]): string {
+  let start = day;
+  if (pack.startDays && pack.nights) {
+    if (day < today) return "";
+    const back = (weekdayOf(day) - pack.startDays[0] + 7) % 7;
+    start = addDays(day, back <= pack.nights ? -back : 7 - back);
+  }
+  return canStartWedding(pack, start, today, booked) ? start : "";
 }
 
 /** The largest number typed, so "80 to 120" counts as 120. */

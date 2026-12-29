@@ -153,7 +153,7 @@ export default function StoweFamilyReunionsPage() {
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
               <Link
-                href="/contact/"
+                href="/contact/?occasion=family"
                 className="inline-flex min-h-10 shrink-0 items-center whitespace-nowrap rounded-full bg-[#111111] px-5 py-2.5 text-sm font-medium !text-white transition duration-200 hover:bg-stone-800 active:scale-[0.98] md:min-h-11 md:px-7 md:py-3 md:text-[15px]"
               >
                 Plan your reunion
@@ -345,7 +345,7 @@ export default function StoweFamilyReunionsPage() {
           </p>
           <div className="flex flex-wrap items-center gap-5 pt-1">
             <Link
-              href="/contact/"
+              href="/contact/?occasion=family"
               className="inline-flex shrink-0 items-center whitespace-nowrap rounded-full bg-[#f8f3ea] px-8 py-3.5 text-[15px] font-semibold !text-[#1f1b17] transition duration-200 hover:bg-white active:scale-[0.98]"
             >
               Request reunion dates
