@@ -198,7 +198,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   });
   // Empty until mounted: the page is built ahead of time, so "today" is only known in the browser.
   const [today, setToday] = useState("");
-  const [booked, setBooked] = useState<NightRange[]>(BOOKED_NIGHTS);
+  const booked = BOOKED_NIGHTS;
   // Two short steps: the stay, then who is asking.
   const [step, setStep] = useState<1 | 2>(1);
   const [calendarOpen, setCalendarOpen] = useState(false);
@@ -229,14 +229,6 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
 
   useEffect(() => {
     setToday(estateToday());
-    fetch("/api/availability")
-      .then((response) => (response.ok ? response.json() : null))
-      .then((data) => {
-        if (Array.isArray(data?.booked)) setBooked(data.booked);
-      })
-      .catch(() => {
-        // Keep the saved dates.
-      });
   }, []);
 
   // A fresher calendar can take dates that were already selected.

@@ -302,7 +302,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   const shortDay = (day: string) => formatDate(day, { month: "short", day: "numeric" });
   const prompt = picking
     ? `Arriving ${shortDay(checkIn)}. Choose your departure.`
-    : `${pack?.prompt ?? "Choose your arrival."} Faded dates are unavailable.`;
+    : `${pack?.prompt ?? "Choose your arrival."} We will confirm availability.`;
 
   // The nights so far, or the exact rate of the date being pointed at.
   let detail = "";

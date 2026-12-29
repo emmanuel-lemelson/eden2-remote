@@ -1,5 +1,5 @@
 /**
- * Nightly rates, fees and booked nights for the estimate calendar.
+ * Nightly rates and fees for the estimate calendar.
  *
  * Copied from the Airbnb host calendar on December 27, 2026. Rates do not sync:
  * when a price changes on Airbnb, change it here too and redeploy.
@@ -39,18 +39,10 @@ export const RATE_PERIODS: RatePeriod[] = [
 ];
 
 /**
- * Booked or blocked nights at the time of the copy. Replaced at runtime by the
- * Airbnb calendar feed when AIRBNB_ICAL_URL is set (functions/api/availability.js).
+ * Nights the calendar refuses. Empty on purpose: every future date can be
+ * requested, and the estate team checks availability by hand on each inquiry.
  */
-export const BOOKED_NIGHTS: NightRange[] = [
-  { from: "2026-12-27", to: "2027-01-02" },
-  { from: "2027-01-15", to: "2027-01-18" },
-  { from: "2027-01-23", to: "2027-01-29" },
-  { from: "2027-02-23", to: "2027-03-04" },
-  { from: "2027-03-18", to: "2027-03-20" },
-  { from: "2027-07-24", to: "2027-07-30" },
-  { from: "2027-10-07", to: "2027-10-09" },
-];
+export const BOOKED_NIGHTS: NightRange[] = [];
 
 export const FEES = {
   cleaningPerStay: 1833,
