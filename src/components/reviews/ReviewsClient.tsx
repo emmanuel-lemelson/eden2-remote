@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { PerfectReviewsBadge, PlatformBadge } from "@/components/TestimonialCarousel";
 import { captureEvent } from "@/lib/analytics";
 import type { NormalizedReview } from "@/types/reviews";
@@ -45,23 +45,98 @@ function StarRating({ rating }: { rating: { scale: number; value: number; label?
   );
 }
 
-/** Lets the final card fill the row so the grid never ends on an empty slot. */
-function lastCardSpan(count: number) {
-  const classes: string[] = [];
-  if (count % 2 === 1) classes.push("sm:col-span-2");
-  if (count % 3 === 0) classes.push("xl:col-span-1");
-  else if (count % 3 === 1) classes.push("xl:col-span-3");
-  else classes.push("xl:col-span-2");
-  return classes.join(" ");
+const PREVIEW_LENGTH = 200;
+
+/** Shortens a review without cutting through a word. */
+function previewText(text: string) {
+  const cut = text.slice(0, PREVIEW_LENGTH + 1);
+  const end = cut.search(/\s\S*$/);
+  return (end > 0 ? cut.slice(0, end) : cut).replace(/[\s.,;:!–—-]+$/, "") + "…";
 }
 
-function ReviewCard({ r, className = "" }: { r: NormalizedReview; className?: string }) {
-  const [expanded, setExpanded] = useState(false);
-  const long = (r.review?.length ?? 0) > 200;
-  const displayText = expanded || !long ? r.review : r.review.slice(0, 200) + "…";
+/**
+ * Three columns are rendered first; on smaller screens the card `order` keeps the
+ * sequence right until the matching column count is applied.
+ */
+function useColumnCount() {
+  const [count, setCount] = useState(3);
+
+  useEffect(() => {
+    const two = window.matchMedia("(min-width: 40rem)");
+    const three = window.matchMedia("(min-width: 80rem)");
+    const update = () => setCount(three.matches ? 3 : two.matches ? 2 : 1);
+    update();
+    two.addEventListener("change", update);
+    three.addEventListener("change", update);
+    return () => {
+      two.removeEventListener("change", update);
+      three.removeEventListener("change", update);
+    };
+  }, []);
+
+  return count;
+}
+
+const LEFT_TO_RIGHT_COUNT = 12;
+
+/** Approximate closed height plus gap in pixels, used only to keep column ends level. */
+function estimateHeight(r: NormalizedReview) {
+  const long = r.review.length > PREVIEW_LENGTH;
+  const shown = long ? previewText(r.review) : r.review;
+  const titleLines = Math.ceil((r.title?.length ?? 0) / 34);
+  const textLines = Math.ceil(shown.length / 38);
+  return 146 + titleLines * 22 + textLines * 24 + (long ? 40 : 0);
+}
+
+/**
+ * Deals the lead reviews left to right, then gives each later review to the
+ * shortest column, so opening one card never moves the other columns. Nearby
+ * later reviews then trade columns where that levels the end of the page.
+ */
+function arrangeColumns(items: NormalizedReview[], count: number) {
+  const heights = items.map(estimateHeight);
+  const totals = Array.from({ length: count }, () => 0);
+  const columnOf = items.map((_, index) => {
+    const column = index < LEFT_TO_RIGHT_COUNT ? index % count : totals.indexOf(Math.min(...totals));
+    totals[column] += heights[index];
+    return column;
+  });
+
+  const spread = (values: number[]) => Math.max(...values) - Math.min(...values);
+  for (let a = items.length - 1; a > LEFT_TO_RIGHT_COUNT; a--) {
+    for (let b = a - 1; b >= Math.max(LEFT_TO_RIGHT_COUNT, a - 4); b--) {
+      const difference = heights[a] - heights[b];
+      const next = [...totals];
+      next[columnOf[a]] -= difference;
+      next[columnOf[b]] += difference;
+      if (spread(next) < spread(totals)) {
+        [columnOf[a], columnOf[b]] = [columnOf[b], columnOf[a]];
+        next.forEach((total, column) => (totals[column] = total));
+      }
+    }
+  }
+
+  return totals.map((_, column) =>
+    items.map((r, index) => ({ r, index })).filter(({ index }) => columnOf[index] === column),
+  );
+}
+
+function ReviewCard({
+  r,
+  order,
+  expanded,
+  onToggle,
+}: {
+  r: NormalizedReview;
+  order: number;
+  expanded: boolean;
+  onToggle: () => void;
+}) {
+  const long = (r.review?.length ?? 0) > PREVIEW_LENGTH;
+  const displayText = expanded || !long ? r.review : previewText(r.review);
 
   return (
-    <article className={`flex h-full flex-col rounded-2xl ${className} border border-white/70 bg-gradient-to-b from-white/95 to-white/85 p-5 text-sm text-stone-800 shadow-[0_20px_45px_-20px_rgba(30,30,40,0.35)]`}>
+    <article style={{ order }} className="flex flex-col rounded-2xl border border-white/70 bg-gradient-to-b from-white/95 to-white/85 p-5 text-sm text-stone-800 shadow-[0_20px_45px_-20px_rgba(30,30,40,0.35)]">
       <div className="flex items-center justify-between gap-3">
         <div>{r.rating ? <StarRating rating={r.rating} /> : null}</div>
         <div className="shrink-0">
@@ -91,7 +166,7 @@ function ReviewCard({ r, className = "" }: { r: NormalizedReview; className?: st
                 review_title: r.title ?? null,
               });
             }
-            setExpanded((s) => !s);
+            onToggle();
           }}
           className="mt-1.5 inline-flex min-h-9 w-fit cursor-pointer items-center gap-1 text-sm font-semibold text-stone-900 underline decoration-stone-400 underline-offset-4 transition-colors hover:text-[#8f7845] hover:decoration-[#8f7845] focus:outline-none focus-visible:text-[#8f7845]"
           aria-expanded={expanded}
@@ -100,7 +175,7 @@ function ReviewCard({ r, className = "" }: { r: NormalizedReview; className?: st
         </button>
       )}
 
-      <footer className="mt-auto border-t border-stone-200/70 pt-3.5">
+      <footer className="border-t sm:mt-3 border-stone-200/70 pt-3.5">
         <p className="truncate text-xs text-stone-600">
           <span className="font-semibold text-stone-900">{r.reviewer}</span>
           {r.dateText ? ` · ${r.dateText}` : ""}
@@ -112,6 +187,17 @@ function ReviewCard({ r, className = "" }: { r: NormalizedReview; className?: st
 
 export default function ReviewsClient({ normalized }: { normalized: NormalizedPayload }) {
   const items = normalized.items;
+  const columnCount = useColumnCount();
+  const [expandedIds, setExpandedIds] = useState<ReadonlySet<string>>(new Set());
+
+  const toggle = (id: string) =>
+    setExpandedIds((prev) => {
+      const next = new Set(prev);
+      if (!next.delete(id)) next.add(id);
+      return next;
+    });
+
+  const columns = useMemo(() => arrangeColumns(items, columnCount), [items, columnCount]);
 
   const perfectRating = useMemo(() => {
     const rated = normalized.items.filter((review) => review.rating);
@@ -147,9 +233,22 @@ export default function ReviewsClient({ normalized }: { normalized: NormalizedPa
 
 
       {/* Reviews grid */}
-      <section className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {items.map((r, i) => (
-          <ReviewCard key={r.id} r={r} className={i === items.length - 1 ? lastCardSpan(items.length) : ""} />
+      <section className="grid items-start gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {columns.map((column, columnIndex) => (
+          <div
+            key={`${columnCount}-${columnIndex}`}
+            className={columnCount === 3 ? "contents xl:flex xl:flex-col xl:gap-4" : "flex min-w-0 flex-col gap-4"}
+          >
+            {column.map(({ r, index }) => (
+              <ReviewCard
+                key={r.id}
+                r={r}
+                order={index}
+                expanded={expandedIds.has(r.id)}
+                onToggle={() => toggle(r.id)}
+              />
+            ))}
+          </div>
         ))}
       </section>
     </div>
