@@ -128,7 +128,7 @@ export function getVacationRentalSchema() {
       ratingValue: "5.0",
       bestRating: "5",
       worstRating: "1",
-      reviewCount: 65,
+      reviewCount: 63,
     },
     review: [
       {

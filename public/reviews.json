@@ -277,7 +277,7 @@
       ]
     },
     "The_Knot": {
-      "total": 10,
+      "total": 9,
       "reviews": [
         {
           "reviewer": "Elaine G.",
@@ -299,13 +299,6 @@
           "rating": { "scale": 5, "value": 5 },
           "title": "Heaven on Earth!",
           "review": "Simply put, this place is magical✨️ From the picturesque views, the immaculate property, and the perfect amount of seclusion, this estate is more than we could have hoped for… This luxury home offers spacious bedrooms and sprawling commons areas perfect for large family gatherings. Plenty of activities both indoors and outdoors to keep everyone entertained. Proximity to the village and the mountains allowed us to explore all this area has to offer with ease. Thank you to our gracious and attentive hosts. Their hospitality is second to none. This is a place we will be visiting again with our family!"
-        },
-        {
-          "reviewer": "Tiffany M.",
-          "date": "Sep 16, 2024",
-          "rating": { "scale": 5, "value": 5 },
-          "title": "Magnificent Estate",
-          "review": "I have worked for the Lemelson group for several years. The owners are incredible people to work for and place an uncompromising focus on delighting guests. As far as the property itself, the Lemelson estate is magnificent."
         },
         {
           "reviewer": "John B.",
@@ -384,7 +377,7 @@
       ]
     },
     "Facebook": {
-      "total": 17,
+      "total": 16,
       "reviews": [
         {
           "reviewer": "Jessica-John Serlis",
@@ -478,13 +471,6 @@
           "review": "Eden is one of the hidden gems in Stowe that few are fortunate enough to experience. Situated halfway between the village and the mountain on acres of serene land full of wildlife, it's a dream. As a local chef cooking at the estate for years, I see firsthand the thoughtfulness behind every guest experience—from slippers and robes to local chocolates on the beds. The kitchen is perfectly stocked, the property immaculate, and the atmosphere inspiring for everything from fondue by the fireplace to formal dinners. Definitely a must-see (and must-stay) for any visit to Stowe."
         },
         {
-          "reviewer": "Tiffany Mallin",
-          "date": "November 25, 2023",
-          "rating": { "scale": 5, "value": 5 },
-          "title": "Magnificent Property, Incredible Hosts",
-          "review": "I have worked for the Lemelson group for several years. The owners are incredible people who place an uncompromising focus on delighting guests. As for the property itself, the Lemelson Estate is magnificent."
-        },
-        {
           "reviewer": "Seanna Carty",
           "date": "November 17, 2023",
           "rating": { "scale": 5, "value": 5 },
@@ -511,15 +497,15 @@
   "totals": {
     "Airbnb": 14,
     "VRBO_Expedia": 21,
-    "The_Knot": 10,
+    "The_Knot": 9,
     "Zola": 1,
     "Wedding_Wire": 2,
-    "Facebook": 17,
-    "overall": 65
+    "Facebook": 16,
+    "overall": 63
   },
   "ai_summary": {
     "note": "AI-generated summary",
     "text": "Eden – The Lemelson Estate in Stowe, Vermont, consistently exceeds guest expectations as a luxurious, well-appointed private retreat ideal for family gatherings, weddings, group getaways, and corporate retreats. Guests describe the home as spacious, immaculate, and thoughtfully designed with a balance of elegance and comfort. The estate offers resort-level amenities—including a heated pool, hot tub, sauna, steam room, tennis court, extensive game room, and lush, walkable grounds—set against the backdrop of Vermont’s breathtaking mountain views. Reviewers highlight the seamless hospitality experience, with owners and staff frequently praised for their warmth, attentiveness, and proactive communication. Guests note the home's versatility for both celebration and relaxation, with amenities catering to all ages, from board games and sleds for kids to private chef dinners and spa services for adults. Its close proximity to ski resorts, hiking, and downtown Stowe complements its peaceful seclusion, creating a rare combination of accessibility and escape. Nearly every review ends with a common sentiment: no one wants to leave—and most plan to return.",
-    "total_reviews": 65
+    "total_reviews": 63
   }
 }

@@ -6,16 +6,16 @@ import type { NormalizedReview, Rating } from "@/types/reviews";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "65 Five-Star Reviews | Eden Luxury Estate in Stowe, VT",
+  title: "63 Five-Star Reviews | Eden Luxury Estate in Stowe, VT",
   description:
-    "Read 65 verified 5-star reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.",
+    "Read 63 verified 5-star reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.",
   alternates: {
     canonical: "https://lemelsonestate.com/reviews/",
   },
   openGraph: {
-    title: "65 Five-Star Reviews | Eden Luxury Estate in Stowe, VT",
+    title: "63 Five-Star Reviews | Eden Luxury Estate in Stowe, VT",
     description:
-      "Read 65 verified 5-star reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.",
+      "Read 63 verified 5-star reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.",
     url: "https://lemelsonestate.com/reviews/",
     type: "website",
     images: [

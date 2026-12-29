@@ -138,7 +138,7 @@ export function Footer() {
         </div>
 
         <div className="mt-7 flex flex-col-reverse items-start justify-between gap-4 border-t border-[#d2c4a3]/40 pt-5 sm:flex-row sm:items-center">
-          <p className="text-xs text-stone-600">© 2026 The Lemelson Group, LLC</p>
+          <p className="text-xs text-stone-600">© 2026 Eden: The Lemelson Estate</p>
           <div className="flex items-center gap-2">
             {socialLinks.map((social) => (
               <a
