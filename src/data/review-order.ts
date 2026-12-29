@@ -21,7 +21,6 @@ const LEAD = [
 const LAST = [
   "Facebook:Kayli Stook",
   "Wedding_Wire:Seanna",
-  "Facebook:Julie Kitchen Abeling",
   "The_Knot:Seanna C.",
   "Facebook:Renat Georgiadis",
   "Facebook:Vadim Stirbate",

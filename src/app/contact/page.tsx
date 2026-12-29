@@ -55,7 +55,7 @@ export default function ContactPage() {
                 target="_blank"
                 className="inline-flex min-h-[44px] items-center text-[#1f1b17] transition hover:text-[#6f5a2e]"
               >
-                <span className="underline decoration-[#c2a060] underline-offset-4">5.0 across 63 verified reviews</span>
+                <span className="underline decoration-[#c2a060] underline-offset-4">5.0 across 62 verified reviews</span>
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
             </p>

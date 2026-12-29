@@ -377,7 +377,7 @@
       ]
     },
     "Facebook": {
-      "total": 16,
+      "total": 15,
       "reviews": [
         {
           "reviewer": "Jessica-John Serlis",
@@ -399,13 +399,6 @@
           "rating": { "scale": 5, "value": 5 },
           "title": "Unmatched Beauty",
           "review": "Unmatched beauty. Extraordinary location."
-        },
-        {
-          "reviewer": "Julie Kitchen Abeling",
-          "date": "September 30, 2024",
-          "rating": { "scale": 5, "value": 5 },
-          "title": "Perfect Wedding Weekend in Stowe",
-          "review": "My daughter and her wedding party recently stayed at Eden – The Lemelson Estate in Stowe, Vermont. The property boasts a secluded setting with beautiful views and yet is close to all Stowe has to offer. The estate is immaculate and luxurious with every amenity (and more) that one would expect in such a fine setting. The host ensured everything was perfect for the stay and provided an excellent overall experience with timely communications. Eden is an ideal spot for weddings, family reunions, or just an amazing place to stay and soak up the beauty of Vermont in pampered luxury!"
         },
         {
           "reviewer": "Stefan Vitorovic",
@@ -500,12 +493,12 @@
     "The_Knot": 9,
     "Zola": 1,
     "Wedding_Wire": 2,
-    "Facebook": 16,
-    "overall": 63
+    "Facebook": 15,
+    "overall": 62
   },
   "ai_summary": {
     "note": "AI-generated summary",
     "text": "Eden – The Lemelson Estate in Stowe, Vermont, consistently exceeds guest expectations as a luxurious, well-appointed private retreat ideal for family gatherings, weddings, group getaways, and corporate retreats. Guests describe the home as spacious, immaculate, and thoughtfully designed with a balance of elegance and comfort. The estate offers resort-level amenities—including a heated pool, hot tub, sauna, steam room, tennis court, extensive game room, and lush, walkable grounds—set against the backdrop of Vermont’s breathtaking mountain views. Reviewers highlight the seamless hospitality experience, with owners and staff frequently praised for their warmth, attentiveness, and proactive communication. Guests note the home's versatility for both celebration and relaxation, with amenities catering to all ages, from board games and sleds for kids to private chef dinners and spa services for adults. Its close proximity to ski resorts, hiking, and downtown Stowe complements its peaceful seclusion, creating a rare combination of accessibility and escape. Nearly every review ends with a common sentiment: no one wants to leave—and most plan to return.",
-    "total_reviews": 63
+    "total_reviews": 62
   }
 }
