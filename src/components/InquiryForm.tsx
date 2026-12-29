@@ -27,7 +27,7 @@ import {
   nightsBetween,
   quoteStay,
 } from "@/lib/booking";
-import { canStartWedding, guestCount, quoteWedding, weddingMoney, weddingPackage, weddingPrice, weddingStart } from "@/lib/wedding";
+import { canStartWedding, extraGuests, guestCount, quoteWedding, weddingMoney, weddingPackage, weddingPlus, weddingPrice, weddingStart } from "@/lib/wedding";
 
 interface InquiryFormProps {
   endpoint?: string;
@@ -238,15 +238,20 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   const hasPet = formData.hasPet && !isDayEvent;
   const eventGuestCount = guestCount(formData.eventGuests);
   const tooManyGuests = wedding !== null && eventGuestCount > wedding.maxGuests;
-  // Above the guests a price covers, it stays up as a starting point. An intimate wedding has a firm limit.
+  const extraGuestFee = wedding?.extraGuestFee ?? 0;
+  const extraGuestCount = wedding ? extraGuests(wedding, eventGuestCount) : 0;
+  const pricesExtraGuests = tooManyGuests && extraGuestFee > 0 && eventGuestCount <= WEDDING_MAX_EVENT_GUESTS;
+  // Without a price for more guests, the package stays up as a starting point. An intimate wedding has a firm limit.
   const quotesExtraGuests =
-    tooManyGuests && formData.weddingChoice !== "intimate" && eventGuestCount <= WEDDING_MAX_EVENT_GUESTS;
-  const showsWeddingPrices = !tooManyGuests || quotesExtraGuests;
+    tooManyGuests && !extraGuestFee && formData.weddingChoice !== "intimate" && eventGuestCount <= WEDDING_MAX_EVENT_GUESTS;
+  const showsWeddingPrices = !tooManyGuests || pricesExtraGuests || quotesExtraGuests;
   // "First 100" and not "up to 100", which reads as a limit next to receptions for 300.
   const guestsCovered = wedding ? `your first ${wedding.maxGuests} guests.` : "";
+  const guestsIncluded = `Includes ${guestsCovered} Each additional guest is ${formatMoney(extraGuestFee)}.`;
+  const guestsAdded = `Includes ${guestsCovered} Your ${extraGuestCount} additional ${extraGuestCount === 1 ? "guest adds" : "guests add"} ${formatMoney(extraGuestCount * extraGuestFee)}.`;
   const customQuote = `Prices cover ${guestsCovered} We will prepare a custom quote for ${eventGuestCount} guests.`;
   const quoteFor = (from: string, to: string) => {
-    if (wedding) return from && !tooManyGuests ? quoteWedding(wedding, from, hasPet) : null;
+    if (wedding) return from && (!tooManyGuests || pricesExtraGuests) ? quoteWedding(wedding, from, hasPet, eventGuestCount) : null;
     return from && to ? quoteStay(from, to, guests, hasPet) : null;
   };
   const quote = flexibleDates ? null : quoteFor(checkIn, checkOut);
@@ -351,7 +356,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     return (
       <>
         <p className="text-pretty text-[#1f1b17]">
-          {`${formatDate(day, { weekday: "long" })}s are part of a wedding weekend, ${weddingMoney(weekend, weddingPrice(weekend, from))} plus event fee.`}
+          {`${formatDate(day, { weekday: "long" })}s are part of a wedding weekend, ${weddingMoney(weekend, weddingPrice(weekend, from))}${weddingPlus(weekend, eventGuestCount)}.`}
         </p>
         <button
           type="button"
@@ -675,9 +680,9 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               </div>
               {!quote && showsWeddingPrices && (
                 <div className="-mt-1 space-y-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:col-span-2">
-                  {wedding.saysGuestsCovered && (
-                    <p aria-live="polite" className={quotesExtraGuests ? "text-[#1f1b17]" : undefined}>
-                      {quotesExtraGuests ? customQuote : `Prices cover ${guestsCovered} Beyond that, we will prepare a custom quote.`}
+                  {extraGuestFee > 0 && (
+                    <p aria-live="polite" className={pricesExtraGuests ? "text-[#1f1b17]" : undefined}>
+                      {pricesExtraGuests ? guestsAdded : guestsIncluded}
                     </p>
                   )}
                   <p>
@@ -687,7 +692,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                 </div>
               )}
               <div aria-live="polite" className="order-last -mt-1 space-y-1 empty:hidden sm:col-span-2">
-                {quotesExtraGuests && !wedding.saysGuestsCovered && (
+                {quotesExtraGuests && (
                   <p className="text-pretty text-[15px] leading-relaxed text-[#1f1b17]">{customQuote}</p>
                 )}
                 {wedding.houseAccess && eventGuestCount > WEDDING_MAX_OVERNIGHT && (
@@ -802,6 +807,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             <StayCalendar
               key={wedding?.label ?? "stay"}
               pack={wedding}
+              eventGuests={eventGuestCount}
               today={today}
               booked={booked}
               checkIn={checkIn}
@@ -866,7 +872,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             </p>
           </div>
           <p className="mt-1 text-pretty text-[15px] text-[#57534e]">
-            {wedding?.label ?? countNights(quote.nights)}, before taxes. We confirm the final price.
+            {wedding?.label ?? countNights(quote.nights)}{pricesExtraGuests && ` for ${eventGuestCount} guests`}, before taxes. We confirm the final price.
           </p>
           <div className="mt-4 flex flex-wrap items-start justify-between gap-x-8 border-t border-[#dccdb0] pt-1.5">
             <details className="group text-[15px] text-[#44403c] open:w-full">
@@ -895,7 +901,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           </div>
           {wedding && (
             <p className="text-pretty text-sm leading-relaxed text-[#57534e]">
-              {`${wedding.saysGuestsCovered && !eventGuestCount ? `Covers ${guestsCovered} ` : ""}${WEDDING_ESTIMATE_EXTRAS_NOTE}`}
+              {`${extraGuestFee && !eventGuestCount ? `${guestsIncluded} ` : ""}${WEDDING_ESTIMATE_EXTRAS_NOTE}`}
             </p>
           )}
         </section>

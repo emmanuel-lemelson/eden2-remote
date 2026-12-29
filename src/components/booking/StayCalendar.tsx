@@ -15,7 +15,7 @@ import {
   nightsBetween,
   rateFor,
 } from "@/lib/booking";
-import { canStartWedding, weddingMoney, weddingPrice, weddingStart } from "@/lib/wedding";
+import { canStartWedding, weddingMoney, weddingPlus, weddingPrice, weddingStart } from "@/lib/wedding";
 import type { WeddingPackage } from "@/data/wedding-packages";
 
 interface StayCalendarProps {
@@ -26,6 +26,8 @@ interface StayCalendarProps {
   onSelect: (checkIn: string, checkOut: string) => void;
   /** With a wedding package, one choice of start date sets the whole stay. */
   pack?: WeddingPackage | null;
+  /** All the wedding's guests, 0 when not given. */
+  eventGuests?: number;
   /** What to say when an open day falls outside the days the package runs. */
   offDayHelp?: (day: string) => React.ReactNode;
   /** Buttons shown beside the status line under the calendar. */
@@ -83,7 +85,7 @@ function Chevron({ direction }: { direction: "left" | "right" }) {
   );
 }
 
-export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack = null, offDayHelp, actions }: StayCalendarProps) {
+export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack = null, eventGuests = 0, offDayHelp, actions }: StayCalendarProps) {
   const canStart = (day: string) =>
     pack ? canStartWedding(pack, day, today, booked) : isOpenNight(day, today, booked);
   const firstMonth = today.slice(0, 7);
@@ -328,7 +330,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   let detail = "";
   if (pack && preview) {
     const dates = pack.nights ? `${shortDay(start)} to ${shortDay(end)}` : shortDay(start);
-    detail = `${dates}: ${weddingMoney(pack, weddingPrice(pack, start))}${pack.eventFee ? " plus event fee" : ""}`;
+    detail = `${dates}: ${weddingMoney(pack, weddingPrice(pack, start))}${weddingPlus(pack, eventGuests)}`;
   } else if (picking && preview) {
     const nights = nightsBetween(checkIn, preview);
     detail = `${shortDay(checkIn)} to ${shortDay(preview)}, ${nights} ${nights === 1 ? "night" : "nights"}`;

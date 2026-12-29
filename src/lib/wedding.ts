@@ -64,10 +64,31 @@ export function guestCount(text: string): number {
   return Math.max(0, ...(text.replace(/,/g, "").match(/\d+/g) ?? []).map(Number));
 }
 
-export function quoteWedding(pack: WeddingPackage, day: string, hasPet: boolean): Quote {
+/** Event guests above the number the price includes. */
+export function extraGuests(pack: WeddingPackage, eventGuests: number): number {
+  return Math.max(0, eventGuests - pack.maxGuests);
+}
+
+/** What the estimate adds to the package price, for a price shown on its own. */
+export function weddingPlus(pack: WeddingPackage, eventGuests: number): string {
+  const added = [
+    ...(pack.eventFee ? ["event fee"] : []),
+    ...(pack.extraGuestFee && extraGuests(pack, eventGuests) ? ["additional guests"] : []),
+  ];
+  return added.length ? ` plus ${added.join(" and ")}` : "";
+}
+
+export function quoteWedding(pack: WeddingPackage, day: string, hasPet: boolean, eventGuests: number): Quote {
   const lines = [
     { label: `${pack.label}, ${isOffPeak(day) ? "off-peak" : "peak season"}`, amount: weddingPrice(pack, day) },
   ];
+  const extra = extraGuests(pack, eventGuests);
+  if (pack.extraGuestFee && extra) {
+    lines.push({
+      label: `${extra} additional ${extra === 1 ? "guest" : "guests"} at ${formatMoney(pack.extraGuestFee)}`,
+      amount: extra * pack.extraGuestFee,
+    });
+  }
   if (pack.eventFee) lines.push({ label: "Administration and event fee", amount: WEDDING_EVENT_FEE });
   if (hasPet) lines.push({ label: "Pet fee", amount: FEES.petPerStay });
   return { nights: pack.nights, lines, total: lines.reduce((sum, line) => sum + line.amount, 0) };

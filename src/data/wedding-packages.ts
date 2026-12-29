@@ -25,8 +25,8 @@ export interface WeddingPackage {
   /** Every overnight package includes the whole estate, so say so here. */
   headline: string;
   description: string;
-  /** Say beside the price how many guests it covers, when the description names a larger number. */
-  saysGuestsCovered?: boolean;
+  /** For each event guest above maxGuests. Without it, a larger party is quoted individually. */
+  extraGuestFee?: number;
   /** Who may use the house. Shown only above WEDDING_MAX_OVERNIGHT event guests. */
   houseAccess?: string;
   prompt: string;
@@ -37,9 +37,12 @@ export interface WeddingPackage {
 /** Administration and event fee, on every package but the rehearsal dinner alone. */
 export const WEDDING_EVENT_FEE = 4950;
 
+/** Set by the estate in December 2026. The April 2026 brochure does not list it. */
+export const WEDDING_EXTRA_GUEST_FEE = 100;
+
 export const WEDDING_MAX_OVERNIGHT = MAX_OVERNIGHT_GUESTS;
 
-/** The most the estate hosts, outdoors only. Above a package's maxGuests, the price is quoted individually. */
+/** The most the estate hosts, outdoors only. */
 export const WEDDING_MAX_EVENT_GUESTS = 300;
 
 /** Month and day, inclusive, every year. The brochure says "mid-April to mid-May" and "mid-October to mid-November". */
@@ -80,7 +83,7 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     maxGuests: 100,
     headline: "The whole estate, Friday to Sunday",
     description: "Sleeps 20, with outdoor receptions for up to 300.",
-    saysGuestsCovered: true,
+    extraGuestFee: WEDDING_EXTRA_GUEST_FEE,
     houseAccess: RESERVED_WITH_GUESTS,
     prompt: "Choose your weekend.",
     dateRule: "Weddings run Friday to Sunday. Choose any day to select that weekend.",
@@ -107,7 +110,7 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     maxGuests: 100,
     headline: "The whole estate for seven nights",
     description: "Sleeps 20, with outdoor receptions for up to 300.",
-    saysGuestsCovered: true,
+    extraGuestFee: WEDDING_EXTRA_GUEST_FEE,
     houseAccess: RESERVED_WITH_GUESTS,
     prompt: "Choose your arrival.",
   },
@@ -120,6 +123,7 @@ export const WEDDING_PACKAGES: Record<WeddingChoice | "rehearsalOvernight", Wedd
     eventFee: true,
     startDays: [1, 2, 3, 4],
     maxGuests: 100,
+    extraGuestFee: WEDDING_EXTRA_GUEST_FEE,
     headline: "Your ceremony at the estate",
     description: "One day, Monday to Thursday, no overnight stay.",
     houseAccess: "The house is reserved for the wedding party.",
