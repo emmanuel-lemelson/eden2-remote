@@ -12,14 +12,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 export const metadata: Metadata = {
   title: "Where to Stay in Stowe for Fall Foliage | Eden",
   description:
-    "Peak Vermont foliage from 28 private acres. Eden sleeps 22 across 8 bedrooms, minutes from Smugglers' Notch and Bingham Falls.",
+    "Peak Vermont foliage from 28 private acres. Eden sleeps 20 across 8 bedrooms, minutes from Smugglers' Notch and Bingham Falls.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/stowe-fall-foliage/`,
   },
   openGraph: {
     title: "Where to Stay in Stowe for Fall Foliage | Eden",
     description:
-      "Private 28-acre luxury estate surrounded by peak Stowe autumn foliage. Sleeps 22, 5 min walk to Wiessner Woods, 6 min to Smugglers' Notch.",
+      "Private 28-acre luxury estate surrounded by peak Stowe autumn foliage. Sleeps 20, 5 min walk to Wiessner Woods, 6 min to Smugglers' Notch.",
     url: `${PRODUCTION_URL}/guides/stowe-fall-foliage/`,
     type: "website",
     images: [
@@ -98,7 +98,7 @@ export default function StoweFallFoliagePage() {
             </ScalingHeroTitle>
 
             <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              Surrounded by autumn woods across 28 private acres, Eden gives families and friends room for up to 22 guests minutes from Smugglers&apos; Notch, Bingham Falls, and Wiessner Woods.
+              Surrounded by autumn woods across 28 private acres, Eden gives families and friends room for up to 20 guests minutes from Smugglers&apos; Notch, Bingham Falls, and Wiessner Woods.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">

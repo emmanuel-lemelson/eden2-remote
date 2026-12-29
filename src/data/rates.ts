@@ -57,7 +57,7 @@ export const STAY_DISCOUNTS = [
   { minNights: 7, percent: 10, label: "Weekly discount" },
 ];
 
-export const MAX_OVERNIGHT_GUESTS = 22;
+export const MAX_OVERNIGHT_GUESTS = 20;
 
 /** No minimum has been confirmed yet. */
 export const MIN_NIGHTS = 1;

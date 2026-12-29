@@ -29,7 +29,7 @@ export function getOrganizationSchema() {
     name: "Eden: The Lemelson Estate",
     alternateName: ["The Lemelson Estate", "Eden Estate Stowe"],
     description:
-      "Eden: The Lemelson Estate is a private 28-acre luxury vacation rental, estate wedding venue, and executive retreat in Stowe, Vermont, sleeping 22 overnight across 8 bedrooms and hosting tented weddings up to 300 guests.",
+      "Eden: The Lemelson Estate is a private 28-acre luxury vacation rental, estate wedding venue, and executive retreat in Stowe, Vermont, sleeping 20 overnight across 8 bedrooms and hosting tented weddings up to 300 guests.",
     url: CANONICAL_HOME,
     logo: `${PRODUCTION_URL}/The%20Lemelson%20Estate%20(1).png`,
     sameAs: [
@@ -81,7 +81,7 @@ export function getVacationRentalSchema() {
       `${PRODUCTION_URL}/gallery/Eden-Site%20Photos/113@1200w.webp`,
     ],
     description:
-      "11,400 sq ft, 8-bedroom, 8-bathroom pet-friendly luxury vacation rental estate on 28 private acres in Stowe, Vermont, 5 minutes from Stowe Mountain Resort and Wiessner Woods, sleeping up to 22 guests.",
+      "11,400 sq ft, 8-bedroom, 8-bathroom pet-friendly luxury vacation rental estate on 28 private acres in Stowe, Vermont, 5 minutes from Stowe Mountain Resort and Wiessner Woods, sleeping up to 20 guests.",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Stowe",
@@ -101,7 +101,7 @@ export function getVacationRentalSchema() {
     numberOfRooms: 8,
     occupancy: {
       "@type": "QuantitativeValue",
-      maxValue: 22,
+      maxValue: 20,
     },
     floorSize: {
       "@type": "QuantitativeValue",
@@ -113,7 +113,7 @@ export function getVacationRentalSchema() {
       additionalType: "EntirePlace",
       occupancy: {
         "@type": "QuantitativeValue",
-        value: 22,
+        value: 20,
       },
       numberOfBedrooms: 8,
       numberOfBathroomsTotal: 8,
@@ -236,13 +236,13 @@ export function getEventVenueSchema() {
       `${PRODUCTION_URL}/gallery/Eden-Site%20Photos/98@1200w.webp`,
     ],
     description:
-      "Stowe's luxury private estate wedding and executive retreat venue on 28 private acres in Vermont, featuring an 11,400 sq ft residence with on-site lodging for 22 overnight guests and tented meadow receptions up to 300 guests.",
+      "Stowe's luxury private estate wedding and executive retreat venue on 28 private acres in Vermont, featuring an 11,400 sq ft residence with on-site lodging for 20 overnight guests and tented meadow receptions up to 300 guests.",
     priceRange: "$$$$",
     maximumAttendeeCapacity: 300,
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "Tented Upper Meadow receptions up to 300 guests", value: true },
       { "@type": "LocationFeatureSpecification", name: "Year-round indoor Great Room ceremonies up to 20 guests", value: true },
-      { "@type": "LocationFeatureSpecification", name: "On-site overnight lodging for 22 guests across 8 bedrooms", value: true },
+      { "@type": "LocationFeatureSpecification", name: "On-site overnight lodging for 20 guests across 8 bedrooms", value: true },
       { "@type": "LocationFeatureSpecification", name: "Custom in-house private chef menus with zero food & beverage minimums", value: true },
       { "@type": "LocationFeatureSpecification", name: "Full weekend estate buyouts (Friday–Sunday) and custom stays", value: true },
     ],

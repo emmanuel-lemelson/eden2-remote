@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 const quickFacts = [
   { value: "8 Bed · 8 Bath", detail: "11,400 sq ft private residence" },
-  { value: "Sleeps 22", detail: "Up to 300 for tented events" },
+  { value: "Sleeps 20", detail: "Up to 300 for tented events" },
   { value: "28 Acres", detail: "Secluded mountain estate, Stowe" },
   { value: "Pool & 3 Spas", detail: "Heated pool, sauna, tennis & gym" },
   { value: "5 Min to Skiing", detail: "Stowe Mountain Resort & trails" },
@@ -74,7 +74,7 @@ const homeFaqs: FaqItem[] = [
   {
     question: "How many guests can stay overnight or attend an event at the estate?",
     answer:
-      "The 11,400 sq ft residence features 8 bedrooms and 8 bathrooms accommodating up to 22 overnight guests. For weddings and corporate galas, outdoor tented meadow receptions accommodate up to 300 guests.",
+      "The 11,400 sq ft residence features 8 bedrooms and 8 bathrooms accommodating up to 20 overnight guests. For weddings and corporate galas, outdoor tented meadow receptions accommodate up to 300 guests.",
   },
   {
     question: "Is Eden a pet-friendly vacation rental?",

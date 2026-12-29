@@ -5,6 +5,8 @@
  * brochure changes, change them here too.
  */
 
+import { MAX_OVERNIGHT_GUESTS } from "@/data/rates";
+
 export type WeddingChoice = "weekend" | "intimate" | "week" | "ceremony" | "rehearsal";
 
 export interface WeddingPackage {
@@ -35,7 +37,7 @@ export interface WeddingPackage {
 /** Administration and event fee, on every package but the rehearsal dinner alone. */
 export const WEDDING_EVENT_FEE = 4950;
 
-export const WEDDING_MAX_OVERNIGHT = 20;
+export const WEDDING_MAX_OVERNIGHT = MAX_OVERNIGHT_GUESTS;
 
 /** The most the estate hosts, outdoors only. Above a package's maxGuests, the price is quoted individually. */
 export const WEDDING_MAX_EVENT_GUESTS = 300;

@@ -10,14 +10,14 @@ export const dynamic = "force-static";
 const PRODUCTION_URL = "https://lemelsonestate.com";
 
 export const metadata: Metadata = {
-  title: "Stowe Family Reunion Estate, Sleeps 22 | Eden",
+  title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
   description:
     "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, game room, nursery, heated pool and clay tennis.",
   alternates: {
     canonical: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
   },
   openGraph: {
-    title: "Stowe Family Reunion Estate, Sleeps 22 | Eden",
+    title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
     description:
       "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, game room, nursery, heated pool and clay tennis.",
     url: `${PRODUCTION_URL}/guides/stowe-family-reunions/`,
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@LemelsonEstate",
-    title: "Stowe Family Reunion Estate, Sleeps 22 | Eden",
+    title: "Stowe Family Reunion Estate, Sleeps 20 | Eden",
     description:
       "8 bedrooms sleeping 20 on 28 acres with an 86-inch home cinema, mahogany billiards, game room, nursery, heated pool and clay tennis.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
@@ -148,7 +148,7 @@ export default function StoweFamilyReunionsPage() {
               Bring three generations together under one roof across eight bedrooms and 28 acres, with a lower-level game room, dedicated nursery, private apartment suite, heated pool, clay tennis court, and pets welcome.
             </p>
             <p className="mt-2 text-xs font-medium tracking-[0.04em] text-[#6f5a2e] sm:text-sm md:mx-auto">
-              8 Bedrooms · Sleeps 22 · Cinema &amp; Billiards · Game Room &amp; Nursery · Heated Pool
+              8 Bedrooms · Sleeps 20 · Cinema &amp; Billiards · Game Room &amp; Nursery · Heated Pool
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">

@@ -13,14 +13,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 export const metadata: Metadata = {
   title: "Corporate Retreat Venue in Stowe, Vermont | Eden",
   description:
-    "Private executive retreats on 28 acres in Stowe: sleeps 22, fiber-optic internet, breakout rooms, private chef dining.",
+    "Private executive retreats on 28 acres in Stowe: sleeps 20, fiber-optic internet, breakout rooms, private chef dining.",
   alternates: {
     canonical: `${PRODUCTION_URL}/retreats/`,
   },
   openGraph: {
     title: "Corporate Retreat Venue in Stowe, Vermont | Eden",
     description:
-      "Private executive retreats on 28 acres in Stowe: sleeps 22, fiber-optic internet, breakout rooms, private chef dining.",
+      "Private executive retreats on 28 acres in Stowe: sleeps 20, fiber-optic internet, breakout rooms, private chef dining.",
     url: `${PRODUCTION_URL}/retreats/`,
     type: "website",
     images: [
@@ -37,13 +37,13 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Corporate Retreat Venue in Stowe, Vermont | Eden",
     description:
-      "Full 28-acre private estate stays for executive offsites, board meetings & client retreats in Stowe, VT. Fiber internet, custom dining, sleeps 22.",
+      "Full 28-acre private estate stays for executive offsites, board meetings & client retreats in Stowe, VT. Fiber internet, custom dining, sleeps 20.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
 
 const retreatSpecs = [
-  { label: "Capacity", value: "Up to 22 overnight" },
+  { label: "Capacity", value: "Up to 20 overnight" },
   { label: "Residence", value: "8 bedrooms, 8 baths" },
   { label: "Living space", value: "11,400 sq ft" },
   { label: "Grounds", value: "28 private acres" },
@@ -81,7 +81,7 @@ const retreatFaqs: FaqItem[] = [
   {
     question: "If we bring 12 to 18 people, what does the bedroom and bathroom setup look like?",
     answer:
-      "The 11,400-square-foot residence has 8 bedrooms and 8 bathrooms sleeping up to 22 overnight guests, so groups of more than 8 pair some bedrooms (including double-queen and twin layouts) with convenient bathroom access across every wing. The second floor also includes a self-contained apartment suite with its own kitchen, living room, primary bedroom, and twin bedroom.",
+      "The 11,400-square-foot residence has 8 bedrooms and 8 bathrooms sleeping up to 20 overnight guests, so groups of more than 8 pair some bedrooms (including double-queen and twin layouts) with convenient bathroom access across every wing. The second floor also includes a self-contained apartment suite with its own kitchen, living room, primary bedroom, and twin bedroom.",
   },
   {
     question: "Where can our team hold working sessions, and how reliable is the Wi-Fi for video calls?",
@@ -171,7 +171,7 @@ export default function RetreatsPage() {
               Exclusive use of the estate
             </h2>
             <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-              Corporate groups have the entire 11,400-square-foot estate and 28 acres reserved solely for your team. Up to 22 overnight guests stay comfortably across eight bedrooms and eight baths, with space to focus, meet privately, and unwind together.
+              Corporate groups have the entire 11,400-square-foot estate and 28 acres reserved solely for your team. Up to 20 overnight guests stay comfortably across eight bedrooms and eight baths, with space to focus, meet privately, and unwind together.
             </p>
           </RevealBlock>
 

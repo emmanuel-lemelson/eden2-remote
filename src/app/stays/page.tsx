@@ -14,14 +14,14 @@ const PRODUCTION_URL = "https://lemelsonestate.com";
 export const metadata: Metadata = {
   title: "Luxury Vacation Rental in Stowe, VT | Eden",
   description:
-    "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate in Stowe, 5 minutes from Stowe Mountain Resort. Sleeps 22.",
+    "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate in Stowe, 5 minutes from Stowe Mountain Resort. Sleeps 20.",
   alternates: {
     canonical: `${PRODUCTION_URL}/stays/`,
   },
   openGraph: {
     title: "Luxury Vacation Rental in Stowe, VT | Eden",
     description:
-      "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate in Stowe, 5 minutes from Stowe Mountain Resort. Sleeps 22.",
+      "Book direct: an 11,400 sq ft, 8-bedroom pet-friendly estate in Stowe, 5 minutes from Stowe Mountain Resort. Sleeps 20.",
     url: `${PRODUCTION_URL}/stays/`,
     type: "website",
     images: [
@@ -38,14 +38,14 @@ export const metadata: Metadata = {
     site: "@LemelsonEstate",
     title: "Luxury Vacation Rental in Stowe, VT | Eden",
     description:
-      "8-bedroom, 11,400 sq ft pet-friendly luxury estate in Stowe, Vermont. Sleeps 22 guests, 5 min from Stowe Mountain Resort. Book direct with zero platform fees.",
+      "8-bedroom, 11,400 sq ft pet-friendly luxury estate in Stowe, Vermont. Sleeps 20 guests, 5 min from Stowe Mountain Resort. Book direct with zero platform fees.",
     images: [`${PRODUCTION_URL}/opengraph-image.png`],
   },
 };
 
 const quickSpecs = [
   { label: "Bedrooms", value: "8 bedrooms, 8 baths" },
-  { label: "Capacity", value: "Sleeps up to 22" },
+  { label: "Capacity", value: "Sleeps up to 20" },
   { label: "Interior", value: "11,400 sq ft" },
   { label: "Property", value: "28 private acres" },
   { label: "Pets", value: "Pet-friendly stays" },
@@ -176,7 +176,7 @@ const distances = [
 const stayFactRows = [
   {
     spec: "Capacity & bedrooms",
-    details: "8 bedrooms, 8 bathrooms across 11,400 sq ft; sleeps up to 22 guests overnight with no minimum guest count.",
+    details: "8 bedrooms, 8 bathrooms across 11,400 sq ft; sleeps up to 20 guests overnight with no minimum guest count.",
   },
   {
     spec: "Sleeping layout",
@@ -259,7 +259,7 @@ export default function StaysPage() {
             </ScalingHeroTitle>
 
             <p className="mx-auto mt-3 max-w-[54ch] text-balance text-base leading-[1.5] text-[#44403c] md:mt-4 md:text-lg">
-              Five minutes from Stowe Mountain Resort on 28 private acres: 11,400 sq ft, 8 bedrooms, 22 guests, pet-friendly. Book direct for zero platform fees.
+              Five minutes from Stowe Mountain Resort on 28 private acres: 11,400 sq ft, 8 bedrooms, 20 guests, pet-friendly. Book direct for zero platform fees.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2.5 md:mt-6 md:gap-5">
@@ -383,7 +383,7 @@ export default function StaysPage() {
           <div className="space-y-6">
             <RevealBlock>
               <h2 className="text-3xl font-normal leading-[1.12] text-[#1f1b17] md:text-4xl">
-                Three levels for twenty-two guests
+                Three levels for twenty guests
               </h2>
             </RevealBlock>
 
