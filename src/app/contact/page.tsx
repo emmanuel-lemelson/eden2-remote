@@ -1,6 +1,5 @@
 import { Metadata } from "next";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { WhereToFindUs } from "@/components/WhereToFindUs";
 import { InquiryForm } from "@/components/InquiryForm";
 
 export const metadata: Metadata = {
@@ -37,35 +36,29 @@ export default function ContactPage() {
         ]}
       />
 
-      {/* Editorial Header */}
-      <section className="pt-6 pb-4 md:pt-9 md:pb-5">
-        <div className="lux-container">
-          <h1 className="text-[clamp(2.25rem,4vw,3.75rem)] font-normal leading-[1.08] tracking-[-0.015em] text-[#1f1b17]">
-            Plan Your Stay
-          </h1>
-          <p className="mt-2.5 max-w-xl text-[15px] leading-[1.6] text-[#44403c] text-pretty">
-            Book directly with our estate team to skip third-party platform fees. Choose your dates to see an estimate and send your request, or email us at{" "}
-            <a
-              href="mailto:admin@lemelsoncapital.com"
-              className="font-medium text-[#1f1b17] underline decoration-[#d2c4a3] underline-offset-4 transition hover:text-[#6f5a2e]"
-            >
-              admin@lemelsoncapital.com
-            </a>
-          </p>
-        </div>
-      </section>
-
       {/* Main Inquiry Form */}
-      <section className="pb-10 md:pb-12">
-        <div className="lux-container">
+      <section className="bg-[#fdfbf7] pb-10 pt-8 md:pb-12 md:pt-10">
+        <div className="mx-auto w-full max-w-[57rem] px-6 md:px-10">
           <InquiryForm endpoint="https://formspree.io/f/mlgvzjrj" />
-        </div>
-      </section>
 
-      {/* Alternative Platforms */}
-      <section className="bg-[#f8f3ea] py-14 md:py-16">
-        <div className="lux-container max-w-4xl">
-          <WhereToFindUs title="Alternative Booking Platforms" />
+          {/* A closing line, and another way to reach us */}
+          <div className="mx-auto mt-12 text-center text-sm text-[#57534e] md:mt-14">
+            <p
+              className="mb-2 text-balance text-xl leading-snug text-[#1f1b17] md:text-[1.375rem]"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Twenty-eight private acres in Stowe, Vermont
+            </p>
+            <p>
+              Prefer to write?{" "}
+              <a
+                href="mailto:admin@lemelsoncapital.com"
+                className="inline-block py-1 text-[#1f1b17] transition hover:text-[#6f5a2e]"
+              >
+                <span className="underline decoration-[#c2a060] underline-offset-4">admin@lemelsoncapital.com</span>
+              </a>
+            </p>
+          </div>
         </div>
       </section>
     </div>

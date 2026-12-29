@@ -54,8 +54,8 @@ export const BOOKED_NIGHTS: NightRange[] = [
 
 export const FEES = {
   cleaningPerStay: 1833,
-  petPerStay: 287,
-  extraGuestPerNight: 172,
+  petPerStay: 250,
+  extraGuestPerNight: 150,
   guestsIncluded: 8,
 };
 
