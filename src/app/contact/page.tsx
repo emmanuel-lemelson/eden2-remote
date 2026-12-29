@@ -44,7 +44,7 @@ export default function ContactPage() {
           {/* A closing line, and another way to reach us */}
           <div className="mx-auto mt-12 text-center text-sm text-[#57534e] md:mt-14">
             <p
-              className="mb-2 text-balance text-xl leading-snug text-[#1f1b17] md:text-[1.375rem]"
+              className="mb-0.5 text-balance text-xl leading-snug text-[#1f1b17] md:text-[1.375rem]"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Twenty-eight private acres in Stowe, Vermont
@@ -53,7 +53,7 @@ export default function ContactPage() {
               <a
                 href="/reviews/"
                 target="_blank"
-                className="inline-block py-1 text-[#1f1b17] transition hover:text-[#6f5a2e]"
+                className="inline-flex min-h-[44px] items-center text-[#1f1b17] transition hover:text-[#6f5a2e]"
               >
                 <span className="underline decoration-[#c2a060] underline-offset-4">5.0 across 63 verified reviews</span>
                 <span className="sr-only"> (opens in a new tab)</span>
@@ -63,7 +63,7 @@ export default function ContactPage() {
               Prefer to write?{" "}
               <a
                 href="mailto:admin@lemelsoncapital.com"
-                className="inline-block py-1 text-[#1f1b17] transition hover:text-[#6f5a2e]"
+                className="inline-flex min-h-[44px] items-center text-[#1f1b17] transition hover:text-[#6f5a2e]"
               >
                 <span className="underline decoration-[#c2a060] underline-offset-4">admin@lemelsoncapital.com</span>
               </a>

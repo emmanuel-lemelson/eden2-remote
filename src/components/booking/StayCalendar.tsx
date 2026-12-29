@@ -231,7 +231,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
 
     let tone = "border-transparent text-[#1f1b17] group-hover:border-[#1f1b17]";
     if ((isStart && start === checkIn) || (day === checkOut && end === checkOut)) tone = "border-[#1f1b17] bg-[#1f1b17] font-medium text-white";
-    else if (isStart || isEnd) tone = "border-[#1f1b17] bg-[#fdfbf7] text-[#1f1b17]";
+    else if (isStart || isEnd) tone = "border-[#1f1b17] bg-white text-[#1f1b17]";
     else if (inRange && selectable) tone = "border-transparent text-[#1f1b17] group-hover:border-[#1f1b17]";
     else if (inRange) tone = "border-transparent text-[#1f1b17]";
     else if (taken && !selectable) tone = "border-transparent text-[#968c7f] line-through decoration-[#d2c8b9] decoration-1";
@@ -358,7 +358,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
         </div>
       </div>
 
-      <div className="mt-2 flex min-h-[48px] items-center justify-between gap-4 px-1.5 text-sm text-[#57534e]">
+      <div className="mt-3 flex min-h-[52px] items-center justify-between gap-4 border-t border-[#eee6d9] px-3 pt-1.5 text-sm md:px-1.5 text-[#57534e]">
         <div ref={helpRef} aria-live="polite" className="scroll-mb-6">
           {offDay ? offDayHelp?.(offDay) : <p aria-hidden="true" className="text-balance">{detail || prompt}</p>}
         </div>

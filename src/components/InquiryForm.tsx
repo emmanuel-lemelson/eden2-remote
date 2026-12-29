@@ -108,8 +108,10 @@ const inputClass =
 const rowClass =
   "grid gap-x-10 gap-y-2 border-b border-[#e0d6c6] py-5 md:py-6 min-[960px]:grid-cols-[190px_minmax(0,1fr)]";
 const titleClass =
-  "text-[clamp(2.25rem,4vw,3.25rem)] font-normal leading-[1.06] tracking-[-0.02em] text-balance text-[#1f1b17] outline-none";
+  "text-[clamp(2.5rem,5vw,4rem)] font-normal leading-[1.04] tracking-[-0.02em] text-balance text-[#1f1b17] outline-none";
 const headingClass = "text-[1.375rem] font-normal leading-tight text-[#1f1b17]";
+/** The one tinted surface: what the stay comes to, and the stay being asked for. */
+const panelClass = "bg-[#f7f0e3] px-5 sm:px-8";
 const primaryButtonClass =
   "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-[#1f1b17] px-10 py-3 text-base font-medium !text-white transition duration-200 hover:bg-black active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] disabled:cursor-not-allowed disabled:opacity-70 cursor-pointer";
 const textButtonClass =
@@ -127,6 +129,14 @@ function SelectChevron() {
         <path fillRule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clipRule="evenodd" />
       </svg>
     </span>
+  );
+}
+
+function CalendarIcon() {
+  return (
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.25" aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-[#8f7845]">
+      <path strokeLinecap="round" strokeLinejoin="round" d="M3 4.75h14v12H3zM3 8.5h14M6.75 2.75v3.5M13.25 2.75v3.5" />
+    </svg>
   );
 }
 
@@ -387,11 +397,33 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     calendarRef.current?.scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
   }, [calendarOpen]);
 
-  const goToStep = (next: 1 | 2) => {
+  const showStep = (next: 1 | 2) => {
     setCalendarOpen(false);
     setStep(next);
     movedStepRef.current = true;
   };
+
+  // The second step has its own place in the browser's history, so Back returns to the stay and keeps every answer.
+  const goToStep = (next: 1 | 2) => {
+    if (next === 1 && window.history.state?.inquiryStep === 2) {
+      window.history.back();
+      return;
+    }
+    if (next === 2) {
+      window.history.replaceState({ inquiryStep: 1 }, "");
+      window.history.pushState({ inquiryStep: 2 }, "");
+    }
+    showStep(next);
+  };
+
+  useEffect(() => {
+    const onPopState = (event: PopStateEvent) => {
+      const saved = event.state?.inquiryStep;
+      if (saved === 1 || saved === 2) showStep(saved);
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
 
   const stayLength = wedding?.label ?? (formData.customDuration || "Flexible Stay");
 
@@ -513,11 +545,11 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           Your request is with our estate team. We will contact you at{" "}
           <span data-ph-mask className="break-words text-[#1f1b17]">{formData.email}</span> to confirm availability.
         </p>
-        <dl className="mx-auto mt-7 max-w-[36rem] border-t border-[#e0d6c6] text-base">
+        <dl className="mx-auto mt-8 max-w-[36rem] border-t border-[#e0d6c6] text-base">
           {summary.map(([term, detail]) => (
             <div key={term} className="flex justify-between gap-6 border-b border-[#e0d6c6] py-3.5">
               <dt className="text-[#57534e]">{term}</dt>
-              <dd className="text-right font-medium tabular-nums text-[#1f1b17]">{detail}</dd>
+              <dd className="text-balance text-right font-medium tabular-nums text-[#1f1b17]">{detail}</dd>
             </div>
           ))}
         </dl>
@@ -588,10 +620,10 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             <div className="mt-4 grid gap-x-12 gap-y-5 sm:mt-5 sm:grid-cols-[minmax(0,1fr)_170px]">
               <div>
                 <div aria-live="polite">
-                  <p className="text-balance text-[1.375rem] leading-snug text-[#1f1b17] [font-family:var(--font-heading)]">
+                  <p className="text-balance text-[1.25rem] leading-snug text-[#1f1b17] sm:text-[1.375rem] [font-family:var(--font-heading)]">
                     {wedding.headline}
                   </p>
-                  <p className="mt-1 text-balance text-[15px] leading-relaxed text-[#57534e]">{wedding.description}</p>
+                  <p className="mt-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:text-[15px]">{wedding.description}</p>
                 </div>
                 {formData.weddingChoice === "rehearsal" && (
                   <CheckChoice name="staysOver" checked={formData.staysOver} onChange={handleChange}>
@@ -604,7 +636,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                       {weddingPrices.map(([term, amount]) => (
                         <div key={term}>
                           <dt className={labelClass}>{term}</dt>
-                          <dd className="mt-0.5 text-lg lining-nums tabular-nums text-[#1f1b17]">{formatMoney(amount)}</dd>
+                          <dd className="mt-0.5 text-[1.375rem] leading-tight lining-nums tabular-nums text-[#1f1b17] [font-family:var(--font-heading)] sm:text-2xl">{formatMoney(amount)}</dd>
                         </div>
                       ))}
                     </dl>
@@ -626,7 +658,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                   )}
                 </div>
               </div>
-              <div className="order-1 max-w-[260px] sm:order-none">
+              <div className="order-1 sm:order-none">
                 <label htmlFor="eventGuests" className={labelClass}>
                   Total guests <span className="font-normal text-[#57534e]">(optional)</span>
                 </label>
@@ -644,12 +676,14 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               {!quote && showsWeddingPrices && (
                 <div className="-mt-1 space-y-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:col-span-2">
                   {wedding.saysGuestsCovered && (
-                    <p aria-live="polite" className={`text-balance ${quotesExtraGuests ? "text-[#1f1b17]" : ""}`}>
+                    <p aria-live="polite" className={quotesExtraGuests ? "text-[#1f1b17]" : undefined}>
                       {quotesExtraGuests ? customQuote : `Prices cover ${guestsCovered} Beyond that, we will prepare a custom quote.`}
                     </p>
                   )}
-                  <p className="text-balance">{WEDDING_EXTRAS_NOTE}</p>
-                  <p>{WEDDING_OFF_PEAK_NOTE}</p>
+                  <p>
+                    <span className="sm:block">{WEDDING_OFF_PEAK_NOTE}</span>{" "}
+                    <span className="sm:mt-1 sm:block">{WEDDING_EXTRAS_NOTE}</span>
+                  </p>
                 </div>
               )}
               <div aria-live="polite" className="order-last -mt-1 space-y-1 empty:hidden sm:col-span-2">
@@ -667,7 +701,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
 
       <section
         aria-labelledby="dates-heading"
-        className={rowClass}
+        className={`${rowClass} ${calendarOpen && !flexibleDates ? "border-b-transparent" : ""}`}
         onKeyDown={(event) => {
           if (event.key === "Escape" && calendarOpen) closeCalendar();
         }}
@@ -738,16 +772,19 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               ].map(({ term, date, active }) => (
                 <span
                   key={term}
-                  className={`border-b pb-2 transition duration-200 group-focus-visible:border-[#1f1b17] group-focus-visible:shadow-[0_2px_0_0_#1f1b17] forced-colors:group-focus-visible:outline-2 ${active ? "border-[#a5833f] shadow-[0_1px_0_0_#a5833f]" : "border-[#b5aa99] group-hover:border-[#1f1b17]"}`}
+                  className={`border-b pb-2.5 transition duration-200 group-focus-visible:border-[#1f1b17] group-focus-visible:shadow-[0_1px_0_0_#1f1b17] forced-colors:group-focus-visible:outline-2 ${active ? "border-[#a5833f] shadow-[0_1px_0_0_#a5833f]" : "border-[#b5aa99] group-hover:border-[#1f1b17]"}`}
                 >
                   <span className="block text-sm text-[#57534e]">{term}</span>
-                  <span className="mt-0.5 block whitespace-nowrap text-base text-[#1f1b17] sm:text-lg">
+                  <span className={`mt-1 flex items-center justify-between gap-2 whitespace-nowrap text-base sm:text-lg ${date ? "text-[#1f1b17]" : "text-[#6b6459]"}`}>
+                    <span>
                     {date ? (
                       <>
                         <span className="max-[359px]:hidden">{formatDate(date, { weekday: "short" })}, </span>
                         {shortDate(date, true)}
                       </>
                     ) : wedding && term === "Departure" ? `${countNights(wedding.nights)} later` : "Select date"}
+                    </span>
+                    {!(wedding && term === "Departure") && <CalendarIcon />}
                   </span>
                 </span>
               ))}
@@ -760,7 +797,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           <div
             ref={calendarRef}
             id="stay-calendar"
-            className="contact-reveal -mx-3 mt-4 scroll-mb-3 scroll-mt-44 min-[480px]:mx-0 min-[960px]:col-span-2"
+            className="contact-reveal -mx-3 mt-4 scroll-mb-3 scroll-mt-44 border border-[#e0d6c6] bg-white pb-1.5 pt-4 min-[360px]:px-1 min-[480px]:mx-0 md:px-6 md:pt-5 min-[960px]:col-span-2"
           >
             <StayCalendar
               key={wedding?.label ?? "stay"}
@@ -793,7 +830,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         <h2 id="guests-label" className={`${headingClass} min-[960px]:pt-[7px]`}>
           Overnight guests
         </h2>
-        <div className="flex flex-wrap items-center gap-x-10 gap-y-1 max-[479px]:justify-between max-[479px]:gap-x-4">
+        <div className="flex flex-wrap items-center gap-x-10 gap-y-1 max-[959px]:mt-1 max-[479px]:justify-between max-[479px]:gap-x-4">
           <div role="group" aria-labelledby="guests-label" className="flex items-center gap-1">
             <button type="button" aria-label="Remove a guest" disabled={guests <= 1} onClick={() => setGuests(guests - 1)} className={stepperClass}>
               −
@@ -809,9 +846,10 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             <span>Bringing a pet</span>
             {hasPet && <span className="text-sm text-[#57534e]">{formatMoney(FEES.petPerStay)} per stay</span>}
           </CheckChoice>
-          {!wedding && guests > FEES.guestsIncluded && (
-            <p className="w-full text-sm text-[#57534e]">
-              {formatMoney(FEES.extraGuestPerNight)} a night each after {FEES.guestsIncluded}
+          {(guests >= maxGuests || (!wedding && guests > FEES.guestsIncluded)) && (
+            <p className="mt-1 w-full text-sm text-[#57534e]">
+              {!wedding && `${formatMoney(FEES.extraGuestPerNight)} a night each after ${FEES.guestsIncluded}. `}
+              {guests >= maxGuests && `Up to ${maxGuests} guests.`}
             </p>
           )}
         </div>
@@ -819,41 +857,47 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
       )}
 
       {quote && (
-        <section aria-label="Estimate" className="contact-reveal border-b border-[#e0d6c6] py-5 md:py-6">
-          <p className="flex items-baseline justify-between gap-4">
-            <span className="text-lg text-[#1f1b17]">
-              {wedding ? "Estimate" : `${countNights(quote.nights)}, before taxes`}
-            </span>
-            <span className="whitespace-nowrap text-[2rem] leading-none lining-nums tabular-nums text-[#1f1b17]" style={{ fontFamily: "var(--font-heading)" }}>
+        <section aria-label="Estimate" className={`${panelClass} contact-reveal mt-6 pb-4 pt-5 sm:pb-5 sm:pt-6 md:mt-8`}>
+          <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+            <h2 className={headingClass}>Estimate</h2>
+            <p className="whitespace-nowrap text-[2.25rem] leading-none lining-nums tabular-nums text-[#1f1b17] [font-family:var(--font-heading)] sm:text-[2.75rem]">
               {wedding?.startingAt && <span className="mr-2 text-lg">From</span>}
               {formatMoney(quote.total)}
-            </span>
+            </p>
+          </div>
+          <p className="mt-1 text-pretty text-[15px] text-[#57534e]">
+            {wedding?.label ?? countNights(quote.nights)}, before taxes. We confirm the final price.
           </p>
-          <details className="text-[15px] text-[#44403c]">
-            <summary className="flex min-h-[44px] w-fit cursor-pointer items-center font-medium text-[#1f1b17] underline decoration-[#c2a060] underline-offset-4">
-              View price details
-            </summary>
-            <ul className="space-y-2 pb-2">
-              {quote.lines.map((line) => (
-                <li key={line.label} className="flex justify-between gap-4">
-                  <span>{line.label}</span>
-                  <span className="tabular-nums">
-                    {line.amount < 0 ? `−${formatMoney(-line.amount)}` : formatMoney(line.amount)}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </details>
-          {weekQuote && (
-            <button type="button" onClick={() => selectDates(checkIn, addDays(checkIn, 7))} className={`${textButtonClass} text-left`}>
-              {`Make it seven nights for ${formatMoney(weekQuote.total)}`}
-            </button>
+          <div className="mt-4 flex flex-wrap items-start justify-between gap-x-8 border-t border-[#dccdb0] pt-1.5">
+            <details className="group text-[15px] text-[#44403c] open:w-full">
+              <summary className="flex min-h-[44px] w-fit cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-[#1f1b17] transition hover:text-[#6f5a2e] [&::-webkit-details-marker]:hidden">
+                <span className="underline decoration-[#c2a060] underline-offset-4">View price details</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="h-3.5 w-3.5 text-[#8f7845] transition-transform group-open:rotate-180 motion-reduce:transition-none">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 6l4 4 4-4" />
+                </svg>
+              </summary>
+              <ul className="space-y-2 pb-3 pt-1">
+                {quote.lines.map((line) => (
+                  <li key={line.label} className="flex justify-between gap-4">
+                    <span>{line.label}</span>
+                    <span className="tabular-nums">
+                      {line.amount < 0 ? `−${formatMoney(-line.amount)}` : formatMoney(line.amount)}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </details>
+            {weekQuote && (
+              <button type="button" onClick={() => selectDates(checkIn, addDays(checkIn, 7))} className={`${textButtonClass} text-left`}>
+                {`Make it seven nights for ${formatMoney(weekQuote.total)}`}
+              </button>
+            )}
+          </div>
+          {wedding && (
+            <p className="text-pretty text-sm leading-relaxed text-[#57534e]">
+              {`${wedding.saysGuestsCovered && !eventGuestCount ? `Covers ${guestsCovered} ` : ""}${WEDDING_ESTIMATE_EXTRAS_NOTE}`}
+            </p>
           )}
-          <p className="text-sm leading-relaxed text-[#57534e]">
-            {wedding
-              ? `${wedding.saysGuestsCovered && !eventGuestCount ? `Covers ${guestsCovered} ` : ""}${WEDDING_ESTIMATE_EXTRAS_NOTE} We confirm the final price.`
-              : "An estimate. We confirm the final price."}
-          </p>
         </section>
       )}
 
@@ -869,22 +913,23 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   );
 
   const purposeLabel = PURPOSES.find((purpose) => purpose.value === eventType)?.label ?? eventType;
-  const staySummary = [
-    wedding?.label ?? purposeLabel,
-    flexibleDates
-      ? `${wedding ? "" : `${stayLength}, `}${formData.flexibleMonth === "Anytime" ? "anytime" : formData.flexibleMonth}`
-      : isDayEvent && checkIn
-        ? shortDate(checkIn, true)
-      : checkIn && checkOut
-        ? `${shortDate(checkIn, checkIn.slice(0, 4) !== checkOut.slice(0, 4))} to ${shortDate(checkOut, true)}`
-        : checkIn
-          ? `Arriving ${shortDate(checkIn, true)}, departure to be decided`
-          : "Dates to be decided",
-    ...(isDayEvent ? [] : [`${guests} ${wedding ? "overnight " : ""}${guests === 1 ? "guest" : "guests"}`]),
-    ...(quote ? [`${wedding ? weddingMoney(wedding, quote.total) : quoteTotal} before taxes`] : []),
-  ]
-    .map((part) => part.replaceAll(" ", "\u00a0"))
-    .join("\u00a0· ");
+  const recap = [
+    [wedding ? "Celebration" : "Occasion", wedding?.label ?? purposeLabel],
+    [
+      isDayEvent ? "Date" : "Dates",
+      flexibleDates
+        ? !wedding && formData.customDuration ? `${formData.customDuration}, ${formData.flexibleMonth}` : formData.flexibleMonth
+        : isDayEvent && checkIn
+          ? shortDate(checkIn, true)
+          : checkIn && checkOut
+            ? `${shortDate(checkIn, checkIn.slice(0, 4) !== checkOut.slice(0, 4))} to ${shortDate(checkOut, true)}`
+            : checkIn
+              ? `Arriving ${shortDate(checkIn, true)}`
+              : "To be decided",
+    ],
+    ...(isDayEvent ? [] : [["Guests", `${guests} overnight`]]),
+    ...(quote ? [["Estimate before taxes", quoteTotal]] : []),
+  ];
 
   const detailsStep = (
     <div className="contact-reveal space-y-6">
@@ -892,13 +937,21 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         <h1 ref={headingRef} tabIndex={-1} className={titleClass}>
           Where can we reach you?
         </h1>
-        <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 text-balance text-base text-[#44403c]">
-          <span>{staySummary}</span>
-          <button type="button" onClick={() => goToStep(1)} className={textButtonClass}>
+      </div>
+
+        <div className={`${panelClass} !mt-7 flex flex-col gap-x-8 gap-y-1 pb-2 pt-4 sm:flex-row sm:items-center sm:justify-between sm:py-4 md:!mt-8`}>
+          <dl className="min-w-0 max-sm:space-y-2 sm:max-[959px]:grid sm:max-[959px]:grid-cols-[auto_1fr] sm:max-[959px]:gap-x-12 sm:max-[959px]:gap-y-3 min-[960px]:flex min-[960px]:gap-x-9">
+            {recap.map(([term, detail]) => (
+              <div key={term} className="flex min-w-0 items-baseline justify-between gap-4 sm:block">
+                <dt className={labelClass}>{term}</dt>
+                <dd className="min-w-0 break-words text-right text-[15px] tabular-nums text-[#1f1b17] sm:mt-0.5 sm:text-left sm:text-base">{detail}</dd>
+              </div>
+            ))}
+          </dl>
+          <button type="button" onClick={() => goToStep(1)} className={`${textButtonClass} shrink-0 self-start sm:self-center`}>
             {wedding ? "Edit details" : "Edit stay"}
           </button>
         </div>
-      </div>
 
         <div className="grid grid-cols-1 gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
           <div className="sm:col-span-2 lg:col-span-1">
@@ -963,7 +1016,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
             placeholder={eventType === "Corporate Retreat" ? "Your team, your agenda, any daytime guests" : "Your group, the occasion, any special requests"}
             value={formData.requirements}
             onChange={handleChange}
-            className={`${inputClass} min-h-[84px] resize-y`}
+            className={`${inputClass} min-h-[84px] resize-y supports-[field-sizing:content]:resize-none [field-sizing:content]`}
           />
         </div>
 
