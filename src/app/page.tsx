@@ -119,7 +119,7 @@ const testimonials = [
   {
     title: "Worth Every Penny",
     quote:
-      "Absolutely loved this place, worth every single penny. Secluded, beautiful, fun, and spacious. The service was the best I’ve EVER experienced, with nonstop communication and instant responses. I truly felt like a guest, not a client.",
+      "Absolutely loved this place, worth every single penny…. Secluded, beautiful, fun, and spacious. … The service was the best I’ve EVER experienced, nonstop communication, and instant responses … staying here I truly felt like a guest.",
     name: "Joshua",
     month: "Jul",
     year: "2025",
@@ -128,7 +128,7 @@ const testimonials = [
   {
     title: "Stowe Spectacular",
     quote:
-      "This magnificent estate is impeccably clean and well cared for. The host left wine, snacks, and flowers on the kitchen counter, and even put little boxes of chocolate on every bed! The sauna, hot tub, and game room are outstanding.",
+      "The house is impeccably clean and well cared for. … The host left wine, snacks and flowers on the kitchen counter. They even put little boxes of chocolate on every bed. … The sauna, hot tub and game room are outstanding.",
     name: "Margot M.",
     month: "Feb",
     year: "2025",
@@ -137,7 +137,7 @@ const testimonials = [
   {
     title: "Exceptionally Beautiful Home and Property",
     quote:
-      "Perfect house for a large family or group. Extremely clean and in perfect order. The pool, hot tub, and clay tennis court were fantastic with beautiful views of the mountains, gardens, and the most awesome sunsets! I highly recommend this house.",
+      "Perfect house for a large family or group. Plenty of space for everyone to hang out together or have some privacy. Very clean and in perfect order. … The pool and hot tubs were fantastic with beautiful views of the Mountains and Gardens.",
     name: "Susan C. W.",
     month: "Jul",
     year: "2023",
@@ -146,7 +146,7 @@ const testimonials = [
   {
     title: "A Christmas to Remember",
     quote:
-      "This incredible property is a unique combination of the luxury, amenities and benefits of a 5-star resort with the intimacy and privacy that comes with renting a vacation home. The experience was flawless and exceeded our expectations—no detail was overlooked.",
+      "… the experience was flawless and exceeded our expectations. The home itself is an amazing property - it is a unique combination of the luxury, amenities and benefits of a 5-star resort with the intimacy and privacy that comes with renting a vacation home….no detail was overlooked.",
     name: "Nazzic K.",
     month: "Dec",
     year: "2021",
@@ -155,7 +155,7 @@ const testimonials = [
   {
     title: "Luxury Winter Wedding",
     quote:
-      "We had our wedding ceremony in the great room and enjoyed the weekend with our family. It was absolutely beautiful throughout the house and had so many perks and special amenities—we definitely felt like we were staying in a very luxurious place.",
+      "We had our wedding ceremony in the great room and enjoyed the weekend with our family in the house. It was absolutely beautiful throughout the house and had so many perks and special amenities—we definitely felt like we were staying in a very luxurious place.",
     name: "Seanna",
     month: "Feb",
     year: "2023",

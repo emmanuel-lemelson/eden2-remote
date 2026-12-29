@@ -153,7 +153,7 @@ export function getVacationRentalSchema() {
           bestRating: 5,
         },
         reviewBody:
-          "We had a wonderful experience staying at Eden for a family gathering. Our hosts were very responsive through all aspects of the booking process, preparations for our stay and during our stay. The estate is beautiful and has everything you could need. The kids had plenty to entertain themselves, including the pool, hot tub, tennis and game room.",
+          "We had a wonderful experience staying at Eden for a family gathering. Our hosts were very responsive through all aspects of the booking process, preparations for our stay and during our stay. … The estate is beautiful and has everything you could need. … The kids had plenty to entertain themselves, including the pool, hot tub, tennis and game room.",
       },
       {
         "@type": "Review",
@@ -165,7 +165,7 @@ export function getVacationRentalSchema() {
           bestRating: 5,
         },
         reviewBody:
-          "Absolutely loved this place, worth every single penny. Secluded, beautiful, fun, and spacious. The service was the best I’ve EVER experienced, nonstop communication, and instant responses. Staying here I truly felt like a guest.",
+          "Absolutely loved this place, worth every single penny…. Secluded, beautiful, fun, and spacious. … The service was the best I’ve EVER experienced, nonstop communication, and instant responses … staying here I truly felt like a guest.",
       },
       {
         "@type": "Review",
@@ -189,7 +189,7 @@ export function getVacationRentalSchema() {
           bestRating: 5,
         },
         reviewBody:
-          "We were fortunate enough to stay at this magnificent estate for a long weekend. The house is impeccably clean and well cared for. The great room is beautiful and a lovely spot to relax after skiing. The sauna, hot tub and game room are outstanding.",
+          "We were fortunate enough to stay at this magnificent estate for a long weekend. The house is impeccably clean and well cared for. … The great room is beautiful and a lovely spot to relax after skiing. The sauna, hot tub and game room are outstanding.",
       },
     ],
     amenityFeature: [

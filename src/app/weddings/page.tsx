@@ -82,7 +82,7 @@ const weekendChapters = [
 const coupleStories = [
   {
     quote:
-      "The estate is immaculate and luxurious, with every amenity (and more) that one would expect in such a fine setting... Eden is an ideal spot for weddings, family reunions, or just an amazing place to stay and soak up the beauty of Vermont in pampered luxury!",
+      "The estate is immaculate and luxurious with every amenity (and more) that one would expect in such a fine setting. … Eden is an ideal spot for weddings, family reunions, or just an amazing place to stay and soak up the beauty of Vermont in pampered luxury!",
     credit: "John A. · September 2024",
     photo: "/images/wedding-bride-pond.jpg?v=3",
     avifSrcSet:
@@ -94,7 +94,7 @@ const coupleStories = [
   },
   {
     quote:
-      "We had our ceremony in the great room with the fireplace roaring. All the bedrooms were utilized for our families, with no need for transportation.",
+      "All the bedrooms were utilized for our families to stay in—no need for hiring Uber or transportation. … We had our ceremony in the great room with the fireplace roaring—a fiery love story.",
     credit: "Seanna C. · Winter Great Room wedding",
     photo: "/gallery/Eden-Site%20Photos/83",
     alt: "Bride and groom embracing outside Eden in Stowe snow during a winter wedding",
@@ -102,7 +102,7 @@ const coupleStories = [
   },
   {
     quote:
-      "We held our elopement with 14 family members and our two dogs. From the moment we drove up, everything was absolutely perfect.",
+      "We had our elopement at Eden this weekend with 14 of our closest family members and our two dogs. … Everything was absolutely perfect!",
     credit: "Kayli · Intimate 14-guest elopement",
     photo: "/gallery/Eden-Site%20Photos/82",
     alt: "Winter bride outdoors in white gown and fur wrap against snowy Stowe trees",

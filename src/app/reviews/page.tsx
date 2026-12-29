@@ -2,6 +2,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import ReviewsClient from "@/components/reviews/ReviewsClient";
 import { SectionHeading } from "@/components/SectionHeading";
 import reviewsData from "@/../public/reviews.json";
+import { reviewRank } from "@/data/review-order";
 import type { NormalizedReview, Rating } from "@/types/reviews";
 import type { Metadata } from "next";
 
@@ -68,6 +69,10 @@ function formatPlatformName(key: string) {
 function parseDateFlexible(input?: string): string {
   if (!input) return "1970-01-01";
   const s = input.trim();
+
+  // "Late 2025" would otherwise be read as January 2025
+  const late = s.match(/^Late\s+(\d{4})$/i);
+  if (late) return new Date(Date.UTC(Number(late[1]), 9, 1)).toISOString();
 
   // Known patterns: "Jul 2025", "Feb 2025", "Sep 30, 2024", "Dec 2021"
   // Try Date.parse first
@@ -151,6 +156,7 @@ function normalizeData(data: ReviewsFile) {
   const platformOrder: string[] = [];
 
   const platforms = data.platforms ?? {};
+  const ranks = new Map<string, number>();
   let counter = 0;
 
   for (const [platformKey, group] of Object.entries(platforms)) {
@@ -161,8 +167,10 @@ function normalizeData(data: ReviewsFile) {
 
     for (const review of group.reviews ?? []) {
       const { dateText, nights, iso } = extractDateInfo(review.date);
+      const id = `${platformKey}-${counter++}`;
+      ranks.set(id, reviewRank(`${platformKey}:${review.reviewer ?? "Guest"}`, review.review ?? ""));
       items.push({
-        id: `${platformKey}-${counter++}`,
+        id,
         platform: displayName,
         title: review.title ?? "Guest Review",
         reviewer: review.reviewer ?? "Guest",
@@ -179,8 +187,12 @@ function normalizeData(data: ReviewsFile) {
     }
   }
 
-  // Sort newest first by dateISO
-  items.sort((a, b) => (a.dateISO < b.dateISO ? 1 : a.dateISO > b.dateISO ? -1 : 0));
+  // Default order, then newest first within the same rank
+  items.sort((a, b) => {
+    const byRank = (ranks.get(a.id) ?? 0) - (ranks.get(b.id) ?? 0);
+    if (byRank !== 0) return byRank;
+    return a.dateISO < b.dateISO ? 1 : a.dateISO > b.dateISO ? -1 : 0;
+  });
 
   const summaryText =
     typeof data.ai_summary === "string"
