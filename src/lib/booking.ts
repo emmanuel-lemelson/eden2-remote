@@ -43,8 +43,17 @@ export function estateToday(): string {
   }).format(new Date());
 }
 
+// Building a formatter is slow and the calendar formats every day it shows, so keep one per style.
+const dateFormats = new Map<string, Intl.DateTimeFormat>();
+
 export function formatDate(iso: string, options: Intl.DateTimeFormatOptions): string {
-  return new Intl.DateTimeFormat("en-US", { ...options, timeZone: "UTC" }).format(toTime(iso));
+  const key = JSON.stringify(options);
+  let format = dateFormats.get(key);
+  if (!format) {
+    format = new Intl.DateTimeFormat("en-US", { ...options, timeZone: "UTC" });
+    dateFormats.set(key, format);
+  }
+  return format.format(toTime(iso));
 }
 
 export function formatMoney(amount: number): string {

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { StayCalendar } from "@/components/booking/StayCalendar";
+import { StayCalendar, type EditingDate } from "@/components/booking/StayCalendar";
 import { BOOKED_NIGHTS, FEES, MAX_OVERNIGHT_GUESTS, type NightRange } from "@/data/rates";
 import {
   WEDDING_CHOICES,
@@ -282,6 +282,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   // Two short steps: the stay, then who is asking.
   const [step, setStep] = useState<1 | 2>(1);
   const [calendarOpen, setCalendarOpen] = useState(false);
+  const [editingDate, setEditingDate] = useState<EditingDate>("");
 
   const hasStartedRef = useRef(false);
   const sheetRef = useRef<HTMLFormElement>(null);
@@ -312,6 +313,16 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   };
   const quote = flexibleDates ? null : quoteFor(checkIn, checkOut);
   const quoteTotal = quote ? (wedding ? weddingMoney(wedding, quote.total, true) : formatMoney(quote.total)) : "";
+  // The calendar quotes the same total as the estimate. Nightly rates leave out cleaning and other fees, so say they are in it.
+  const calendarPrice = (from: string, to: string) => {
+    const total = quoteFor(from, to)?.total;
+    if (total === undefined) return "";
+    return wedding ? `${weddingMoney(wedding, total, !to)} plus tax` : `${formatMoney(total)} with fees, plus tax`;
+  };
+  // Only a stay has two dates to change separately, and only once there is a date to change.
+  const editing: EditingDate = wedding || !checkIn || (editingDate === "departure" && !checkOut) ? "" : editingDate;
+  // The date the next click on the calendar sets, if one is still to be chosen.
+  const activeDate: EditingDate = editing || (!checkIn ? "arrival" : !checkOut && !wedding ? "departure" : "");
   const maxGuests = wedding ? WEDDING_MAX_OVERNIGHT : MAX_OVERNIGHT_GUESTS;
   // Only a wedding asks for its total guests. Everyone else gives the overnight count alone.
   const eventGuests = wedding ? formData.eventGuests : "";
@@ -416,7 +427,10 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         </p>
         <button
           type="button"
-          onClick={() => selectDates(from, to, "weekend")}
+          onClick={() => {
+            selectDates(from, to, "weekend");
+            closeCalendar();
+          }}
           className={`${textButtonClass} text-left`}
         >
           {`Choose ${shortDate(from)} to ${shortDate(to)}`}
@@ -430,12 +444,19 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     datesButtonRef.current?.focus({ preventScroll: true });
   };
 
+  // Each field opens the calendar to change that date alone. Pressing it again closes the calendar.
+  const pressDateField = (field: "arrival" | "departure") => {
+    if (calendarOpen && (wedding || !checkIn || activeDate === field)) return closeCalendar();
+    setEditingDate(field);
+    setCalendarOpen(true);
+  };
+
   const selectDates = (nextIn: string, nextOut: string, weddingChoice = formData.weddingChoice) => {
     trackFormStart();
     datesTopRef.current = datesButtonRef.current?.getBoundingClientRect().top ?? null;
     setFormData((prev) => ({ ...prev, weddingChoice, checkIn: nextIn, checkOut: nextOut }));
+    setEditingDate("");
     if (nextIn && (nextOut || isDayEvent)) {
-      closeCalendar();
       captureEvent("inquiry_dates_selected", {
         check_in: nextIn,
         check_out: nextOut || nextIn,
@@ -805,23 +826,19 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           </div>
         ) : (
           <div>
-            <button
-              ref={datesButtonRef}
-              type="button"
-              aria-expanded={calendarOpen}
-              aria-controls="stay-calendar"
-              onClick={() => setCalendarOpen((open) => !open)}
-              className="group grid w-full cursor-pointer auto-cols-fr grid-flow-col gap-x-5 text-left outline-none sm:gap-x-8"
-            >
-              {[
-                { term: isDayEvent ? "Date" : "Arrival", date: checkIn, active: calendarOpen && (!checkIn || Boolean(checkOut) || wedding !== null) },
-                ...(isDayEvent
-                  ? []
-                  : [{ term: "Departure", date: checkOut, active: calendarOpen && !wedding && Boolean(checkIn) && !checkOut }]),
-              ].map(({ term, date, active }) => (
-                <span
-                  key={term}
-                  className={`border-b pb-2.5 transition duration-200 group-focus-visible:border-[#1f1b17] group-focus-visible:shadow-[0_1px_0_0_#1f1b17] forced-colors:group-focus-visible:outline-2 ${active ? "border-[#a5833f] shadow-[0_1px_0_0_#a5833f]" : "border-[#b5aa99] group-hover:border-[#1f1b17]"}`}
+            <div className="grid auto-cols-fr grid-flow-col gap-x-5 sm:gap-x-8">
+              {([
+                { field: "arrival", term: isDayEvent ? "Date" : "Arrival", date: checkIn },
+                ...(isDayEvent ? [] : [{ field: "departure", term: "Departure", date: checkOut }]),
+              ] as { field: "arrival" | "departure"; term: string; date: string }[]).map(({ field, term, date }) => (
+                <button
+                  key={field}
+                  ref={field === "arrival" ? datesButtonRef : undefined}
+                  type="button"
+                  aria-expanded={calendarOpen}
+                  aria-controls="stay-calendar"
+                  onClick={() => pressDateField(field)}
+                  className={`cursor-pointer text-left outline-none transition-colors duration-200 focus-visible:border-b-2 focus-visible:border-[#1f1b17] focus-visible:pb-[9px] forced-colors:focus-visible:outline-2 ${calendarOpen && activeDate === field ? "border-b-2 border-[#a5833f] pb-[9px]" : "border-b border-[#b5aa99] pb-2.5 hover:border-[#1f1b17]"}`}
                 >
                   <span className="block text-sm text-[#57534e]">{term}</span>
                   <span className={`mt-1 flex items-center justify-between gap-2 whitespace-nowrap text-base sm:text-lg ${date ? "text-[#1f1b17]" : "text-[#6b6459]"}`}>
@@ -831,14 +848,18 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                         <span className="max-[359px]:hidden">{formatDate(date, { weekday: "short" })}, </span>
                         {shortDate(date, true)}
                       </>
-                    ) : wedding && term === "Departure" ? `${countNights(wedding.nights)} later` : "Select date"}
+                    ) : wedding && field === "departure" ? `${countNights(wedding.nights)} later` : "Select date"}
                     </span>
-                    {!(wedding && term === "Departure") && <CalendarIcon />}
+                    {/* A full date needs the icon's room on a phone. */}
+                    {!(wedding && field === "departure") && (
+                      <span className={date ? "max-[399px]:hidden" : ""}>
+                        <CalendarIcon />
+                      </span>
+                    )}
                   </span>
-                </span>
+                </button>
               ))}
-            </button>
-
+            </div>
           </div>
         )}
 
@@ -846,7 +867,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           <div
             ref={calendarRef}
             id="stay-calendar"
-            className="contact-reveal -mx-3 mt-4 scroll-mb-3 scroll-mt-44 border border-[#e0d6c6] bg-white pb-1.5 pt-4 min-[360px]:px-1 min-[480px]:mx-0 md:px-6 md:pt-5 min-[960px]:col-span-2"
+            className="contact-reveal [animation-duration:160ms]! -mx-3 mt-4 scroll-mb-3 scroll-mt-44 border border-[#e0d6c6] bg-white pb-1.5 pt-4 min-[360px]:px-1 min-[480px]:mx-0 md:px-6 md:pt-5 min-[960px]:col-span-2"
           >
             <StayCalendar
               key={wedding?.label ?? "stay"}
@@ -856,18 +877,38 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               booked={booked}
               checkIn={checkIn}
               checkOut={checkOut}
+              editing={editing}
               onSelect={(from, to) => selectDates(from, to)}
+              priceFor={calendarPrice}
               offDayHelp={wedding && formData.weddingChoice === "ceremony" ? ceremonyOffDay : undefined}
               actions={
                 <>
                   {checkIn && (
-                    <button type="button" onClick={() => selectDates("", "")} className={textButtonClass}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        selectDates("", "");
+                        // This button is about to go. Keep the keyboard in the calendar.
+                        calendarRef.current?.querySelector<HTMLButtonElement>('[data-day][tabindex="0"]')?.focus({ preventScroll: true });
+                      }}
+                      className={textButtonClass}
+                    >
                       Clear
                     </button>
                   )}
-                  <button type="button" onClick={closeCalendar} className={textButtonClass}>
-                    Close
-                  </button>
+                  {checkIn && (checkOut || isDayEvent) ? (
+                    <button
+                      type="button"
+                      onClick={closeCalendar}
+                      className="min-h-[44px] cursor-pointer rounded-full bg-[#1f1b17] px-5 text-sm sm:px-6 font-medium text-white transition hover:bg-black active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17]"
+                    >
+                      Done
+                    </button>
+                  ) : (
+                    <button type="button" onClick={closeCalendar} className={textButtonClass}>
+                      Close
+                    </button>
+                  )}
                 </>
               }
             />
@@ -947,7 +988,10 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                 </ul>
               </details>
               {weekQuote && (
-                <button type="button" onClick={() => selectDates(checkIn, addDays(checkIn, 7))} className={`${textButtonClass} text-left`}>
+                <button type="button" onClick={() => {
+                  selectDates(checkIn, addDays(checkIn, 7));
+                  closeCalendar();
+                }} className={`${textButtonClass} text-left`}>
                   {`Make it seven nights for ${formatMoney(weekQuote.total)}`}
                 </button>
               )}
