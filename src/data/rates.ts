@@ -45,7 +45,7 @@ export const RATE_PERIODS: RatePeriod[] = [
 export const BOOKED_NIGHTS: NightRange[] = [];
 
 export const FEES = {
-  cleaningPerStay: 1833,
+  cleaningPerStay: 2375,
   petPerStay: 250,
   extraGuestPerNight: 150,
   guestsIncluded: 8,
