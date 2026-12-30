@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import type { NightRange } from "@/data/rates";
 import {
   FIRST_NIGHT,
@@ -15,8 +15,8 @@ import {
   nightsBetween,
   rateFor,
 } from "@/lib/booking";
-import { canStartWedding, weddingMoney, weddingPlus, weddingPrice, weddingStart } from "@/lib/wedding";
-import type { WeddingPackage } from "@/data/wedding-packages";
+import { canStartWedding, weddingMoney, weddingStart, weddingTotal } from "@/lib/wedding";
+import { WEDDING_OFF_PEAK_DATES, type WeddingPackage } from "@/data/wedding-packages";
 
 interface StayCalendarProps {
   today: string;
@@ -66,10 +66,15 @@ function monthDays(month: string): { blanks: number; days: string[] } {
 }
 
 /** "$3,950 to $4,950 a night", or the package price, for the start dates still open in a month. */
-function monthRates(month: string, canStart: (day: string) => boolean, pack: WeddingPackage | null): string {
+function monthRates(
+  month: string,
+  canStart: (day: string) => boolean,
+  pack: WeddingPackage | null,
+  eventGuests: number,
+): string {
   const rates = monthDays(month)
     .days.filter(canStart)
-    .map((day) => (pack ? weddingPrice(pack, day) : rateFor(day)!));
+    .map((day) => (pack ? weddingTotal(pack, day, eventGuests) : rateFor(day)!));
   if (rates.length === 0) return pack ? "No dates open" : "Fully booked";
   const low = Math.min(...rates);
   const high = Math.max(...rates);
@@ -216,7 +221,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
               : !pack
                 ? `, ${formatMoney(rate!)} per night`
                 : selectable
-                  ? `${pack.startDays && pack.nights ? `, selects ${shortDay(startFor(day))} to ${shortDay(addDays(startFor(day), pack.nights))}` : ""}, ${weddingMoney(pack, weddingPrice(pack, startFor(day)))}`
+                  ? `${pack.startDays && pack.nights ? `, selects ${shortDay(startFor(day))} to ${shortDay(addDays(startFor(day), pack.nights))}` : ""}, ${weddingMoney(pack, weddingTotal(pack, startFor(day), eventGuests))}`
                   : ", not available for this celebration";
 
     // The stay reads as one soft band running between two solid dates.
@@ -303,7 +308,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
             </svg>
           </label>
         </div>
-        <p className="text-center text-sm leading-5 text-[#57534e]">{monthRates(value, canStart, pack)}</p>
+        <p className="text-center text-sm leading-5 text-[#57534e]">{monthRates(value, canStart, pack, eventGuests)}</p>
         <div aria-hidden="true" className="mt-3 grid grid-cols-7 pb-1.5 text-center text-xs text-[#78716c]">
           {WEEKDAYS.map((weekday) => (
             <span key={weekday}>{weekday}</span>
@@ -330,7 +335,7 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
   let detail = "";
   if (pack && preview) {
     const dates = pack.nights ? `${shortDay(start)} to ${shortDay(end)}` : shortDay(start);
-    detail = `${dates}: ${weddingMoney(pack, weddingPrice(pack, start))}${weddingPlus(pack, eventGuests)}`;
+    detail = `${dates}: ${weddingMoney(pack, weddingTotal(pack, start, eventGuests))}`;
   } else if (picking && preview) {
     const nights = nightsBetween(checkIn, preview);
     detail = `${shortDay(checkIn)} to ${shortDay(preview)}, ${nights} ${nights === 1 ? "night" : "nights"}`;
@@ -341,8 +346,19 @@ export function StayCalendar({ today, booked, checkIn, checkOut, onSelect, pack 
 
   return (
     <div className="mx-auto max-w-[26rem] min-[740px]:max-w-none">
-      {pack?.dateRule && (
-        <p className="mb-3 text-balance px-3 text-center text-[15px] leading-relaxed text-[#1f1b17]">{pack.dateRule}</p>
+      {pack && (
+        <div className="mb-3 text-balance px-3 text-center leading-relaxed">
+          {pack.dateRule && <p className="text-[15px] text-[#1f1b17]">{pack.dateRule}</p>}
+          <p className="text-sm text-[#57534e]">
+            Off-peak dates:{" "}
+            {WEDDING_OFF_PEAK_DATES.map((range, index) => (
+              <Fragment key={range}>
+                {index > 0 && ", "}
+                <span className="whitespace-nowrap">{range}</span>
+              </Fragment>
+            ))}
+          </p>
+        </div>
       )}
       <div className="relative">
         <p aria-live="polite" className="sr-only">

@@ -1,7 +1,6 @@
 /** Date and price rules for wedding packages. Prices live in src/data/wedding-packages.ts. */
 import { FEES, type NightRange } from "../data/rates";
 import {
-  WEDDING_EVENT_FEE,
   WEDDING_OFF_PEAK,
   WEDDING_PACKAGES,
   type WeddingChoice,
@@ -18,8 +17,8 @@ function isOffPeak(day: string): boolean {
   return WEDDING_OFF_PEAK.some((range) => monthDay >= range.from && monthDay <= range.to);
 }
 
-/** The season of the first day sets the price. */
-export function weddingPrice(pack: WeddingPackage, day: string): number {
+/** The season of the first day sets the package price. */
+function weddingPrice(pack: WeddingPackage, day: string): number {
   return isOffPeak(day) ? pack.offPeak : pack.peak;
 }
 
@@ -69,19 +68,27 @@ export function extraGuests(pack: WeddingPackage, eventGuests: number): number {
   return Math.max(0, eventGuests - pack.maxGuests);
 }
 
-/** What the estimate adds to the package price, for a price shown on its own. */
-export function weddingPlus(pack: WeddingPackage, eventGuests: number): string {
-  const added = [
-    ...(pack.eventFee ? ["event fee"] : []),
-    ...(pack.extraGuestFee && extraGuests(pack, eventGuests) ? ["additional guests"] : []),
-  ];
-  return added.length ? ` plus ${added.join(" and ")}` : "";
+/** What a wedding pays on top of the package: the event fee, and any guests above the number included. */
+function weddingAdded(pack: WeddingPackage, eventGuests: number): number {
+  return pack.eventFee + extraGuests(pack, eventGuests) * (pack.extraGuestFee ?? 0);
 }
 
+/** The full price before taxes. The form shows this everywhere, so a price never grows after it is first seen. */
+export function weddingTotal(pack: WeddingPackage, day: string, eventGuests = 0): number {
+  return weddingPrice(pack, day) + weddingAdded(pack, eventGuests);
+}
+
+/** The lowest full price, for the package list. Off-peak dates cost less on every package. */
+export function weddingFromPrice(pack: WeddingPackage): number {
+  return pack.offPeak + weddingAdded(pack, 0);
+}
+
+/** Starts from the price in the package list, so each line after it says why the total is higher. */
 export function quoteWedding(pack: WeddingPackage, day: string, hasPet: boolean, eventGuests: number): Quote {
   const lines = [
-    { label: `${pack.label}, ${isOffPeak(day) ? "off-peak" : "peak season"}`, amount: weddingPrice(pack, day) },
+    { label: `${pack.label}${pack.eventFee ? `, includes ${formatMoney(pack.eventFee)} event fee` : ""}`, amount: weddingFromPrice(pack) },
   ];
+  if (!isOffPeak(day)) lines.push({ label: "Peak date", amount: pack.peak - pack.offPeak });
   const extra = extraGuests(pack, eventGuests);
   if (pack.extraGuestFee && extra) {
     lines.push({
@@ -89,7 +96,6 @@ export function quoteWedding(pack: WeddingPackage, day: string, hasPet: boolean,
       amount: extra * pack.extraGuestFee,
     });
   }
-  if (pack.eventFee) lines.push({ label: "Administration and event fee", amount: WEDDING_EVENT_FEE });
   if (hasPet) lines.push({ label: "Pet fee", amount: FEES.petPerStay });
   return { nights: pack.nights, lines, total: lines.reduce((sum, line) => sum + line.amount, 0) };
 }

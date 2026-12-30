@@ -6,12 +6,12 @@ import { StayCalendar } from "@/components/booking/StayCalendar";
 import { BOOKED_NIGHTS, FEES, MAX_OVERNIGHT_GUESTS, type NightRange } from "@/data/rates";
 import {
   WEDDING_CHOICES,
-  WEDDING_EVENT_FEE,
   WEDDING_ESTIMATE_EXTRAS_NOTE,
   WEDDING_EXTRAS_NOTE,
+  WEDDING_FEE_AND_EXTRAS_NOTE,
   WEDDING_MAX_EVENT_GUESTS,
   WEDDING_MAX_OVERNIGHT,
-  WEDDING_OFF_PEAK_NOTE,
+  WEDDING_PACKAGES,
   type WeddingChoice,
 } from "@/data/wedding-packages";
 import { captureEvent } from "@/lib/analytics";
@@ -27,7 +27,7 @@ import {
   nightsBetween,
   quoteStay,
 } from "@/lib/booking";
-import { canStartWedding, extraGuests, guestCount, quoteWedding, weddingMoney, weddingPackage, weddingPlus, weddingPrice, weddingStart } from "@/lib/wedding";
+import { canStartWedding, extraGuests, guestCount, quoteWedding, weddingFromPrice, weddingMoney, weddingPackage, weddingStart, weddingTotal } from "@/lib/wedding";
 
 interface InquiryFormProps {
   endpoint?: string;
@@ -110,7 +110,7 @@ const rowClass =
 const titleClass =
   "text-[clamp(2.5rem,5vw,4rem)] font-normal leading-[1.04] tracking-[-0.02em] text-balance text-[#1f1b17] outline-none";
 const headingClass = "text-[1.375rem] font-normal leading-tight text-[#1f1b17]";
-/** The one tinted surface: what the stay comes to, and the stay being asked for. */
+/** The tinted surface: what the stay comes to, and the stay being asked for. The chosen wedding package shares its color. */
 const panelClass = "bg-[#f7f0e3] px-5 sm:px-8";
 const primaryButtonClass =
   "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-[#1f1b17] px-10 py-3 text-base font-medium !text-white transition duration-200 hover:bg-black active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] disabled:cursor-not-allowed disabled:opacity-70 cursor-pointer";
@@ -172,6 +172,66 @@ function TextChoices({
         </label>
       ))}
     </div>
+  );
+}
+
+/** The wedding packages as one list, so their length, size and price can be compared at a glance. */
+function PackageChoices({
+  labelledBy,
+  value,
+  staysOver,
+  onChange,
+}: {
+  labelledBy: string;
+  value: WeddingChoice;
+  staysOver: boolean;
+  onChange: (event: React.ChangeEvent<HTMLInputElement>) => void;
+}) {
+  return (
+    <div role="radiogroup" aria-labelledby={labelledBy} className="divide-y divide-[#eee6d9]">
+      {WEDDING_CHOICES.map((choice) => {
+        const pack = weddingPackage(choice, staysOver);
+        return (
+          <label key={choice} className="group relative isolate flex min-h-[56px] flex-wrap content-center cursor-pointer items-center gap-3.5 py-1.5 before:absolute before:-inset-x-3 before:inset-y-0 before:-z-10 before:transition-colors before:duration-150 has-checked:before:bg-[#f7f0e3] sm:min-h-[48px] sm:gap-4 sm:py-1">
+            <input
+              type="radio"
+              name="weddingChoice"
+              value={choice}
+              checked={value === choice}
+              onChange={onChange}
+              className="peer h-5 w-5 shrink-0 cursor-pointer appearance-none rounded-full border border-[#a89c8a] bg-transparent transition-[border-color,border-width] duration-150 checked:border-[6px] checked:border-[#1f1b17] group-hover:border-[#1f1b17] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] motion-reduce:transition-none forced-colors:appearance-auto"
+            />
+            <span className="min-w-0 flex-1 text-[#44403c] transition-colors sm:flex sm:items-baseline group-hover:text-[#1f1b17] peer-checked:text-[#1f1b17]">
+              <span className="block shrink-0 text-base font-medium leading-snug sm:w-[10rem]">{WEDDING_PACKAGES[choice].label}</span>
+              <span className="mt-0.5 block text-pretty text-sm leading-snug sm:mt-0 text-[#57534e]">{pack.summary}</span>
+            </span>
+            <span className="shrink-0 whitespace-nowrap text-right text-[#1f1b17]">
+              <span className="block text-sm leading-tight text-[#57534e] sm:mr-1.5 sm:inline">From</span>
+              <span className="text-lg lining-nums tabular-nums [font-family:var(--font-heading)] sm:text-xl">
+                {formatMoney(weddingFromPrice(pack))}
+              </span>
+            </span>
+            {value === choice && (
+              <span className="-mt-3 basis-full pl-[34px] text-pretty text-sm leading-snug text-[#57534e] sm:-mt-4 sm:pb-1 sm:pl-9">
+                {pack.description}
+              </span>
+            )}
+          </label>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Opens a price breakdown. Sits in a <details className="group">. */
+function DetailsSummary({ children }: { children: React.ReactNode }) {
+  return (
+    <summary className="flex min-h-[44px] w-fit cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-[#1f1b17] transition hover:text-[#6f5a2e] [&::-webkit-details-marker]:hidden">
+      <span className="underline decoration-[#c2a060] underline-offset-4">{children}</span>
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="h-3.5 w-3.5 text-[#8f7845] transition-transform group-open:rotate-180 motion-reduce:transition-none">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M4 6l4 4 4-4" />
+      </svg>
+    </summary>
   );
 }
 
@@ -245,11 +305,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   const quotesExtraGuests =
     tooManyGuests && !extraGuestFee && formData.weddingChoice !== "intimate" && eventGuestCount <= WEDDING_MAX_EVENT_GUESTS;
   const showsWeddingPrices = !tooManyGuests || pricesExtraGuests || quotesExtraGuests;
-  // "First 100" and not "up to 100", which reads as a limit next to receptions for 300.
-  const guestsCovered = wedding ? `your first ${wedding.maxGuests} guests.` : "";
-  const guestsIncluded = `Includes ${guestsCovered} Each additional guest is ${formatMoney(extraGuestFee)}.`;
-  const guestsAdded = `Includes ${guestsCovered} Your ${extraGuestCount} additional ${extraGuestCount === 1 ? "guest adds" : "guests add"} ${formatMoney(extraGuestCount * extraGuestFee)}.`;
-  const customQuote = `Prices cover ${guestsCovered} We will prepare a custom quote for ${eventGuestCount} guests.`;
+  const customQuote = `We will prepare a custom quote for ${eventGuestCount} guests.`;
   const quoteFor = (from: string, to: string) => {
     if (wedding) return from && (!tooManyGuests || pricesExtraGuests) ? quoteWedding(wedding, from, hasPet, eventGuestCount) : null;
     return from && to ? quoteStay(from, to, guests, hasPet) : null;
@@ -356,7 +412,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
     return (
       <>
         <p className="text-pretty text-[#1f1b17]">
-          {`${formatDate(day, { weekday: "long" })}s are part of a wedding weekend, ${weddingMoney(weekend, weddingPrice(weekend, from))}${weddingPlus(weekend, eventGuestCount)}.`}
+          {`${formatDate(day, { weekday: "long" })}s are part of a wedding weekend, ${weddingMoney(weekend, weddingTotal(weekend, from, eventGuestCount))}.`}
         </p>
         <button
           type="button"
@@ -581,13 +637,30 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
   const stepperClass =
     "flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[#cfc5b5] text-lg leading-none text-[#1f1b17] transition hover:border-[#1f1b17] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] disabled:cursor-default disabled:opacity-35";
 
-  const weddingPrices: [string, number][] = wedding
+  // What the list price depends on, one fact to a line. Once a date is chosen, the estimate takes over.
+  const weddingNotes = wedding
     ? [
-        [wedding.startingAt ? "Peak, from" : "Peak", wedding.peak],
-        [wedding.startingAt ? "Off-peak, from" : "Off-peak", wedding.offPeak],
-        ...(wedding.eventFee ? [["Plus event fee", WEDDING_EVENT_FEE] as [string, number]] : []),
+        ...(!quote && showsWeddingPrices
+          ? [
+              `Peak dates add ${formatMoney(wedding.peak - wedding.offPeak)}.`,
+              wedding.eventFee ? WEDDING_FEE_AND_EXTRAS_NOTE : WEDDING_EXTRAS_NOTE,
+            ]
+          : []),
+        ...(wedding.houseAccess && eventGuestCount > WEDDING_MAX_OVERNIGHT ? [wedding.houseAccess] : []),
       ]
     : [];
+  // Says what the guest count does to the price, right beside it.
+  const weddingGuestHelp = !wedding
+    ? ""
+    : eventGuestCount > WEDDING_MAX_EVENT_GUESTS && formData.weddingChoice !== "intimate"
+      ? `The estate welcomes up to ${WEDDING_MAX_EVENT_GUESTS} guests outdoors.`
+      : pricesExtraGuests
+        ? `Adds ${formatMoney(extraGuestCount * extraGuestFee)} for ${extraGuestCount} ${extraGuestCount === 1 ? "guest" : "guests"} above ${wedding.maxGuests}.`
+        : quotesExtraGuests
+          ? customQuote
+          : extraGuestFee
+            ? `${wedding.maxGuests} included, then ${formatMoney(extraGuestFee)} each.`
+            : `${wedding.maxGuests} included.`;
 
   const stayStep = (
     <div>
@@ -611,94 +684,65 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
 
       {wedding && (
         <section aria-labelledby="celebration-heading" className={`${rowClass} contact-reveal`}>
-          <h2 id="celebration-heading" className={`${headingClass} min-[960px]:pt-[7px]`}>
+          <h2 id="celebration-heading" className={`${headingClass} min-[960px]:pt-[10px]`}>
             Celebration
           </h2>
           <div>
-            <TextChoices
-              name="weddingChoice"
+            <PackageChoices
               labelledBy="celebration-heading"
-              options={WEDDING_CHOICES}
               value={formData.weddingChoice}
+              // The checkbox only shows with the rehearsal dinner, so its price does too.
+              staysOver={formData.weddingChoice === "rehearsal" && formData.staysOver}
               onChange={handleChange}
             />
-            <div className="mt-4 grid gap-x-12 gap-y-5 sm:mt-5 sm:grid-cols-[minmax(0,1fr)_170px]">
+            {formData.weddingChoice === "rehearsal" && (
+              <div className="pl-[34px] sm:pl-9">
+                <CheckChoice name="staysOver" checked={formData.staysOver} onChange={handleChange}>
+                  <span>Stay the night</span>
+                </CheckChoice>
+              </div>
+            )}
+
+            <div className="flex items-center justify-between gap-4 border-t border-[#e0d6c6] py-2">
               <div>
-                <div aria-live="polite">
-                  <p className="text-balance text-[1.25rem] leading-snug text-[#1f1b17] sm:text-[1.375rem] [font-family:var(--font-heading)]">
-                    {wedding.headline}
-                  </p>
-                  <p className="mt-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:text-[15px]">{wedding.description}</p>
-                </div>
-                {formData.weddingChoice === "rehearsal" && (
-                  <CheckChoice name="staysOver" checked={formData.staysOver} onChange={handleChange}>
-                    <span>Stay the night</span>
-                  </CheckChoice>
-                )}
-                <div aria-live="polite">
-                  {quote ? null : showsWeddingPrices ? (
-                    <dl className="mt-4 flex flex-wrap gap-x-4 gap-y-3 min-[360px]:gap-x-8">
-                      {weddingPrices.map(([term, amount]) => (
-                        <div key={term}>
-                          <dt className={labelClass}>{term}</dt>
-                          <dd className="mt-0.5 text-[1.375rem] leading-tight lining-nums tabular-nums text-[#1f1b17] [font-family:var(--font-heading)] sm:text-2xl">{formatMoney(amount)}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                  ) : formData.weddingChoice === "intimate" ? (
-                    <p className="mt-3 text-[15px] leading-relaxed text-[#1f1b17]">
-                      For more than 20 people,{" "}
+                <label htmlFor="eventGuests" className="block text-base font-medium leading-snug text-[#1f1b17]">
+                  Total guests <span className="text-sm font-normal text-[#57534e]">(optional)</span>
+                </label>
+                <div id="wedding-guest-help" aria-live="polite" className="mt-0.5 text-pretty text-sm leading-snug text-[#57534e]">
+                  {formData.weddingChoice === "intimate" && tooManyGuests ? (
+                    <>
+                      For more than {wedding.maxGuests},{" "}
                       <button
                         type="button"
                         onClick={() => setFormData((prev) => settleStay(prev, { weddingChoice: "weekend" }, today, booked))}
-                        className={`${textButtonClass} !text-[15px]`}
+                        className={`${textButtonClass} -my-3`}
                       >
                         choose a wedding weekend
                       </button>
-                    </p>
+                    </>
                   ) : (
-                    <p className="mt-3 text-pretty text-[15px] leading-relaxed text-[#1f1b17]">
-                      {`The estate welcomes up to ${WEDDING_MAX_EVENT_GUESTS} guests outdoors.`}
-                    </p>
+                    weddingGuestHelp
                   )}
                 </div>
               </div>
-              <div className="order-1 sm:order-none">
-                <label htmlFor="eventGuests" className={labelClass}>
-                  Total guests <span className="font-normal text-[#57534e]">(optional)</span>
-                </label>
-                <input
-                  type="text"
-                  inputMode="numeric"
-                  id="eventGuests"
-                  name="eventGuests"
-                  placeholder={`Up to ${wedding.maxGuests < 100 ? wedding.maxGuests : WEDDING_MAX_EVENT_GUESTS}`}
-                  value={formData.eventGuests}
-                  onChange={handleChange}
-                  className={inputClass}
-                />
-              </div>
-              {!quote && showsWeddingPrices && (
-                <div className="-mt-1 space-y-1 text-pretty text-sm leading-relaxed text-[#57534e] sm:col-span-2">
-                  {extraGuestFee > 0 && (
-                    <p aria-live="polite" className={pricesExtraGuests ? "text-[#1f1b17]" : undefined}>
-                      {pricesExtraGuests ? guestsAdded : guestsIncluded}
-                    </p>
-                  )}
-                  <p>
-                    <span className="sm:block">{WEDDING_OFF_PEAK_NOTE}</span>{" "}
-                    <span className="sm:mt-1 sm:block">{WEDDING_EXTRAS_NOTE}</span>
-                  </p>
-                </div>
-              )}
-              <div aria-live="polite" className="order-last -mt-1 space-y-1 empty:hidden sm:col-span-2">
-                {quotesExtraGuests && (
-                  <p className="text-pretty text-[15px] leading-relaxed text-[#1f1b17]">{customQuote}</p>
-                )}
-                {wedding.houseAccess && eventGuestCount > WEDDING_MAX_OVERNIGHT && (
-                  <p className="text-pretty text-sm leading-relaxed text-[#57534e]">{wedding.houseAccess}</p>
-                )}
-              </div>
+              <input
+                type="text"
+                inputMode="numeric"
+                autoComplete="off"
+                aria-describedby="wedding-guest-help"
+                id="eventGuests"
+                name="eventGuests"
+                placeholder={`Up to ${wedding.maxGuests < 100 ? wedding.maxGuests : WEDDING_MAX_EVENT_GUESTS}`}
+                value={formData.eventGuests}
+                onChange={handleChange}
+                className={`${inputClass} max-w-[7rem] shrink-0 text-right`}
+              />
+            </div>
+
+            <div className="mt-2 text-pretty text-sm leading-relaxed text-[#57534e] empty:hidden">
+              {weddingNotes.map((note) => (
+                <p key={note}>{note}</p>
+              ))}
             </div>
           </div>
         </section>
@@ -874,35 +918,40 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           <p className="mt-1 text-pretty text-[15px] text-[#57534e]">
             {wedding?.label ?? countNights(quote.nights)}{pricesExtraGuests && ` for ${eventGuestCount} guests`}, before taxes. We confirm the final price.
           </p>
-          <div className="mt-4 flex flex-wrap items-start justify-between gap-x-8 border-t border-[#dccdb0] pt-1.5">
-            <details className="group text-[15px] text-[#44403c] open:w-full">
-              <summary className="flex min-h-[44px] w-fit cursor-pointer list-none items-center gap-1.5 text-sm font-medium text-[#1f1b17] transition hover:text-[#6f5a2e] [&::-webkit-details-marker]:hidden">
-                <span className="underline decoration-[#c2a060] underline-offset-4">View price details</span>
-                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true" className="h-3.5 w-3.5 text-[#8f7845] transition-transform group-open:rotate-180 motion-reduce:transition-none">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 6l4 4 4-4" />
-                </svg>
-              </summary>
-              <ul className="space-y-2 pb-3 pt-1">
-                {quote.lines.map((line) => (
+          {wedding ? (
+            // Always open: these lines explain why the total is more than the price in the package list.
+            <div className="mt-4 border-t border-[#dccdb0] pt-3.5">
+              <ul className="space-y-1.5 text-[15px] text-[#1f1b17]">
+                {quote.lines.map((line, index) => (
                   <li key={line.label} className="flex justify-between gap-4">
                     <span>{line.label}</span>
-                    <span className="tabular-nums">
-                      {line.amount < 0 ? `−${formatMoney(-line.amount)}` : formatMoney(line.amount)}
-                    </span>
+                    <span className="tabular-nums">{`${index > 0 ? "+" : ""}${formatMoney(line.amount)}`}</span>
                   </li>
                 ))}
               </ul>
-            </details>
-            {weekQuote && (
-              <button type="button" onClick={() => selectDates(checkIn, addDays(checkIn, 7))} className={`${textButtonClass} text-left`}>
-                {`Make it seven nights for ${formatMoney(weekQuote.total)}`}
-              </button>
-            )}
-          </div>
-          {wedding && (
-            <p className="text-pretty text-sm leading-relaxed text-[#57534e]">
-              {`${extraGuestFee && !eventGuestCount ? `${guestsIncluded} ` : ""}${WEDDING_ESTIMATE_EXTRAS_NOTE}`}
-            </p>
+              <p className="mt-3 text-pretty text-sm leading-relaxed text-[#57534e]">{WEDDING_ESTIMATE_EXTRAS_NOTE}</p>
+            </div>
+          ) : (
+            <div className="mt-4 flex flex-wrap items-start justify-between gap-x-8 border-t border-[#dccdb0] pt-1.5">
+              <details className="group text-[15px] text-[#44403c] open:w-full">
+                <DetailsSummary>View price details</DetailsSummary>
+                <ul className="space-y-2 pb-3 pt-1">
+                  {quote.lines.map((line) => (
+                    <li key={line.label} className="flex justify-between gap-4">
+                      <span>{line.label}</span>
+                      <span className="tabular-nums">
+                        {line.amount < 0 ? `−${formatMoney(-line.amount)}` : formatMoney(line.amount)}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+              {weekQuote && (
+                <button type="button" onClick={() => selectDates(checkIn, addDays(checkIn, 7))} className={`${textButtonClass} text-left`}>
+                  {`Make it seven nights for ${formatMoney(weekQuote.total)}`}
+                </button>
+              )}
+            </div>
           )}
         </section>
       )}
