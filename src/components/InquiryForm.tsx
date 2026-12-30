@@ -1161,7 +1161,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           </button>
           <p className="text-center text-sm leading-relaxed text-[#57534e]">
             <span className="block text-balance">Nothing is due today. We will write to confirm availability.</span>
-            <span className="block text-balance">A refundable security deposit may apply.</span>
+            <span className="block text-balance">A refundable security deposit may be required 30 days prior to check-in.</span>
           </p>
         </div>
     </div>
