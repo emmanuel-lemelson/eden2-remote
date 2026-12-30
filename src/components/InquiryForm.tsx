@@ -522,7 +522,8 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
         },
         body: JSON.stringify({
           "Name": formData.name,
-          "Email": formData.email,
+          // Formspree sets Reply-To from a field with exactly this name.
+          email: formData.email,
           "Phone": formData.phone || "Not Provided",
           "Date Type": flexibleDates ? "Flexible" : "Specific Dates",
           "Requested Stay": flexibleDates
