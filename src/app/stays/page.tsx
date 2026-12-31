@@ -76,7 +76,7 @@ const amenities = [
   {
     title: "Extended & remote stays",
     detail:
-      "High-speed fiber-optic Wi-Fi and dedicated workspaces throughout.",
+      "High-speed fiber-optic Wi-Fi and dedicated workspaces throughout. Monthly, seasonal, and annual rates are available by inquiry.",
   },
   {
     title: "Concierge & pets",
@@ -188,7 +188,7 @@ const stayFactRows = [
   },
   {
     spec: "Direct booking & fees",
-    details: "Book direct on lemelsonestate.com with zero Airbnb, Vrbo, or Expedia guest service fees (typically saving 14%–18%+). Seasonal rates vary by dates and length of stay—inquire for a direct quote.",
+    details: "Book direct on lemelsonestate.com with zero Airbnb, Vrbo, or Expedia guest service fees (typically saving 14%–18%+). Nightly, monthly, seasonal, and annual rates are available—inquire for a direct quote.",
   },
   {
     spec: "Pets",
@@ -233,6 +233,11 @@ const staysFaqs: FaqItem[] = [
     question: "How convenient is the location for skiing, groceries, and airport arrivals?",
     answer:
       "Set in the Edson Hill Road area of Stowe, Eden is roughly a 5-minute drive from Stowe Mountain Resort, Spruce Peak, and Stowe Village, and about 45 minutes from Burlington International Airport (BTV). Before arrival, our concierge team can help coordinate pre-arrival grocery stocking, private chef dinners, in-home massages, or airport transfers.",
+  },
+  {
+    question: "Do you offer monthly, seasonal, or annual stays?",
+    answer:
+      "Yes. In addition to short-term vacations, Eden is available for monthly, seasonal (such as winter ski season or summer), and annual stays. Reach out through our contact page with your preferred timeframe for a direct quote.",
   },
 ];
 

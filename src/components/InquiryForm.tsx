@@ -819,7 +819,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                 type="text"
                 id="customDuration"
                 name="customDuration"
-                placeholder="e.g. 1 week"
+                placeholder="e.g. 1 week, 1 month, or ski season"
                 value={formData.customDuration}
                 onChange={handleChange}
                 className={inputClass}
@@ -864,7 +864,17 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           )}
           {!wedding && (
             <p className="mt-3 text-sm text-[#57534e]">
-              Inquire for monthly, seasonal, or annual rates.
+              {flexibleDates ? (
+                "Inquire for monthly, seasonal, or annual rates."
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setDateMode(true)}
+                  className={`${textButtonClass} -my-3 text-left`}
+                >
+                  Inquire for monthly, seasonal, or annual rates
+                </button>
+              )}
             </p>
           )}
         </div>
