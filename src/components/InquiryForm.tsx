@@ -786,8 +786,9 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
           </button>
         </div>
 
-        {flexibleDates ? (
-          <div className="contact-reveal grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2">
+        <div>
+          {flexibleDates ? (
+            <div className="contact-reveal grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2">
             <div className="space-y-1.5">
               <label htmlFor="flexibleMonth" className={labelClass}>
                 Season
@@ -825,8 +826,7 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
               />
             </div>}
           </div>
-        ) : (
-          <div>
+          ) : (
             <div className="grid auto-cols-fr grid-flow-col gap-x-5 sm:gap-x-8">
               {([
                 { field: "arrival", term: isDayEvent ? "Date" : "Arrival", date: checkIn },
@@ -861,8 +861,13 @@ export function InquiryForm({ endpoint = "https://formspree.io/f/mlgvzjrj" }: In
                 </button>
               ))}
             </div>
-          </div>
-        )}
+          )}
+          {!wedding && (
+            <p className="mt-3 text-sm text-[#57534e]">
+              Inquire for monthly, seasonal, or annual rates.
+            </p>
+          )}
+        </div>
 
         {!flexibleDates && calendarOpen && today && (
           <div
