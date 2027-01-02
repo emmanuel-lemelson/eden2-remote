@@ -32,6 +32,10 @@ export function PlatformBadge({ platform, className = "" }: { platform: string; 
   const baseClass =
     "inline-flex items-center justify-center transition-opacity duration-200 hover:opacity-80 focus-visible:opacity-80";
 
+  if (norm === "booked direct") {
+    return <span className={`text-xs font-semibold text-[#6f5a2e] ${className}`}>Booked Direct</span>;
+  }
+
   if (norm.includes("airbnb")) {
     return (
       <a

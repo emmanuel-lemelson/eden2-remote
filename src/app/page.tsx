@@ -1,3 +1,4 @@
+import { REVIEW_AVERAGE, REVIEW_COUNT } from "@/data/review-stats";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -466,7 +467,7 @@ export default function Home() {
                   </svg>
                 ))}
               </span>
-              <span>5.0 across 62 verified reviews</span>
+              <span>{REVIEW_AVERAGE} across {REVIEW_COUNT} verified reviews</span>
             </p>
           </div>
           

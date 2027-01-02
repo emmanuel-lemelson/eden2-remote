@@ -1,3 +1,4 @@
+import { REVIEWS_PHRASE, REVIEW_AVERAGE, REVIEW_COUNT } from "@/data/review-stats";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -204,7 +205,7 @@ const stayFactRows = [
   },
   {
     spec: "Verified guest rating",
-    details: "5.0 stars across 62 verified reviews on Airbnb, Vrbo, Expedia, The Knot, and Zola.",
+    details: `${REVIEW_AVERAGE} stars across ${REVIEW_COUNT} verified reviews on Airbnb, Vrbo, Expedia, The Knot, and Zola.`,
   },
 ];
 
@@ -307,7 +308,7 @@ export default function StaysPage() {
               Estate at a glance
             </h2>
             <p className="max-w-[54ch] text-[15px] leading-[1.6] text-[#44403c] md:text-base">
-              Eden pairs the warmth of a private Vermont mountain home with resort amenities reserved solely for your group, backed by 62 five-star reviews across Airbnb, Vrbo, and more.
+              Eden pairs the warmth of a private Vermont mountain home with resort amenities reserved solely for your group, backed by {REVIEW_COUNT} {REVIEWS_PHRASE} across Airbnb, Vrbo, and more.
             </p>
           </RevealBlock>
 
@@ -582,7 +583,7 @@ export default function StaysPage() {
               href="/reviews/"
               className="whitespace-nowrap text-[15px] font-medium text-[#f8f3ea] underline underline-offset-4 transition hover:text-white"
             >
-              Read 62 reviews →
+              Read {REVIEW_COUNT} reviews →
             </Link>
           </div>
         </RevealBlock>

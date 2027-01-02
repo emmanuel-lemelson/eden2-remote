@@ -3,20 +3,22 @@ import ReviewsClient from "@/components/reviews/ReviewsClient";
 import { SectionHeading } from "@/components/SectionHeading";
 import reviewsData from "@/../public/reviews.json";
 import { reviewRank } from "@/data/review-order";
+import { ALL_FIVE_STAR, REVIEW_COUNT } from "@/data/review-stats";
 import type { NormalizedReview, Rating } from "@/types/reviews";
 import type { Metadata } from "next";
 
+const TITLE = `${REVIEW_COUNT} ${ALL_FIVE_STAR ? "Five-Star" : "Guest"} Reviews | Eden Luxury Estate in Stowe, VT`;
+const DESCRIPTION = `Read ${REVIEW_COUNT} verified ${ALL_FIVE_STAR ? "5-star " : ""}reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.`;
+
 export const metadata: Metadata = {
-  title: "62 Five-Star Reviews | Eden Luxury Estate in Stowe, VT",
-  description:
-    "Read 62 verified 5-star reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: {
     canonical: "https://lemelsonestate.com/reviews/",
   },
   openGraph: {
-    title: "62 Five-Star Reviews | Eden Luxury Estate in Stowe, VT",
-    description:
-      "Read 62 verified 5-star reviews from Airbnb, Vrbo, Expedia, The Knot, Zola, WeddingWire, and Facebook for Eden: The Lemelson Estate in Stowe, Vermont.",
+    title: TITLE,
+    description: DESCRIPTION,
     url: "https://lemelsonestate.com/reviews/",
     type: "website",
     images: [
@@ -56,6 +58,7 @@ interface ReviewsFile {
 }
 
 const PLATFORM_LABELS: Record<string, string> = {
+  Direct: "Booked Direct",
   VRBO_Expedia: "VRBO / Expedia",
   The_Knot: "The Knot",
   Wedding_Wire: "Wedding Wire",

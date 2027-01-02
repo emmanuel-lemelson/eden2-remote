@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { CheckChoice, TextChoices } from "@/components/forms/choices";
+import { labelClass, inputClass, rowClass, titleClass, headingClass, panelClass, primaryButtonClass, textButtonClass } from "@/components/forms/styles";
 import { StayCalendar, type EditingDate } from "@/components/booking/StayCalendar";
 import { BOOKED_NIGHTS, FEES, MAX_OVERNIGHT_GUESTS, type NightRange } from "@/data/rates";
 import {
@@ -102,20 +104,6 @@ const LINKED_OCCASIONS: Record<string, string> = {
   family: "Family Gathering",
 };
 
-const labelClass = "block text-sm leading-snug text-[#57534e]";
-const inputClass =
-  "contact-line w-full min-h-[48px] rounded-none border-0 border-b border-[#b5aa99] bg-transparent px-0 py-2 text-lg text-[#1f1b17] placeholder:text-[#78716c] transition-colors duration-150 hover:border-[#1f1b17] focus-visible:border-[#1f1b17] focus-visible:shadow-[0_1px_0_0_#1f1b17] focus-visible:outline-none";
-const rowClass =
-  "grid gap-x-10 gap-y-2 border-b border-[#e0d6c6] py-5 md:py-6 min-[960px]:grid-cols-[190px_minmax(0,1fr)]";
-const titleClass =
-  "text-[clamp(2.5rem,5vw,4rem)] font-normal leading-[1.04] tracking-[-0.02em] text-balance text-[#1f1b17] outline-none";
-const headingClass = "text-[1.375rem] font-normal leading-tight text-[#1f1b17]";
-/** The tinted surface: what the stay comes to, and the stay being asked for. The chosen wedding package shares its color. */
-const panelClass = "bg-[#f7f0e3] px-5 sm:px-8";
-const primaryButtonClass =
-  "inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full bg-[#1f1b17] px-10 py-3 text-base font-medium !text-white transition duration-200 hover:bg-black active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] disabled:cursor-not-allowed disabled:opacity-70 cursor-pointer";
-const textButtonClass =
-  "min-h-[44px] cursor-pointer text-sm font-medium text-[#1f1b17] underline decoration-[#d2c4a3] underline-offset-4 transition hover:text-[#6f5a2e]";
 
 const shortDate = (iso: string, withYear = false) =>
   formatDate(iso, { month: "short", day: "numeric", ...(withYear && { year: "numeric" }) });
@@ -137,41 +125,6 @@ function CalendarIcon() {
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.25" aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-[#8f7845]">
       <path strokeLinecap="round" strokeLinejoin="round" d="M3 4.75h14v12H3zM3 8.5h14M6.75 2.75v3.5M13.25 2.75v3.5" />
     </svg>
-  );
-}
-
-/** One choice from a short list, as plain text with a gold underline. */
-function TextChoices({
-  name,
-  labelledBy,
-  options,
-  value,
-  onChange,
-}: {
-  name: string;
-  labelledBy: string;
-  options: { value: string; label: string }[];
-  value: string;
-  onChange: (event: React.ChangeEvent<HTMLInputElement>) => void;
-}) {
-  return (
-    <div role="radiogroup" aria-labelledby={labelledBy} className="flex flex-wrap gap-x-6 sm:gap-x-7">
-      {options.map((option) => (
-        <label key={option.value} className="relative cursor-pointer">
-          <input
-            type="radio"
-            name={name}
-            value={option.value}
-            checked={value === option.value}
-            onChange={onChange}
-            className="peer absolute inset-0 h-full w-full cursor-pointer appearance-none rounded-full"
-          />
-          <span className="pointer-events-none relative flex min-h-[44px] items-center whitespace-nowrap text-base text-[#57534e] underline decoration-transparent decoration-2 underline-offset-8 transition-colors duration-200 peer-checked:text-[#1f1b17] peer-checked:decoration-[#c2a060] peer-hover:text-[#1f1b17] peer-focus-visible:outline-2 peer-focus-visible:outline-offset-4 peer-focus-visible:outline-[#1f1b17]">
-            {option.label}
-          </span>
-        </label>
-      ))}
-    </div>
   );
 }
 
@@ -232,36 +185,6 @@ function DetailsSummary({ children }: { children: React.ReactNode }) {
         <path strokeLinecap="round" strokeLinejoin="round" d="M4 6l4 4 4-4" />
       </svg>
     </summary>
-  );
-}
-
-function CheckChoice({
-  name,
-  checked,
-  onChange,
-  children,
-}: {
-  name: string;
-  checked: boolean;
-  onChange: (event: React.ChangeEvent<HTMLInputElement>) => void;
-  children: React.ReactNode;
-}) {
-  return (
-    <label className="flex min-h-[44px] w-fit cursor-pointer select-none items-center gap-2.5 text-[15px] text-[#1f1b17]">
-      <span className="relative flex h-5 w-5 shrink-0">
-        <input
-          type="checkbox"
-          name={name}
-          checked={checked}
-          onChange={onChange}
-          className="peer h-5 w-5 cursor-pointer appearance-none rounded-none border border-[#a89c8a] bg-transparent transition-colors hover:border-[#1f1b17] checked:border-[#1f1b17] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1f1b17] forced-colors:appearance-auto"
-        />
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true" className="pointer-events-none absolute inset-0 text-[#1f1b17] opacity-0 transition-opacity peer-checked:opacity-100 forced-colors:hidden">
-          <path strokeLinecap="round" strokeLinejoin="round" d="M5 10.5l3.5 3.5L15 6.5" />
-        </svg>
-      </span>
-      {children}
-    </label>
   );
 }
 

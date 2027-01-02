@@ -1,3 +1,5 @@
+import { REVIEW_AVERAGE, REVIEW_COUNT } from "@/data/review-stats";
+
 export const PRODUCTION_URL = "https://lemelsonestate.com";
 const CANONICAL_HOME = `${PRODUCTION_URL}/`;
 
@@ -125,10 +127,10 @@ export function getVacationRentalSchema() {
     },
     aggregateRating: {
       "@type": "AggregateRating",
-      ratingValue: "5.0",
+      ratingValue: REVIEW_AVERAGE,
       bestRating: "5",
       worstRating: "1",
-      reviewCount: 62,
+      reviewCount: REVIEW_COUNT,
     },
     review: [
       {
